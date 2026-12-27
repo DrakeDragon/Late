@@ -1,0 +1,310 @@
+## Burbling
+
+@wood19
+The wood did not want him.
+It was a close, dark kind of wood that puts its roots where your feet are going. Dennis went in anyway, with half a health bar's worth of bruises healed over, a ladle, and a face like a man who has to go back to a house where the customer keeps dogs.
+
+@team19
+He had not come alone.
+The Rabbit rode on his back, because it could not walk that far anymore. The Dormouse walked beside him, awake. Bill the Lizard brought up the rear with a bag of something he said was not explosive.
+
+@plan19
+“What is the plan,” said Bill, “if I may ask, as the man carrying the bag?”
+“Hit it till it quits.”
+“And if it doesn't quit?”
+“Then you open the bag.”
+“I have told you,” said Bill, deeply offended, “it is not explosive.” He moved it to the other shoulder gently indeed, and walked the next hundred yards without bumping into anything.
+Dennis walked in front. The wet leaves slapped him and he did not slow for them. He had Speed twenty-three, and knees that went where they were put, and he still walked like a man going up a driveway where the porch light is off.
+“Stay close,” he said, to all of them, and did not look round to make sure that they had.
+Every one of them had. Bill was treading on his heel.
+
+@sign19
+There was a board nailed to a tree.
+BEWARE, it said. Somebody had started on a second word and been interrupted, and the paint ran off the bottom of the board and a long way down the trunk.
+Dennis read it with his finger.
+“Beware what?”
+“I expect he meant to say,” said the Rabbit.
+^NEW AREA: THE TULGEY WOOD|Recommended level: 45. You are 35. Enjoy your visit.
+
+@arm19
+Somewhere past the third tree the Dormouse took his hand.
+She turned it over. She read what was on the inside of his arm, the whole of it, with her lips moving. Then she let go and did not take it again.
+“Later,” she said.
+“Yeah,” said Dennis. “Later.”
+
+@burble19
+Something in the dark was talking to itself.
+It was not words. It was more the noise words make before anybody has sorted them, wet and cheerful, going up at the end. Every so often a real one floated up out of it.
+“Sweetie,” said the dark. “Sweetie. Lunch.”
+
+@eyes19
+Then the eyes came on.
+They lit the trunks orange for a long way in every direction, and they were a great deal higher off the ground than they had been that morning.
+“It's grown,” said the Rabbit into Dennis's ear. “They do, when nobody has told them to stop.”
+
+@rise19
+It stood up through the branches and did not finish standing for some time.
+“Yesterday it was a van,” said Dennis.
+“And today,” I said, “it is a van depot.”
+He almost smiled. I had not managed a whole sentence since the clock that he did not have to drag out of me.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":3000,"max":3000}}
+
+@bar19
+Its health bar arrived after it.
+It ran across the top of everything, off the edge of what Dennis could see, round the back of his head and in again at the other side. He turned in a full circle reading it.
+^BOSS FIGHT: THE JABBERWOCK|Jaws that bite. Claws that catch. One day old.
+
+## Claws
+
+@claw19
+The first swipe took the pot off his head.
+!{"hp":380}
+HEALTH: 380 of 460.
+It did not mean anything by it. It was trying out its arm. The helmet went spinning off into the wood and rang once, a long way away.
+
+@shred19
+The second swipe meant it.
+It went through the back plate and the breast plate and caught the straps of the knee guards. Dennis heard his armor come off him in pieces, the way you hear crockery, and counting the pieces did not help.
+!{"hp":240,"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg"]}
+HEALTH: 240 of 460. LOST: tin armor, knee guards.
+
+@trim19
+The coat would not come off.
+It hung in ribbons with the thorns still standing in it, and he went up its leg with Human Hedge Trimmer and took off a quantity of scale.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":2720,"max":3000}}
+
+@tail19
+The tail came round from behind.
+Bill shouted. He threw the bag, which was explosive. It did the Jabberwock no particular harm, but the flash made it sneeze, and the tail passed over Dennis's head instead of through it.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":2610,"max":3000}}
+“Not explosive,” said Dennis, from flat on his face.
+“Not usually,” said Bill.
+
+@climb19
+He went up its neck hand over hand, as if it were a porch with no rail.
+Near the top he got a knee over, took the ladle out of his teeth and rang it twice between the eyes. The Jabberwock crossed them to see what he was.
+“Sweetie,” it said, delighted, and shook its head until he came off.
+!{"hp":190}
+HEALTH: 190 of 460. It was only playing.
+
+@tea19
+He sat behind a stump and had his tea.
+There is no hurrying it. It is a skill, but it is also a cup of tea, and he drank it with his little finger out because the Dormouse was watching, while overhead the trees came down in pairs.
+!{"hp":330}
+TEA BREAK. HEALTH: 330 of 460.
+
+@skills19
+He gave it everything.
+Extra Spicy got one sneeze out of it, which set fire to a tree. Wrong Address got nothing at all, for it had only been born yesterday and had never yet been at any address. Tea Break it simply did not understand.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":2530,"max":3000}}
+
+@big19
+“It's too big out here,” said the Rabbit.
+“I noticed.”
+“Out here, Mr. Pike. Out here it has the whole wood to grow into. What has five rooms, and walls, and a door that shuts?”
+
+## Swallow
+
+@lid19
+Dennis looked down at the watch.
+“That's my house,” he said. “That's where everybody lives.”
+“Yes.”
+“I ain't puttin' that thing in the house with everybody.”
+The Jabberwock took the top off an oak to get a better look at the Dormouse. “Lunch,” it said, pleased.
+
+@ask19
+He did not decide it for them.
+He put the watch to his mouth. He told them what it was and how big it was, and that he could not beat it out here, and that he would not bring it in if they said no.
+
+@confess19
+Then he told them the other thing.
+He did it quickly, while something was tearing up trees. He said he had fed the Hole the Nine of Clubs. He said the Nine could talk, and did. He said it was not the Rabbit's doing and it was not the watch's. He said it was his.
+
+@silent19
+Nothing came out of the watch for a long time.
+I will tell you that it was not long by the clock. The Dormouse stood with her spoon. Bill found something to do with his tail.
+
+@vote19
+It was the oysters who answered. Sixty very small voices.
+They had nearly been lunch themselves, they said, and had views. The man who made the rule had broken it. They wished it noted. They also wished it noted that he had told them without being caught.
+
+@stag19
+“He dug my children out,” said Mrs. Stag.
+The Walrus blew his nose. The Rose Tree shook every head it had. One voice said no, and it was the Two of Diamonds, who had served with the Nine. He said he would fight for the house. He did not say for whom.
+The pig was not consulted, and took it badly.
+The Seven asked whether the thing would fit. Nobody knew. The beetles' father said it would be a squeeze in the Moss Garden, and his wife said to put the washing away first, and that seemed, on the whole, to be the vote.
+
+@open19
+Dennis took that. He had no right to better.
+He thumbed the catch. The lid flew back. The wood bent toward the Hole, leaves first, then branches, and then something large that had been leaning in to see.
+
+@gulp19
+It went in neck first, shouting.
+Dennis stood holding the watch while the last of a wing flapped out of it. Then he did what I have known nobody to do who had any choice in the matter. He put the Rabbit down on the moss, and jumped in after it.
+
+## Room by room
+
+@kitchen19
+The first room was the Kitchen.
+It came down through the ceiling on to the range. Dennis landed on it. The pot lids leapt off the hooks, and the pig, who had been asleep, rose up in a fury and bit it on the toe.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":2200,"max":3000}}
+
+@host19
+“Get out of my kitchen!” said Dennis.
+“You brought it,” said I.
+“I know I brought it!”
+“Then it is a guest, and you have not offered it so much as a chair.”
+He threw a chair. It was not the sense I had intended, but it broke handsomely on the creature's nose.
+
+@pepper19
+HOUSE CALL: the Kitchen strikes.
+Every shelf let go at once. It breathed in a year's worth of black pepper and sneezed so violently that it went backwards through the door into the next room, taking the frame.
+
+@moss19
+The Moss Garden was waiting for it.
+Forty beetle children ran up its legs. Their father charged the ankle and their mother laid about her with a wet towel.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":1750,"max":3000}}
+
+@rose19
+In the Rose Room the Tree got both arms round its neck.
+It had thorns enough for two. It said several things about having its roots trodden on. The Jabberwock bit off three of its heads, and the Tree held on with the others and did not leave off talking.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":1320,"max":3000}}
+
+@gate19
+The Gatehouse had the mousetrap.
+It was built for card soldiers and it was the size of a bed. It closed across one wing with a noise like a slammed van door, and the Two of Diamonds stood on the spring to keep it shut.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":940,"max":3000}}
+
+@shallows19
+It tore loose and fell into the Shallows.
+The Walrus sat on its head. Sixty oysters shut on it wherever an oyster could get a grip. The tide, which keeps its own hours, came in.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":610,"max":3000}}
+
+@between19
+Between rooms he stopped, bent over, with his hands on his knees.
+Everywhere behind him somebody was getting up. A beetle child was looking for a shoe. The Rose Tree was counting its heads and getting a different answer each time. The pig had a piece of scale in its mouth and would not give it to anybody.
+“Everybody still got all their parts?” he called.
+Most of them said yes. The Tree asked for a minute.
+He gave it the minute. He did not have one to give. He stood with the thing roaring two doors off, and counted the Tree's heads for it, out loud, pointing, until they agreed on a number.
+
+## Snicker-snack
+
+@ladle19
+Dennis's ladle would not cut it.
+He had been hitting it in every room and his arms were shaking. You could ring a thing like that all day.
+“You need an edge,” said the Walrus, from underneath. “You've got my knife.”
+
+@knife19
+The knife was as long as his finger.
+Bill took it, and the ladle, and the silver thimble for a collar, and stuck them together with something out of his pocket. It smoked. It held.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)"]}
+^NEW WEAPON: THE SOUP GLAIVE|Feeds people from one end. Do not ask about the other.
+
+@dor19
+When he looked up, it had her.
+It had surged up out of the water with the Dormouse in its front claws, spoon and all, and it was lifting her to its face, taking its time, the way you lift something you have been looking forward to.
+
+@hold19
+It stopped with her just in front of its mouth.
+It tilted its head. It had found another word, one it had heard through the shell from somebody who was bending over it with a knitted cosy. It said it in that somebody's own voice.
+“Hold still,” said the Jabberwock to the Dormouse. “Hold still. You're comin' apart.”
+
+@freeze19
+Dennis stopped dead.
+It was his voice. It was exactly his voice, with the ends off the words. Whatever it was, it had listened to him being kind, and saved it.
+The glaive sank an inch. The mouth opened wider.
+
+@swing19
+“Cat,” he said. “Is it gonna stop?”
+I might have said a great many things, most of them comfortable.
+“No,” I said.
+He went up off the floor on his clockwork knees, on the slant, from the corner it was not looking at.
+
+@snick19
+Snicker.
+That is the noise going in.
+Snack.
+That is the noise coming out the other side. The head went one way and everything else went the other, and the Dormouse dropped out of the claws into the card coat.
+!{"enemy":{"n":"The Jabberwock · Lv 40","hp":0,"max":3000},"hp":150}
+HEALTH: 150 of 460. Thorns and all, she hung on.
+
+@head19
+The head said nothing.
+He waited by it, to be sure. He waited much longer than it takes to be sure. Then he took off what was left of the coat and laid it over the eyes.
+
+## The sixth room
+
+@feed19
+There was still the rest of it.
+It lay across three rooms. It could not talk. He checked. The Hole took it from the tail upward, taking his time, and was happy.
+
+@crown19
+The Crown climbed as it fed.
+He had not expected that, but I had. She does not say feed them. What she says, about anyone who is in the way, is off with his head, and he had just done it extremely well.
+!{"crown":40,"hunger":15}
+CROWN: 40. HUNGER: 15.
+“It was gonna eat her,” said Dennis.
+“It was,” I said. “The Crown does not ask why.”
+
+@claim19
+Where the thing had lain there was a wood.
+A small one. Dark green, close-grown, with a door in the first trunk. Somewhere inside it something was burbling, but it was only the brook.
+!{"enemy":null,"days":15,"dungeon":"6 rooms: Kitchen, Moss Garden, Rose Room, Gatehouse, Shallows, Tulgey Wood · 1 trap"}
+^ROOM CLAIMED: THE TULGEY WOOD|Sixth room. Three days back on the clock.
+
+@card6
+ROOM STATUS: THE TULGEY WOOD.
+LIVES HERE: a brook. It burbles.
+FIGHTS WITH: nobody has asked it yet.
+LIGHT: none. Only eyes.
+
+@level19a
+^LEVEL UP! LEVEL 36|3 points. For bringing your work home.
+!{"lv":36,"xp":63000,"next":66600,"hp":470,"max":470}
+^LEVEL UP! LEVEL 37|3 more. For telling the truth at a bad moment.
+!{"lv":37,"xp":66600,"next":70300,"hp":480,"max":480}
+^LEVEL UP! LEVEL 38|3 more. Snicker-snack.
+!{"lv":38,"xp":70300,"next":74100,"hp":490,"max":490}
+^ACHIEVEMENT: COME TO MY ARMS|You slew it. Somebody ought to call you beamish. Nobody will.
+
+@points19a
+!{"stats":[41,26,27,37]}
+STATS: Muscle 41, Speed 26, Grit 27, Nonsense 37.
+He did not ask what he had got. He was looking round for the Dormouse.
+
+@loot19a
+^LOOT!|Claw x3, a lamp that was an eye, one wing's worth of waterproof leather.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Jabberwock claws x3","Eye lamp","Wing leather"]}
+
+@later19
+She found him first.
+She was sitting on the step of the new room with her spoon across her knees.
+“It's later,” said the Dormouse.
+
+@rule19
+He sat down. It took him a while to get there.
+“I broke it,” he said.
+“I know. Do we get to break it?”
+“No.”
+“Then what happens to you?”
+
+@answer19
+He had no answer, and she waited until he had stopped looking for one.
+“You don't hold the lid by yourself anymore,” she said. “That's what happens. When it opens, one of us has a hand on it.”
+He started to say no. He got as far as the shape of it.
+
+@hands19
+“Whose turn is first?” said Dennis.
+“Mine,” said the Dormouse, and put her very small hand on the watch, over the top of his.
+NEW HOUSE RULE: NOBODY OPENS THE HOLE ALONE.
+
+@rabbit19
+Bill came in shouting from the moss.
+The Rabbit was where Dennis had put it down. It had its eyes open and it was not ticking quite evenly.
+“Very well done,” it said. It coughed, and something small and brass came up into its glove. It put the thing away before Dennis could see. I saw.
+
+@end19
+They carried it home between them.
+That night he hung what was left of the coat on a peg and sat under it, and did not sleep, because every time he shut his eyes he heard somebody say hold still.
+!{"hunger":15}
+END OF CHAPTER NINETEEN. Next: The Mock Turtle's Lesson.

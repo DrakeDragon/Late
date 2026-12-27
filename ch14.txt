@@ -1,0 +1,261 @@
+## The board
+
+@rescue14
+It took two of us to get him out of the bush, and I did not help.
+Dennis took one boot and the Two of Diamonds took the other, and the old man came out backwards with leaves in his white hair, smiling the whole way. He had gentle eyes, a mild face and more equipment than one horse should be asked to carry.
+“Thank you,” said the White Knight. “That was one of my better ones.”
+
+@inventory14
+The horse was hung all over.
+It had a beehive on the saddle, in case of bees wanting somewhere to go. It had a mousetrap, in case of mice on horseback. It had spiked anklets round all four feet.
+“What're those for?”
+“Sharks,” said the Knight.
+Dennis looked round at the dry road. “Gettin' many?”
+“Not one,” said the Knight proudly.
+
+@sent14
+“I sent for him,” said the Rabbit.
+It was out on the step, wrapped in a tea towel, looking smaller than it had a week ago. It had sent a beetle, it said, some days since.
+“You fight very well, Mr. Pike. You fight like a man who has only ever gone straight ahead and then a bit to one side.”
+“That's what a knight does.”
+“Yes,” said the Rabbit. “She can move any way she likes.”
+
+@plan14
+There are ranks, you see.
+A Pawn plods. A Knight hops. Beyond the gardens the country is laid out in great squares, with brooks between them, and whoever crosses enough of it is made into something better.
+The White Knight's whole duty in life was to see pieces safely across.
+^QUEST: DIAGONAL|Cross the board. Try to arrive as more than you set out.
+
+@orders14
+Dennis gave out the jobs before he left, because House Call did not reach past his own gate. He had tried it at the pump, and got nothing.
+“Two's in charge. Bill don't pack anything. Somebody sits with the kid.”
+The Dormouse was asleep, properly, with her mouth open. He did not wake her. He stood and looked at her a lot longer than a man needs to for a thing that is not his problem.
+
+@edge14
+From the top of the hill he saw it all.
+Field and forest and field, as far as the sky, ruled off in shining lines. Each square had its own weather. It was snowing on one. In another it was, as far as I could make out, Tuesday.
+“Huh,” said Dennis, with the Rabbit's ears tickling his neck. It was some while before he said anything else, and then it was “Huh” again.
+
+@snow14
+The snowing square was the first they had to cross.
+The Rabbit did not complain, which worried him. It only got quieter, and its whiskers went stiff, and somewhere in the middle of the field it stopped correcting his pronunciation.
+Dennis took off the tea cosy and pulled it down over the little body, ears out through the spout hole and the handle hole.
+“I look absurd,” said the Rabbit faintly.
+“You look warm. Shut up and look warm.”
+He walked the rest of the square sideways, with his back to the wind, so that the satchel rode in the shelter of him. It is a slow way to cross a field. It did not occur to him to mention it, and the Rabbit, which knows exactly how long things take, did not mention it either.
+
+## The White Knight
+
+@fall14a
+The White Knight fell off at the first brook.
+He fell off forwards when the horse stopped. He fell off backwards when it started. At other times he fell off sideways, for which he seemed to need no reason at all.
+“The great art of riding,” he said, from underneath, “is to keep your balance.”
+Then he got up and showed them again.
+
+@fall14b
+By the second square Dennis was counting.
+By the third he had stopped laughing, because he noticed something. The old man never fell the same way twice, and he never once stayed down. He didn't swear. He didn't lie there a minute feeling it. He was on his way up before he had finished arriving.
+“How many times you done that today?”
+“Today?” said the Knight, and considered. “Is it over?”
+
+@lesson14
+“Now you,” said the Knight.
+“I don't need lessons in fallin' down. I got knees.”
+“You fall,” said the Knight kindly, “as if it were the end of something.”
+Dennis opened his mouth and found nothing in it. So for the rest of the third square he fell off a perfectly still horse, over and over, while a kind old lunatic called out which shoulder.
+^TRAINING: GRACEFUL COLLAPSE|You are bad at this. Good. Keep going.
+
+@pudding14
+At dusk they made camp.
+The Knight produced a pudding of his own invention, gray and stiff. “Blotting paper,” he said, “for the most part.” He held out the first slice with real hope.
+The Hunger had climbed all day and there was nothing on this road to feed it. Dennis looked at the slice and swallowed.
+“Can't,” he said. “House rule. It ain't personal.”
+
+@song14
+After supper the Knight sang to them.
+It was a long song about an aged man, and it had several names, none of which was what the song was called. The tune was not his own. He sang it badly and with entire sincerity, with his eyes shut and one hand keeping time.
+Dennis did not laugh once. Near the end he found that he was watching the fire hard.
+“That's nice,” he said gruffly, when it was done. “You oughta do that more.”
+The old man was so surprised that he fell off the log.
+“Nobody has asked for it again,” he said from the ground, “since the little girl.”
+“So sing it.”
+He sang all of it over, lying on his back, with his feet up on the log. It was, if anything, worse the second time. Dennis added a stick to the fire and heard every verse.
+
+@ten14
+He waited until the Rabbit was asleep.
+“You been around,” said Dennis to the old man. “Say somebody's got a memory of yours. Bought it off a guy. What can they do with it?”
+The Knight thought hard, and it cost him something, for he was not a quick man.
+“One can wear a hat one has bought,” he said.
+
+@wear14
+Dennis sat still beside the fire.
+“Meaning she could put it on.”
+“Meaning,” said the Knight unhappily, “that she could tell you she was there. And you would have no way to say that she was not.”
+A wrist with flour on it. He did not remember it, and could not have told you why his own wrist had gone cold.
+
+@girl14
+To cheer him, the Knight told a story.
+“I brought a child across once,” he said. “All the way to the last square. Seven and a half, exactly. She listened to me sing, which few do, and at the end she waved her handkerchief until I was round the bend.”
+He smiled into the fire. “I have often wondered what became of her.”
+
+@quiet14
+The Rabbit was not asleep after all.
+Its eyes were open. It was looking through the flames at me, and I found that I wished to attend to my tail.
+“Cat,” said Dennis. He had noticed. He is noticing more than he used to. “You know what happened to that girl?”
+“Ask me another.”
+“I'm saving 'em up,” said Dennis, and did not smile.
+
+@dee14
+There was somebody on the far side of the brook.
+He was short, round and still, and he wore two caps, one on top of the other. Then, without crossing the space between, he was somewhere else.
+“Nohow,” said Tweedledee, “can you catch me. I'm quicker now.”
+He had paid for it. Dennis knew what with, because a hare had told him.
+
+@rattle14
+Dennis did not reach for the ladle.
+He reached into his apron pocket, past the striped sock, and held out on his open palm the half of a rattle. It had been in there since the lawn.
+Dee looked at it politely. “What's that?” said Dee.
+Then his chin began to go, and the tears ran down, and he touched his own wet face with great astonishment.
+
+@gone14
+“What am I doing that for?” said Dee angrily.
+Dennis knew how that felt. He had done it lately, in front of a cake.
+“Kid. Listen. I'm sorry about your brother.”
+“That I remember,” said Dee, in an altogether different voice. He pulled both caps down hard, and was gone before the words had finished getting across.
+
+## Check
+
+@check14
+The fourth square was open field, and it was nearly midnight.
+There was a great drumming. A horse as red as a fire engine came over the brook, carrying a man in red armor with a club as long as Dennis.
+“Check!” cried the Red Knight. “You're my prisoner, by order of Her Majesty, to be delivered hot.”
+!{"enemy":{"n":"Red Knight · Lv 28","hp":2600,"max":2600}}
+^BOSS FIGHT: THE RED KNIGHT|He knows every move you have.
+
+@rules14
+“He's my prisoner,” said the White Knight. “I rescued him.”
+“From what?”
+“I hadn't got to that.”
+They agreed, with bows, to observe the Rules of Battle, which are that if one Knight hits the other he knocks him off, and if he misses he falls off himself. The White Knight then fell off before either had moved.
+
+@leap14
+Dennis went in with the Knight's Leap.
+Two up and one over. It had cracked a soup kettle's defenses and a Jubjub bird's. The Red Knight did not even look. He simply put the club where Dennis was going to be.
+!{"hp":210}
+HEALTH: 210 of 340.
+Of course he did. He was a knight. He knew all eight places.
+
+@pepper14
+Dennis tried Extra Spicy Delivery.
+The Red Knight shut his visor.
+He tried a lid toss, and the club knocked it into the next county. He tried Tea Break, walked round behind the man, and found when everyone had swallowed that the fellow's horse had simply hopped him out of the way.
+!{"enemy":{"n":"Red Knight · Lv 28","hp":2300,"max":2600}}
+HE'S DONE ALL THIS BEFORE.
+
+@up14
+The old man got up for the fifth time.
+And then I saw a thing I had not expected, though I have known him for years. He settled in the saddle. He stopped talking. He took that club in both hands and drove the red horse back thirty yards with six blows, every one of them exact.
+!{"enemy":{"n":"Red Knight · Lv 28","hp":1500,"max":2600}}
+THE WHITE KNIGHT: -800.
+
+@sixth14
+Then he fell off.
+He fell in the best of spirits, directly on his head, and the Red Knight wheeled, and came thundering back with no one between him and the man with the clockwork knees.
+Dennis leapt. The club met him in the air.
+!{"hp":0}
+HEALTH: 0 of 340.
+
+@dark14
+He lay on his back in the grass.
+The watch in his chest slowed. Tick. A long wait. Tick. I leaned down off my branch, and I said several things that I shall not repeat, as they do not suit my character.
+He could not hear me. The Rabbit, thrown clear and crawling, could not get to him.
+
+@key14
+His own hand could.
+It crept into the apron pocket, past the sock, past the rattle, and closed on something small and worn bright in the middle. For bad mornings. When one runs down.
+He fitted it in under his breastbone and gave it a turn.
+^ITEM USED: THE WINDING KEY|Start again from where you stopped.
+!{"hp":170}
+HEALTH: 170 of 340.
+
+@rise14
+He did not spring up.
+He rolled over on the correct shoulder, got a knee under him, and was on his way up before he had finished being down. He did not stop to feel it.
+“Oh, very good,” said the White Knight, upside down in a gorse bush. “Now do it sideways!”
+
+@slant14
+The red horse was coming again.
+The man was watching all eight places. So Dennis did not go to any of them. He let his legs go out from under him, the way he had practiced all afternoon, and fell on a long slant, corner to corner, clean across the square.
+No knight has ever been there.
+The club hit nothing at all.
+
+## Promotion
+
+@midnight14
+Midnight struck as he landed.
+!{"days":12,"hunger":60}
+COUNTDOWN: 12 DAYS. HUNGER: 60.
+He came down on the far side of the last brook, on his feet, and the grass there flashed white under him, and something began to happen to his clothes.
+
+@stitch14
+Cards came out of everywhere.
+They fluttered out of his pockets and up off the road, clubs he had folded, diamonds he had marched into a mousetrap. They stitched themselves edge to edge over the tin, with a noise like somebody shuffling, into a long stiff coat with a tall collar.
+“Aw, c'mon,” said Dennis. “I look like a magician.”
+
+@bishop14
+^PROMOTED: BISHOP|You may now go sideways and forwards at once. So can your opinions.
+!{"rank":"Bishop","crown":20,"skills":["Sir, I Just Deliver It","Extra Spicy Delivery","Tea Break",""]}
+A fourth slot opened in him, and sat waiting.
+And the little gold shape on his chest, which he had fed nothing at all, filled by two more. CROWN: 20. A title is a small crown, you see. You do not have to eat anybody for it.
+
+@skill14
+“What goes in it?” said Dennis.
+All those points. All that Nonsense, seventeen, nineteen, twenty-two of it, sitting idle since the pool of tears. It had been waiting for a man who would say a ridiculous thing and mean it.
+!{"skills":["Sir, I Just Deliver It","Extra Spicy Delivery","Tea Break","Wrong Address"]}
+^NEW SKILL: WRONG ADDRESS|Your target becomes certain it is somewhere it should not be.
+
+@address14
+The Red Knight had turned for another charge.
+Dennis stood in his card coat and did not raise a hand. He squinted up at the man, the way he had squinted at ten thousand confused people in bathrobes.
+“Sir,” he said, “are you sure this is your square?”
+The Red Knight pulled up short.
+
+@leave14
+He looked at the grass. Then at the sky.
+“This is Fourteen Burrow Lane,” said Dennis firmly. “You want the next one over.”
+“I do beg your pardon,” said the Red Knight, in real confusion. He backed his horse, apologized to a tree, and rode off the way he had come, reading the hedges for numbers.
+!{"enemy":null}
+WRONG ADDRESS. No damage. No Red Knight either.
+
+@level14a
+^LEVEL UP! LEVEL 24|3 points. Health restored.
+!{"lv":24,"xp":27600,"next":30000,"hp":350,"max":350}
+^LEVEL UP! LEVEL 25|3 points. You wear the coat quite well, actually.
+!{"lv":25,"xp":30000,"next":32500,"hp":360,"max":360}
+Nobody had been eaten. He noticed that. He stood a moment and enjoyed it.
+
+@points14a
+!{"stats":[28,13,27,24]}
+STATS: Muscle 28, Speed 13, Grit 27, Nonsense 24.
+
+@end14
+“This is as far as I go,” said the White Knight.
+Beyond the brook was no longer his business. He gathered his beehive and his mousetrap. He gave Dennis the anklets, for the sharks, and would not hear of no.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x2","Silver whistle","Knee guards","Herald's satchel","Brass bell","Dish cover","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Doorknob","Jubjub tail feather","Card Coat","Shark anklets x4"]}
+
+@wave14
+He rode away looking over his shoulder.
+About halfway to the bend he fell off. He got up. He looked back, rather anxiously, to see whether anyone was still there.
+Dennis had nothing that would do for a handkerchief. So he took off the tea cosy and waved that, and went on waving it until the old man was out of sight.
+
+@smoke14
+When he turned round, he smelled it.
+The squares ahead were black. No brooks shone between them. The trees stood up like burnt matches, and nothing sang, and a long way in, one small orange light flared and went out.
+The Rabbit's claws dug into his shoulder.
+“Mr. Pike,” it whispered. “Go back.”
+
+@ahead14
+Dennis looked at the Rabbit. Then at the black wood. Then at me, for rather a long while.
+I had stopped grinning. I do not know when.
+“Guess that's one of the ones I was savin',” said Dennis, and buttoned his coat, and walked in.
+END OF CHAPTER FOURTEEN. Next: The Girl Before.

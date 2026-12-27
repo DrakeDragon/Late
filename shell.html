@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LATE</title>
+<meta name="claude:search" content="LATE is a dark comedy LitRPG graphic novel set in a twisted Wonderland. Animated pixel-art scenes sit above the novel text, with a game stat screen, text size buttons and read-aloud.">
+<style>
+/*FONTS*/
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#0d0a17;color:#f4eee2;font-family:Atkinson,system-ui,sans-serif;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100%;max-width:520px;margin:0 auto}
+button{font:700 15px Atkinson,system-ui,sans-serif;color:#f4eee2;background:#2a2142;border:2px solid #5b4a86;border-radius:8px;min-height:44px;min-width:44px;padding:4px 10px;cursor:pointer}
+button:disabled{opacity:.35}button:focus-visible{outline:3px solid #62e6ff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="app">
+<style>
+#stage{position:relative;width:100%;aspect-ratio:256/208;max-height:52vh;margin:0 auto;flex:none;background:#000;overflow:hidden}
+@supports (width:1cqh){#stage{width:min(100%,64vh)}}
+#cv{width:100%;height:100%;image-rendering:pixelated;display:block}
+.hud{position:absolute;font-family:Atkinson,sans-serif;text-shadow:1px 1px 0 #000;display:none}
+.box{background:rgba(16,10,30,.92);border:2px solid #e8c35a;border-radius:4px;padding:3px 7px}
+#pop{left:4px;right:4px;top:4px;font-size:13px;text-align:center;line-height:1.3;z-index:2}
+#pop.on{display:block;animation:pop .6s cubic-bezier(.2,1.6,.4,1),bye .5s 6s forwards}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+#pop b{color:#ffdc6a;font-size:15px}
+/* Stats live under the picture so nothing covers the art. Fixed height keeps page breaks steady. */
+#bar{flex:none;height:54px;padding:3px 6px;background:#150f26;border-bottom:1px solid #2c2246;font-size:12px;line-height:1.2;overflow:hidden}
+#bar .row{display:flex;gap:6px;align-items:center;height:23px;visibility:hidden}
+#bar .row+.row{margin-top:2px}
+.boot #bar .row{visibility:visible}
+#name{font-weight:700;white-space:nowrap}
+.meter{flex:1;min-width:0;position:relative;height:18px;background:#3a2a3a;border-radius:3px;overflow:hidden}
+.meter i{position:absolute;left:0;top:0;bottom:0;display:block}
+.meter>span{position:relative;display:block;text-align:center;line-height:18px;font-size:11px;white-space:nowrap;text-shadow:1px 1px 0 #000}
+#clock{cursor:pointer;white-space:nowrap;border:1px solid #e8c35a;border-radius:4px;padding:2px 5px}
+#clock b{color:#ff7a8a;font-size:13px}
+#hunger{display:flex;align-items:center;gap:4px}
+#hunger em{display:block;width:36px;height:8px;border:1px solid #e8c35a;background:#1a1026}
+#hunger i{display:block;height:100%;background:#ff9b4a}
+#crown{display:none;align-items:center;gap:3px;color:#ffdc6a}#crown.on{display:flex}#crown i{display:block;width:30px;height:6px;background:#3a2458}#crown em{display:block;height:100%;background:#ffdc6a}
+#enemy{display:none}
+#enemy.on{display:block}
+#enemy.struck{animation:struck .45s}
+@keyframes struck{15%{transform:translateX(-6px);filter:brightness(2)}35%{transform:translateX(5px)}55%{transform:translateX(-3px)}75%{transform:translateX(2px)}}
+.fight #hunger,.fight #crown{display:none}
+#slots{display:flex;gap:3px;margin-left:auto}
+#slots span{width:23px;height:23px;border:2px dashed #7d6aa8;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:13px}#slots span.full{border-style:solid;border-color:#e8c35a}
+#sheet{position:fixed;inset:10px;max-width:500px;margin:0 auto;font-size:17px;line-height:1.7;overflow:auto;z-index:3;background:#140d26;padding:14px}
+#sheet.on{display:block}
+#sheet table{width:100%;border-collapse:collapse}#sheet td{border-bottom:1px solid #4a3a6a;padding:1px 0}#sheet td+td{text-align:right}
+</style>
+<div id="stage">
+ <canvas id="cv" width="256" height="208" role="img" aria-label="Animated pixel art of the current scene"></canvas>
+ <div class="hud box" id="pop"><b id="poph"></b><br><span id="popb"></span></div>
+</div>
+<div id="bar">
+ <div class="row st"><div id="name"></div><div class="meter"><i id="hpb" style="background:#a8283c"></i><span>HP <span id="hpn"></span></span></div><div class="meter"><i id="xpb" style="background:#1f6f8a"></i><span>XP <span id="xpn"></span></span></div><div id="clock" role="button" tabindex="0" aria-label="Open character sheet">⌚ <b id="days">--</b> ▸</div></div>
+ <div class="row st"><div id="hunger" title="Hunger"><span>Hunger</span><em><i id="hunger-fill"></i></em></div><div id="crown" title="Crown"><b>♛</b><i><em id="crownb"></em></i><span id="crownn"></span></div><div id="enemy" class="meter"><i id="ebar" style="width:100%;background:#a8283c"></i><span id="ename"></span></div><div id="slots" title="Skills"><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+</div>
+<style>
+#tools{display:flex;gap:5px;align-items:center;padding:4px 8px;border-bottom:1px solid #2c2246;flex:none}
+#where{flex:1;min-width:0;white-space:pre-line;overflow:hidden;font:700 13px/1.25 Atkinson,sans-serif;max-height:51px;color:#c9b8ee}
+#page{flex:1;min-height:0;overflow-y:auto;padding:9px 16px;line-height:1.65}
+#page p{margin-bottom:.75em}#page p:last-child{margin-bottom:0}
+#page p.sys{font-weight:700;color:#8ff0ff;border-left:4px solid #62e6ff;padding-left:10px}
+#page span.say{background:#e8c35a;color:#120c20;border-radius:3px}
+#nav{display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #2c2246;flex:none}
+#nav button{flex:1;font-size:17px}#nav #next{background:#6a2f8f;border-color:#d58cff;flex:2}
+#meas{position:absolute;visibility:hidden;left:-9999px;top:0}
+</style>
+<div id="tools"><button id="menu" aria-label="Title screen">☰</button><div id="where"></div>
+ <button id="small" aria-label="Smaller text">A−</button><button id="big" aria-label="Bigger text" style="font-size:20px">A+</button><button id="read" aria-label="Read this page aloud">🔊</button></div>
+<div id="page" aria-live="polite"></div>
+ <div class="hud box" id="sheet">
+  <b id="sh-title"></b>
+  <table id="sh-rows"></table>
+  <p style="margin:6px 0"><b>New to LitRPG?</b> Stats are numbers for what a hero can do. Fighting earns XP, XP earns levels, and levels raise the stats.</p>
+  <button id="close">Close</button></div>
+<style>
+#title{position:fixed;inset:0;z-index:5;background:#05030f;display:none;flex-direction:column;align-items:center;overflow-y:auto}
+#title.on{display:flex}
+#tcv{width:min(100%,520px,62vh);aspect-ratio:256/208;image-rendering:pixelated;flex:none}
+#title h1{font:700 clamp(56px,20vw,96px)/1 Pixelify,monospace;letter-spacing:.14em;text-indent:.14em;color:#ffdc6a;text-shadow:4px 4px 0 #a3243b,8px 8px 0 #000;margin-top:6px}
+#title h3{font:700 19px/1.3 Atkinson,sans-serif;color:#8ff0ff;margin-top:14px;text-align:center}
+#title h2{font:700 17px/1.4 Atkinson,sans-serif;color:#d9ccff;text-align:center;padding:10px 24px 14px}
+#title .btns{display:flex;flex-direction:column;gap:9px;width:min(86%,340px);padding-bottom:calc(20px + env(safe-area-inset-bottom));flex:none}
+#title .btns button{font-size:17px;min-height:48px}
+#begin,#cont{background:#6a2f8f;border-color:#d58cff}
+#chapters{display:none;flex-direction:column;gap:6px}#chapters.on{display:flex}
+</style>
+<style>
+/* Phone turned sideways: picture on the left, words on the right. */
+@media (orientation:landscape) and (max-height:560px){
+ #app{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;max-width:none}
+ #stage{grid-column:1;grid-row:1/-1;width:min(50vw,calc(100vh*256/208));width:min(50vw,calc(100dvh*256/208));max-height:100%;height:auto;align-self:center;margin:0}
+ #bar{grid-column:2;grid-row:1}#tools{grid-column:2;grid-row:2;padding:3px 8px}#page{grid-column:2;grid-row:3;padding:6px 12px;line-height:1.5}#nav{grid-column:2;grid-row:4;padding:5px 8px calc(5px + env(safe-area-inset-bottom))}
+ #title{justify-content:flex-start}#bar{font-size:11px}#bar .meter>span{font-size:10px}#bar .row{gap:4px}#tcv{width:min(60vh,360px)}
+}
+</style>
+<div id="title"><canvas id="tcv" width="256" height="208" role="img" aria-label="A giant ticking pocket watch with a grin, Dennis and the White Rabbit falling past it"></canvas>
+ <h1>LATE</h1><h3>by Silas Mercury Hatherly</h3><h2>He hit the White Rabbit.<br>Now he has the job.</h2>
+ <div class="btns"><button id="cont"></button><button id="begin"></button><button id="pick">Chapters</button><div id="chapters"></div><button id="tsize"></button></div></div>
+<div id="nav"><button id="prev">◀ Back</button><button id="next">Next ▶</button></div>
+</div>
+<script>
+/*STORY*/
+/*ART*/
+/*SCENES*/
+/*CH2*//*SHOTS*/
+/*SHOTS3*/
+/*SHOTS4*/
+/*SHOTS5*/
+/*SHOTS6*/
+/*SHOTS7*/
+/*SHOTS8*/
+/*SHOTS9*/
+/*SHOTS10*/
+/*SHOTS11*/
+/*SHOTS12*/
+/*SHOTS13*/
+/*SHOTS14*/
+/*SHOTS15*/
+/*SHOTS16*/
+/*SHOTS17*/
+/*SHOTS18*/
+/*SHOTS19*/
+/*SHOTS20*/
+/*SHOTS21*/
+/*SHOTS22*/
+/*SHOTS23*/
+/*SHOTS24*/
+/*SHOTS25*/
+/*SHOTS26*/
+/*SHOTS27*/
+/*SHOTS28*/
+/*SHOTS29*/
+/*SHOTS30*/
+/*BOOK*/
+/*MAIN*/
+</script></body></html>

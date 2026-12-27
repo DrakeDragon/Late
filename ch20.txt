@@ -1,0 +1,344 @@
+## Sad school
+
+@morning20
+The coat was mended by morning.
+Mrs. Stag had done it in the night with forty helpers and the leather off one wing. The cards were stitched back where they belonged, or near it. The thorns still stood up along the seams, and now it shed rain.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Jabberwock claws x3","Eye lamp"]}
+COAT REPAIRED: now with leather. Tin armor: still gone.
+
+@knife20
+The Walrus came to look at the glaive.
+He looked a long while at the small blade on the end of it, which had been his, and which he had asked to have back.
+“I can cut it off,” said Dennis.
+“No,” said the Walrus, and blew his nose. “No. I know where it has been. Let it go somewhere better.”
+
+@lesson20
+“You need lessons,” said the Rabbit.
+It said this from the bed, which it had not left since breakfast. “A Bishop who can only hit is a Pawn with a tall hat. I know a school.”
+“I did school.”
+“Did you finish it?”
+Dennis found something to do with his cap.
+
+@cliff20
+The school was at the end of the land.
+There was a cliff, and a great deal of grey sea under it, and on a flat rock sat the saddest person I know, sighing as if his heart would break. He has been sighing like that for a very long time, and it has never once broken.
+
+@turtle20
+He had the shell of a turtle and the head and hind hoofs of a calf.
+“Once,” said the Mock Turtle, and stopped to weep, “I was a real Turtle.”
+^THE MOCK TURTLE · HEADMASTER|Level: he used to have one.
+
+@gryphon20
+Something dropped out of the sky and stood on the other rock.
+It had an eagle's head and a lion's everything else, and the manner of a man who teaches physical education and resents being asked to teach anything further.
+“Tuition,” said the Gryphon, and held out a claw.
+
+@pay20
+Dennis gave him the three Jabberwock claws.
+The Gryphon bit one, nodded, and tucked all three under his wing.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp"]}
+“That buys you four days,” he said. “Hjckrrh.” I have never found out what he means by it.
+
+@timetable20
+The Mock Turtle read out the timetable.
+“Falling Down,” he said, “and Getting Up. Then Distraction, Derision, and Soup. Then, on the fourth day, if you are still with us,” and here he broke down altogether, “Memory.”
+Dennis, who had been smiling at Soup, stopped.
+
+## Falling down
+
+@spar20
+“Come at me,” said the Gryphon.
+“I don't wanna hurt nobody for practice.”
+The Gryphon considered this with his head on one side. Then he hit Dennis so hard with his hind end that Dennis left the rock.
+!{"hp":400,"enemy":{"n":"The Gryphon · Lv 45","hp":2000,"max":2000}}
+HEALTH: 400 of 490.
+
+@fall20
+He fell down.
+He got up. He fell down again, in another direction. By noon he had fallen on every part of the cliff that would hold a person and one that would not.
+!{"hp":220}
+HEALTH: 220 of 490. FALLS: 31.
+
+@wrong20
+“You get up like a tired man,” said the Gryphon.
+“I am a tired man.”
+“You get up as if somebody will mind if you don't. Who minds?”
+Dennis lay on his back and thought about it, and did not have to think long. There was a spoon sticking up over the nearest rock.
+
+@up20
+He got up.
+It was not any quicker. It was only different. He came up with his weight over his feet and the glaive already across him, the way a man comes up when there is someone standing behind.
+The Gryphon's next blow rang off the haft.
+
+@gets20
+^PASSIVE LEARNED: GETS UP|Once in a fight, when you would stay down, you don't.
+“There,” said the Gryphon, deeply annoyed. “Now we can start.”
+
+@tea20
+!{"enemy":null}
+Lunch was soup.
+It was not dinner and it was not from anybody. It was turtle soup with no turtle in it, which the headmaster insisted upon, weeping into the pot to save salt.
+!{"hp":490}
+He had Tea Break after, for manners.
+The Turtle watched him do it, the little finger out.
+“Where did you learn that?” said the Turtle, in quite a different voice.
+“Bought it.”
+“Ah,” said the Turtle, and did not ask what with, and ladled him a second bowl.
+It is the only time I have seen him give anyone seconds.
+
+
+@derision20
+“Derision,” said the Turtle, “is the art of saying a true thing to a person while he is busy.”
+He looked round for somebody to demonstrate. His wet eyes came to rest on me.
+
+@cat20
+I said I did not take requests.
+“Please,” said Dennis. “I wanna see you do one.”
+So I told him that he stood like a coat rack, that he swung as though the air owed him money, and that a man with Nonsense thirty-seven had no business being so literal. He swung at me without thinking. He was off balance for a full second.
+
+@derision20b
+“See?” said the Turtle, through tears. “While he is busy.”
+^SKILL NOTE: DERISION|Nonsense now works on an enemy's balance. Talk while you hit.
+
+@mine20
+!{"enemy":{"n":"The Gryphon · Lv 45","hp":2000,"max":2000}}
+Dennis tried it on the Gryphon that afternoon.
+“Your mama,” he began, and stopped, and could not do it. He tried again.
+“You been lickin' your own back end all mornin'. I seen you.”
+The Gryphon whipped round, outraged, to deny it.
+
+@hit20
+The flat of the glaive caught him under the beak.
+!{"enemy":{"n":"The Gryphon · Lv 45","hp":1500,"max":2000}}
+That made the first clean hit of the term. Both of them were so surprised that they stood looking at each other until the Turtle asked, sobbing, whether that was all.
+
+@midnight20a
+!{"enemy":null}
+The sun fell off the edge of the cliff.
+!{"days":14,"hunger":25}
+COUNTDOWN: 14 DAYS. HUNGER: 25.
+He fed the Hole a broken chair out of the school, and it took the chair without complaint.
+
+## The quadrille
+
+@dance20
+On the second day there was Distraction.
+“It is a dance,” said the Turtle, and for once he brightened. “The Lobster Quadrille. You advance twice. You change lobsters.”
+“And then what?”
+“Then they try to take your fingers off.”
+
+@line20
+Two lines of lobsters came up out of the surf.
+They were the color of a sunburn and they advanced in perfect time, clacking. Dennis has not danced since a cousin's wedding, and he did not dance then.
+“Which one's my partner?” he shouted.
+“All of them,” said the Turtle. “Be polite.”
+!{"enemy":{"n":"The Lobster Quadrille","hp":900,"max":900}}
+^DRILL: CHANGE PARTNERS|Do not count the beats. Feel them.
+
+@pinch20
+He counted the beats.
+One took him by the ear and one by the seat of the trousers, and a third got both claws round the glaive and would not give it back.
+!{"hp":390}
+HEALTH: 390 of 490.
+
+@steps20
+Bill the Lizard had come to watch.
+“It's three and a turn, Mr. Pike,” he called. “Three and a turn, sir, not four!”
+“How you know that?”
+“I was young once,” said Bill, with dignity, and did a step.
+
+@dance20b
+Three and a turn.
+On the turn the lobsters had their backs to him. He went through them on the slant with the ladle end and they went up one after another into the air, still in time.
+!{"enemy":{"n":"The Lobster Quadrille","hp":310,"max":900}}
+
+@dance20c
+The last one he spoke to.
+“Your partner's prettier than you,” said Dennis. The lobster stopped dead to look, and he scooped it up with the lunch tray and set it back in the sea.
+!{"enemy":{"n":"The Lobster Quadrille","hp":0,"max":900}}
+None of them was hurt past soreness. That was on the timetable too.
+
+@rabbitwatch20
+!{"enemy":null}
+The Rabbit had watched from a heap of blankets.
+It clapped. It clapped three times, and then its paws stopped a little apart and stayed there, and the Dormouse reached over and put them in its lap.
+Dennis saw that with a lobster still in his hand.
+
+@midnight20b
+!{"enemy":null,"days":13,"hunger":30}
+COUNTDOWN: 13 DAYS. HUNGER: 30.
+
+## Getting through
+
+@day320
+The third day was all three at once.
+The Gryphon came from above, the lobsters came from below, and the Turtle stood between them reading out his mistakes in a tragic voice.
+!{"enemy":{"n":"The Gryphon · Lv 45","hp":2000,"max":2000}}
+
+@down320
+He went down in the first minute.
+!{"hp":60}
+HEALTH: 60 of 490.
+He was on his face with sand in his mouth and no particular wish to be anywhere else. It was a good place. Nothing in it needed him right this second.
+
+@gets320
+The spoon rang.
+It was only the Dormouse, banging on a rock, not looking at him, banging as she had been taught to bang for soup.
+GETS UP.
+
+@storm320
+He came up talking.
+He told the Gryphon he had feathers like a mop. He did three and a turn through the lobsters. He took the Gryphon's dive on the tray, let himself fall on purpose, and while the Gryphon was busy being pleased, put a boot in his wing.
+!{"enemy":{"n":"The Gryphon · Lv 45","hp":800,"max":2000},"hp":200}
+
+@win320
+Knight's Leap off the rock, Trimmer at the top of it.
+When the feathers settled the Gryphon was sitting on the sand with a great bald stripe from neck to tail, and the edge of the glaive an inch from his beak.
+!{"enemy":{"n":"The Gryphon · Lv 45","hp":0,"max":2000}}
+The blade stopped there. It stopped without any trouble at all.
+
+@pass320
+“Hjckrrh,” said the Gryphon thoughtfully. “Pass.”
+!{"enemy":null,"days":12,"hunger":40,"hp":490}
+^ACHIEVEMENT: CONTINUING EDUCATION|Forty-four, and finally finished a class.
+
+## Who Dennis is
+
+@last20
+On the fourth day the Turtle did not cry at first.
+He sat on his rock and looked at the sea, and Dennis sat by him with the Rabbit's blanket over both their knees, because it was cold, and they waited for the lesson to begin.
+
+@turtlestory20
+“I had a school under the sea,” said the Mock Turtle. “I had a master, an old one. I can tell you that I had him.”
+“What was he like?”
+The Turtle opened his mouth, and held it open, and nothing came.
+
+@mock20
+“That is what Mock means,” he said. “I have the shell. I know the names of the things that happened. I have lost what it was like to be there, and so I cry, to be on the safe side.”
+
+@rattle20
+Dennis did not say anything for a while.
+He knows that once he had a tenth birthday, because he wrote down that he sold it. He knows somebody taught him to tuck a bed. There is a hole where each of those goes, and he had been walking round them carefully.
+
+@ask20
+“Can you get 'em back?”
+“No,” said the Turtle.
+“Then what's the lesson?”
+“The lesson,” said the Turtle, “is who else was there.”
+
+@circle20
+It was not a thing Dennis would have arranged.
+But Bill had already sat down, and Mrs. Stag, and the Walrus, taking up the room of three. The oysters came up in a row. The Two of Diamonds stood at the back, not looking at anybody.
+
+@tell20
+“You shared your pizza,” said Bill, “when you had nothing else to eat.”
+“You dug till your nails come off,” said Mrs. Stag.
+“You put down the knife,” said the smallest oyster.
+
+@tell20b
+The Walrus said something about a napkin and could not get through it.
+The Rose Tree said he had trodden on its roots and apologized, which nobody ever had. The pig had no remarks and leaned on his leg.
+
+@two20
+The Two of Diamonds was last.
+“You fed a man to it,” he said.
+Nobody moved. Dennis did not ask him to stop.
+“And then you told us,” said the Two. “I served with him. He would have liked being told about.”
+
+@tell20c
+“What was he like?” said Dennis.
+The Two looked surprised. He stood a moment. Then he sat down, for the first time, and told them about a man who drew on his own mustache with the end of a burnt match, and could not get the two sides the same.
+
+@write20
+Dennis wrote it all down.
+He wrote it with his tongue in the corner of his mouth, slowly, on the backs of old order slips. He put the Nine at the top.
+It took until the light failed. People came back to add things. Mrs. Stag came back about the nails. Bill came back twice, once to say the pizza had been pepperoni and once to say he was not certain. The Walrus sent an oyster with a message, which was that the napkin should go down even if he could not talk about it.
+Dennis put down the napkin.
+^WHO DENNIS IS|A list kept by other people. It cannot be spent.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list"]}
+
+@cat20b
+He did not ask me for my line.
+I had been at the back, being a grin. I have a great many things on him, and most of them are what he did not know was watching.
+“Cat?” he said, without looking round.
+“You looked both ways,” I said. “On the road. You looked both ways first.”
+
+@quiet20
+The pencil stopped.
+He held it over the paper. He could have asked me then. I believe he knew that I would have to answer.
+He wrote it down instead, and drew a line under it.
+
+## Gears
+
+@night20
+That night the eye lamp burned on the rock.
+It gave an orange light, good for reading. He was going over his list when something behind him coughed, and went on coughing, and something rang on the stone.
+
+@gear20
+It was a wheel, no bigger than a comfit.
+Another lay by it, and a little coiled spring. The Rabbit was sweeping them together with the side of its paw, in a great hurry, to get them under the blanket.
+
+@caught20
+“What's that?”
+“Crumbs.”
+“Them are gears.”
+The Rabbit looked at the gears, and at Dennis, and gave up sweeping.
+
+@truth20
+“I am dying, Mr. Pike,” it said.
+It said it in its ordinary voice, the one it uses for being late. “I have been since your motorcar. There are only so many pieces in a Rabbit, and I have been leaving them about.”
+
+@knees20
+Dennis looked down.
+He looked at his own knees, that have not hurt him once since the surgery, that go off on the slant whenever he asks. He put a hand on each.
+“These yours,” he said.
+“They were very good ones.”
+
+@giveback20
+“Take 'em out.”
+“Certainly not.”
+“Take 'em out! Put 'em back. I walked bad for years, I can walk bad.”
+“And carry me how?” said the Rabbit.
+
+@sorry20
+He did not have anything for that.
+He sat with his back to it for a while, and his shoulders went. When he could, he said, “I hit you with my car.”
+He has said sorry before, on the first night, fast, to a stranger. This time he took the whole of it.
+
+@answer20
+The Rabbit waited until he had done.
+“You did,” it said. “And then you stopped. Do you know how many people stop?”
+
+@long20
+“How long you got?”
+“Longer than a fortnight, if I am careful, and I am careful. I have been saving one thing.”
+“What thing?”
+“Seconds,” said the Rabbit, and shut its eyes, and would not be drawn.
+
+@blanket20
+He tucked the blanket under its chin.
+He did it neatly, corners and all. He does not know who taught him. He knows now that somebody is going to remember that he did it.
+
+@level20a
+^LEVEL UP! LEVEL 39|3 points. For falling down.
+!{"lv":39,"xp":74100,"next":78000,"hp":500,"max":500}
+^LEVEL UP! LEVEL 40|3 more. For getting up.
+!{"lv":40,"xp":78000,"next":82000,"hp":510,"max":510}
+^LEVEL UP! LEVEL 41|3 more. For not asking for any of it back.
+!{"lv":41,"xp":82000,"next":86100,"hp":520,"max":520}
+
+@points20a
+!{"stats":[44,29,27,40]}
+STATS: Muscle 44, Speed 29, Grit 27, Nonsense 40.
+“Grit's stuck,” said Dennis. I told him Grit was not the sort of thing one gets at school.
+
+@scout20
+On the hill above the school there was a light.
+It was gone almost at once. It was a small figure with two hats on, one on top of the other, and it had been counting how many of them were out here and not at home.
+
+@end20
+Dennis did not see it. I did.
+!{"days":11,"hunger":50}
+COUNTDOWN: 11 DAYS. HUNGER: 50.
+I looked at him asleep sitting up, with his list in his hand, and I tried to decide whether to wake him. I am still deciding when I ought to have finished.
+END OF CHAPTER TWENTY. Next: Castling.

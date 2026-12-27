@@ -1,0 +1,284 @@
+## Red paint
+
+@hedge7
+The hedge did not want him through it.
+He went through it. He went through with the lid first and the ladle second and the rest of him complaining, and Large Pepperoni trotted under the whole thing without getting a leaf on her, which he found insulting.
+^A NEW AREA|The Queen's Rose Walk. Keep off the grass. Keep off everything.
+
+@painting7
+There was a rose tree on the other side, taller than a garage, and it was covered in white roses as big as hubcaps.
+Three gardeners were painting them red.
+They were cards, spades this time, flat and frantic, up ladders with buckets. The Seven slopped. The Five nagged. The Two held the ladder and did most of the worrying, on account of being a two.
+“Hurry,” said the Five. “Hurry, hurry, hurry.”
+
+@spot7
+Dennis stepped on a twig.
+All three looked round. All three saw the lid, the oven mitts, the ladle, the burnt sneakers and the general size of him.
+The Seven dropped his brush. The Five threw himself flat on the grass, face down, which for a card is a way of not being there.
+The Two fell off the ladder.
+
+@beg7
+“Please go,” said the Two, from the ground.
+“I just got here.”
+“Yes. Please stop doing it.”
+“I'm not gonna hurt you.”
+“It isn't what you'll do,” said the Five, into the lawn. “It's that you're him. You're the Hole. There are posters being drawn.”
+
+@why7
+Dennis sat down on an upturned pot, because he has learned that people tell you more if you are lower than they are.
+It came out in a rush. They were supposed to plant a red tree. They planted a white one by mistake, a whole year ago, and had been painting it every week since. Tomorrow was inspection.
+“And if she sees white?”
+The Seven drew a finger across where his neck would be, if he had one.
+“For a flower,” said Dennis.
+“For the wrong flower.”
+Dennis looked up the tree. You could see the old coats where the rain had got at them, red over pink over red, fifty-two weeks of somebody hoping.
+“You do all that yourselves?”
+“Who else would?” said the Five.
+He knows something about that. He once wore the same stain on the same work shirt for a month, turned a little to the left, so the manager would not see.
+“Okay,” said Dennis. “I ain't gonna judge nobody's cover-up.”
+
+@cat7
+While they argued about whose mistake it was, Dennis turned his back on them and looked up into the tree.
+“Cat.”
+“I am very busy.”
+“What were you doing on the road?”
+He did not ask it loud. He asked it the way you ask somebody about money. I want to be accurate here, since accuracy is the whole of my profession.
+
+@grin7
+I was watching the road.
+It is an excellent road. It goes to many places, and on the night in question it had one small hatchback on it, coming along fast, driven by a man with a cold pizza and nothing whatever waiting for him afterward.
+“That's not an answer.”
+“It is not a lie, either,” I said, and took my body away, and left him the grin to argue with.
+Dennis looked at the grin a good while. Then he put it somewhere for later. I did not care for how carefully he put it.
+
+@deal7
+“Okay,” he said, turning back. “Here's the deal. I got a room that's a kitchen and a room that's a lawn. I could use a room with something nice in it.”
+“You want to feed us to it.”
+“I don't feed it nothing that talks. Ask the beetles.”
+The Two looked at the Five. The Five took his face out of the grass.
+“And the inspection?”
+“Can't inspect a tree that ain't here.”
+
+@brush7
+It was a good plan. It might have gone smoothly if the Seven, out of habit, had not reached up while they were talking and put one more stroke of red on the lowest rose.
+The rose turned its head.
+It had not had a head a moment ago. Now it had one, and in the middle of it, rows and rows of little curved thorns, set like teeth.
+It took the brush. Then it took the bucket. Then it looked at all of us.
+
+## The roses bite
+
+@rose7
+^FIGHT: THE ROSE TREE|One year of being painted every single week. It has had enough.
+!{"enemy":{"n":"The Rose Tree · Lv 11","hp":600,"max":600}}
+“WHITE,” said the rose tree, with about forty mouths. “WE. WERE. WHITE.”
+“I didn't paint you!”
+“YOU ARE STANDING WITH THEM.”
+
+@lash7
+A vine came round like a garden hose with a grudge.
+Dennis got the lid to it, and the thorns skated off with a noise like a fork on a plate. The second vine came in under the first. He did not have a second lid.
+!{"hp":152}
+HEALTH: 152 of 190.
+“Ma'am,” said Dennis, to the tree, in his porch voice, the one for people who answer the door already angry. “I hear you. That's a long time. I'd be hot too.”
+The vines stopped. Forty mouths considered him.
+“WHAT WOULD YOU KNOW,” said the tree, “ABOUT BEING MADE TO WEAR RED FOR A YEAR?”
+Dennis looked down at his work shirt. The third vine took him while he was looking.
+
+@shields7
+The gardeners had a method. When the vines came, they stood edge on, which made them nearly impossible to hit, and when the vines went by they turned flat again.
+“Get behind us!” cried the Two, and stood edge on in front of Dennis, who is not a narrow man.
+“Kid. I appreciate it.”
+
+@wrap7
+Something had him by the ankle.
+It went up his leg in three turns, pulled, and put him on his back, and began to drag him across the lawn toward the trunk, where the biggest mouth of all was opening, unhurried, the size of a bathtub.
+!{"hp":96}
+HEALTH: 96 of 190.
+“Cat! Cat, how big is that!”
+“Big enough.”
+
+@pizza7
+He still had his arm free.
+He had been throwing things from that arm for four years, onto porches, over gates, past dogs. He sent the lid flat and spinning, low, and it went round the trunk and took off five stems on the way past and came back to his mitt like it had somewhere it needed to be.
+^SKILL: PIZZA TOSS|Now with a lid. Returns to sender.
+!{"enemy":{"n":"The Rose Tree · Lv 11","hp":410,"max":600}}
+The vine on his leg let go.
+
+@midnight7
+And in the middle of all that, from inside his own chest, the watch began to strike.
+It does not care what you are doing. It struck twelve while he lay in the grass, each one going through him like a truck over a bridge, and the roses all stopped to listen.
+!{"days":8}
+COUNTDOWN: 8 DAYS.
+“Not now,” said Dennis, to his sternum.
+
+@bucket7
+The Seven's spare bucket was beside his head.
+He eyed the bucket. He looked at the tree, which hated red with a year's worth of hating. He has been rude to a great many people and knows exactly where it goes in.
+“Hey,” said Dennis. “You look good in this color.”
+He threw the whole bucket.
+
+@scream7
+The tree lost its mind.
+Red ran down it in sheets. Every mouth turned away from Dennis and began trying to lick its neighbor clean, biting petals, tangling stems, yanking itself three ways at once.
+!{"enemy":{"n":"The Rose Tree · Lv 11","hp":260,"max":600}}
+CRUEL, BUT EFFECTIVE. -150.
+
+@lv9
+The number over his head turned over while he was still wiping his eyes.
+^LEVEL UP! LEVEL 9|3 points. Health restored.
+!{"lv":9,"xp":3600,"next":4500,"hp":200,"max":200}
+
+@points9
+No discussion. He is past discussing.
+One in Muscle, one in Grit, and the third in Nonsense, fast, while looking the other way, like a man tipping somebody he does not wish to make eye contact with.
+!{"stats":[12,2,20,8]}
+STATS: Muscle 12, Speed 2, Grit 20, Nonsense 8.
+
+@charge7
+“The root!” yelled the Five. He had got up. Good for him. “Get the root!”
+Dennis put his head down and went in under the whole thrashing mess. He does not run well. His knees have opinions. He ran anyway, and the thorns had their say all up his back.
+!{"hp":130}
+HEALTH: 130 of 200.
+
+@dig7
+At the bottom of the trunk was one root thicker than the others, pale, and going somewhere important.
+He did not have a shovel. He had a thimble and a box cutter and two oven mitts, and he went at the dirt with all of them like a man looking for his keys.
+!{"enemy":{"n":"The Rose Tree · Lv 11","hp":90,"max":600}}
+ROOT EXPOSED.
+
+@knife7
+He laid the blade against it.
+Everything stopped. Forty mouths hung over him, dripping red, close enough that he could smell them, and it was a lovely smell, which made it worse.
+“Do it,” whispered the Seven. “Do it, do it.”
+I will admit the watch was very much for it too.
+
+@talk7
+“Were you white before they planted you here?” said Dennis.
+The nearest rose considered the question. It seemed surprised to get one.
+“WE WERE ALWAYS WHITE.”
+“So be white. In my place nobody paints nothing.” He held the knife where it was. “You quit biting my people. I quit anybody touching you with a brush.”
+“WHO ARE YOUR PEOPLE?”
+
+@people7
+He had to think, and then it turned out he did not have to think very long.
+“A rabbit. A lizard that's got no depth perception. A pig. Forty kids and their folks.” He nodded at the three spades. “These three idiots, if they want.”
+The Two made a small wet noise.
+
+@yield7
+The rose tree closed its mouths one at a time.
+It stood there a moment being only a tree. Then it pulled its own roots up out of the Queen's lawn, with a great tearing, and asked where he wanted it.
+!{"enemy":null}
+VICTORY. +800 XP. Nobody lost a head.
+
+@claim7
+The gold line ran out of his chest and around the lot of them.
+Red paint flaked off the roses like old skin, and underneath they were so white that Dennis stopped talking for almost a minute.
+^ROOM CLAIMED: THE ROSE ROOM|Third room. Tenants: one tree, three gardeners. Do not bring paint.
+!{"dungeon":"3 rooms: Kitchen, Moss Garden, Rose Room · 1 trap","days":9,"xp":4300}
+ROOM CLAIMED. +700 XP.
+
+@card3
+ROOM STATUS: THE ROSE ROOM.
+LIVES HERE: one tree and three gardeners.
+FIGHTS WITH: teeth and thorns.
+DO NOT: bring paint.
+COUNTDOWN: 9 DAYS.
+^LOOT: THE THORN JACKET|Woven as a thank you. Anything that grabs you regrets it.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket"]}
+
+## Knighted
+
+@forge7
+The gardeners could not stop being grateful. It was unbearable.
+By supper they had hammered the Club Patrol's leftover tin into a chest plate, bent a watering can into a shoulder guard, and punched a chin strap onto one of the helmets. The beetle children held things. Bill held a hammer and was asked, politely, to put it down.
+
+@suit7
+Dennis put it all on over the Thorn Jacket, which went over the Slice of Life shirt, which he would not take off and would not say why.
+He studied himself in the back of the big lid for some time.
+The pig sniffed the shin guard, which had been a soup can, and licked it, and made up her mind to love it.
+“I look like a recycling bin.”
+“You look,” said the Rabbit, from the doorway, “like a problem.”
+
+@rabbit7
+It was on its feet. I had not seen it on its feet since the beach.
+It did not look well. It coughed, and a small brass gear came out into its paw, and it looked at the gear and put it in its waistcoat pocket without comment, as if it were a ticket stub.
+“You should be in bed,” said Dennis.
+“I should have been a great many places. Kneel.”
+
+@kneel7
+“I ain't kneeling.”
+“You have carried me on your back through a sea, a race and a kitchen fire. You may get down on one knee for one minute.”
+He got down. It took a while, and his knee said a few things, and everybody in the room was kind enough to look elsewhere.
+
+@dub7
+The Rabbit did not have a sword. It had the white fan.
+It tapped him once on each shoulder, and the fan did what it does, and he shrank an inch and a half.
+“Sorry,” said the Rabbit. “Habit.” It tapped him back up again. “Dennis Pike. You stopped. It is the only thing about you I would not change. Get up.”
+I did not have a joke ready. It is possible I had something in my eye.
+
+@lv10
+The watch struck once, though it was nowhere near one o'clock.
+KNIGHTED. +200 XP.
+^LEVEL UP! LEVEL 10|3 points. Health restored.
+!{"lv":10,"xp":4500,"next":5500,"hp":210,"max":210}
+
+@points10
+Muscle. Grit. Nonsense.
+He did not even look up. I purred anyway.
+!{"stats":[13,2,21,9]}
+STATS: Muscle 13, Speed 2, Grit 21, Nonsense 9.
+
+@rank7
+Then the letters over his head did something they had never done. The word Pawn fell off.
+It hit the floor and broke. Another came down in its place and screwed itself in.
+^RANK UP: KNIGHT|One new skill slot. You may now move in ways that make no sense.
+!{"rank":"Knight"}
+“Knight,” said Dennis. He said it again, more quietly, to make sure nobody was going to take it back.
+
+@slot7
+There were three empty circles where there had been two.
+Pepper Cloud, which had been sitting on the bench since the night of the Cook, stood up, brushed itself off, and climbed into the third one.
+^SKILL EQUIPPED: PEPPER CLOUD|Blind a room. Bring your own tissues.
+!{"skills":["Sir, I Just Deliver It","Pizza Toss","Pepper Cloud"]}
+
+@rule7
+There was a second thing that came with the rank.
+^KNIGHT'S LEAP|Two forward, one to the side. You cannot go anywhere in a straight line, and neither can they stop you.
+“What's that mean, two forward, one to the side?”
+The Five drew it in the dirt. Dennis studied the drawing as though it were a tax form.
+
+@leap7
+He tried it in the garden.
+He bent his knees, and the knees, for once in their lives, had nothing to say. He went up over the rose tree, clean over it, the whole clanking bin of him, with the pig watching and her mouth open.
+
+@turn7
+At the top of it he turned a hard left.
+There was nothing to turn on. There was only air. He turned anyway, because that is the rule, and came down exactly where he had not been looking.
+
+@crash7
+On the wheelbarrow.
+“That's one!” said the Two, who was keeping score.
+By the ninth try he could land it on a flowerpot. By the twelfth he landed it behind me, and said “Boo,” and I left three of my legs on the ceiling.
+
+@night7
+Before he lay down he went back to the kitchen wall and read it through. Mom. Alder Street. Hatchback. Doors, question mark.
+He stood there with the charcoal for a while. Under it all he wrote: stopped. Then he studied the word, as though somebody else had put it there, and left it.
+“You want to talk about it?” said the Rabbit, not opening its eyes.
+“Nope.”
+“Good. Neither do I.”
+They did not talk about it for some minutes, together.
+He slept in the Rose Room with his armor on.
+The white blooms leaned over him.
+One of them came down very close to his face, opened its thorns, thought better of it, and only breathed there. It smelled of an actual rose. He had delivered a great many to other people, on the fourteenth of February, tucked under a pizza, and had never once stopped to smell one.
+“Hey,” he told it, with his eyes shut. “You did all right today.”
+The rose turned pink. Then it looked alarmed, and made itself white again. Some time in the dark the watch struck again, just once, gently, so as not to wake him, and then it lay ticking and thinking about lunch.
+!{"days":8,"hunger":40}
+COUNTDOWN: 8 DAYS. HUNGER: 40.
+
+@voices7
+He woke to the gardeners whispering by the far wall.
+On the other side of it, somebody was marching. It sounded like one heavy person. It sounded like one heavy person with four boots.
+“Nohow,” said a voice out there.
+“Contrariwise,” said another, exactly on top of it.
+The Two had gone white, for a spade. “She didn't send an inspector,” he said. “She sent them.”
+END OF CHAPTER SEVEN. Next: One Health Bar.

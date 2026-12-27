@@ -1,0 +1,290 @@
+## Closing shift
+
+@evening
+The two of clubs stood just inside the door with its spear and waited to be served.
+Dennis looked at it for a long moment. He looked at the pot. It was a good pot of soup and there was about one bowl left in it.
+“You're a card,” he said.
+“I am an officer of the Crown.”
+“You're a two.”
+The card's little black shoulders went up. “We can't all be face cards,” it said, quietly, and I saw that one land.
+
+@offer
+Dennis got down a bowl. He is like that. He filled it and set it on the floor, because the card had no way of reaching the table.
+“Here. Eat it and go.”
+“By order of Her Majesty,” said the card, not looking at the bowl, “the room is to be surrendered, the soup is to be surrendered, and the pig is to be surrendered.”
+The bowl went on steaming.
+“The what,” said Dennis.
+“The pig. It is a very plump pig.”
+Large Pepperoni, who had been asleep on his foot, woke up.
+
+@spear
+^FIGHT: THE TWO OF CLUBS|The lowest man in the army. Has a lot to prove.
+!{"enemy":{"n":"The Two of Clubs · Lv 3","hp":60,"max":60}}
+It went for the pig. Dennis put his leg in the way, which is about the fastest that leg has ever moved.
+!{"hp":146}
+HEALTH: 146 of 160.
+The spear was no longer than a broom handle and it went into his shin like a splinter with ambitions.
+“Ow! You little bookmark!”
+
+@knife
+He had the Walrus's knife in his pocket with the point down, where it had been making him nervous all night.
+He got it out. It was as long as his finger. The card was as thick as a playing card, which is to say not very, and a short sharp honest thing is exactly what you want against paper.
+He did not stab it. He scored it, one neat line across the middle, the way you open a carton.
+!{"enemy":{"n":"The Two of Clubs · Lv 3","hp":20,"max":60}}
+BOX CUTTER. -40.
+
+@foldcard
+The card folded in half along the line. It could not help it.
+From there it was mostly laundry. Dennis folded it again, and again, and tucked in the corner, until the Crown's officer was a small square that fit in his palm and was saying muffled things about treason.
+!{"enemy":null,"xp":1150}
+VICTORY. +150 XP.
+
+@flee
+He set it down by the bowl. It unfolded itself a corner at a time, much creased, and backed toward the door.
+“You think that was something?” said the two. “I'm a two. I'm what they send to count you.” It got one foot under the door. “You're one man, one lizard, one invalid and lunch.”
+It slid out. Then it slid half back.
+“There's fifty-one more of me,” it said, and was gone.
+
+## Build it up
+
+@map
+“Well,” said the Rabbit from under the dish towel. “Now you had better build.”
+The watch swung open in Dennis's hand and a picture stood up out of it, all in gold wire: one square room, one door, one window, a stove, a table. A tiny Dennis. A tiny pig.
+“That's us?”
+“That is your dungeon,” said the Rabbit. “All of it.”
+Dennis studied it. “It's a studio apartment,” he said.
+
+@rules
+^BUILD MODE|One room. One door. Whatever you can lay your hands on.
+“What comes in comes in by the door,” said the Rabbit. “That is the whole secret of the business. You know which way they are coming.”
+“What about the window?”
+“Bill is in the window.”
+“I'm always in the window,” said Bill, from the window.
+
+@closing
+Dennis stood in the middle of the floor and did the thing he does. I have watched him do it in a car with four orders and one bag.
+He took stock. Flour, one sack. Soup, one pot. Pan lids, many. A kitchen table. A mouse's whisker. An enormous quantity of broken chair.
+“Okay,” he said. “It's a closing shift. Bill, you got wood. I'll do the floor. Pig, stay out of it.”
+
+@coins
+Bill said he could do a great deal more with nails.
+Dennis turned out his pockets and laid down five tart coins, the whole of his worldly fortune.
+“Where do you buy nails in a hole?”
+Bill took the coins, leaned out the window into the dark, and whistled. A small hand came up out of the gears, took the money and left a paper sack.
+“Don't ask,” said Bill. “He don't like it.”
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x4","Silver thimble","Oven mitts","Pepper Cloud (benched)"]}
+
+@trap
+What Bill built was a mousetrap.
+He built it out of the table, two bed slats and the spring from the oven door, and when he had finished it took up a third of the room and hummed with tension.
+“A mousetrap,” said Dennis.
+“You know a better trap?”
+“I mean that's a lot of mouse.”
+“You said fifty-one.”
+
+@bait
+It wanted a trigger. Dennis uncoiled the Mouse's whisker and strung it across the doorway, ankle high, and ran the other end back to the catch.
+“What's ankle high on a playing card?” said Bill.
+Dennis thought about it and lowered it an inch.
+^TRAP BUILT: THE BIG SNAP|One use, then it needs winding. Do not stand on it. You know who you are.
+!{"dungeon":"1 room: The Kitchen, 1 trap"}
+TRAP BUILT: THE BIG SNAP.
+
+@bed
+Last, with what was left of the wood, he had Bill knock together a bed for the Rabbit and set it behind the stove, out of any line of fire.
+“I don't require a bed,” said the Rabbit.
+“You require it.”
+The Rabbit lay down in it and looked at the ceiling. After a while it pulled the dish towel up to its chin. Its ears did not fit, and hung over the end.
+“How does one get a second towel,” it said, very offhand, “in this establishment?”
+
+@midnight5
+They had just sat down when his chest went off.
+BONG.
+It struck twelve and the thirteenth, and the gears outside the window all jumped one tooth together.
+!{"days":7}
+COUNTDOWN: 7 DAYS.
+And a midnight, as you have perhaps noticed, gives a Hole an appetite.
+!{"hunger":55}
+HUNGER: 55. I am awake. So is the floor.
+
+@drums
+From a long way off, and then from a shorter way off, came a sound like somebody shuffling a deck.
+Dennis pulled on the oven mitts. He took down the big cauldron lid and fitted it to his left arm. He found the ladle.
+There he stood: a lid, a ladle, two mitts and a delivery cap.
+^ITEM EQUIPPED: POT LID SHIELD|It has been a lid its whole life. Tonight it gets to be something.
+LOOT: One cauldron lid. Heavy. Stops things.
+
+## Fifty-one more
+
+@slipin
+They came under the door one after another, sideways and flat, and stood up with a snap.
+A three. A five. A seven. Then two more that I did not bother to read. All of them clubs, all of them in little tin helmets and tin breastplates, all carrying spears.
+Last and slowest came the nine, who was their sergeant, and who had a mustache drawn on in ink.
+
+@army
+^BOSS FIGHT: THE CLUB PATROL|Low cards in tin hats. Together they add up to something.
+!{"enemy":{"n":"Club Patrol","hp":200,"max":200}}
+“Room!” bawled the nine. “Surrender!”
+“Watch your step,” said Dennis, which was fair warning, and more than I would have given.
+The nine did not watch his step. None of them did.
+
+@snap
+The three hit the whisker.
+I have seen guillotines. I have seen the Queen's own croquet mallet come down on a hedgehog who owed her money. I have never heard anything like the noise that bed-sized trap made in a small kitchen.
+!{"enemy":{"n":"Club Patrol","hp":80,"max":200}}
+THE BIG SNAP. -120.
+The three, the five and the two nameless ones were under it, pressed so flat you could have mailed them.
+
+@level6
+!{"xp":1500}
+^LEVEL UP! LEVEL 6|3 points. Health restored.
+!{"lv":6,"next":2100,"hp":160}
+LEVEL UP. You are now Level 6. Health restored. You have 3 points.
+“In the middle?” said Dennis, ducking a spear. “It does that in the middle?”
+It does that whenever you have earned it. He slapped Muscle, slapped Grit, and did not even look to see where the third one ran off to.
+!{"stats":[9,2,17,5],"max":170,"hp":170}
+MUSCLE: 9. SPEED: 2. GRIT: 17. NONSENSE: 5. HEALTH: 170.
+
+@volley
+The nine was no fool. He halted the seven beside him, well back from the trap, and the two of them began throwing.
+Spears came flat and fast across the room. Dennis took the first one on the lid. He took the second on the lid. The third went over the lid and into the meat of his shoulder.
+!{"hp":130}
+HEALTH: 130 of 170.
+He could not get to them. The trap was in the way, and those knees will not climb.
+
+@hurt
+Then there were more.
+The door bulged and four fresh clubs came through together, hopped neatly over the sprung trap and went for his legs. He swatted one with the ladle. One got behind him.
+!{"hp":92}
+HEALTH: 92 of 170.
+“Squire!” said Bill. “You can't chop 'em fast enough!”
+No. You cannot chop a deck one card at a time.
+
+@soup
+Dennis looked at the card coming for him, and he looked at the pot.
+He has had a drink spilled on a paper receipt. He has had rain get into a pizza box. He knows, better than any wizard in this country, what happens to cardboard when it gets wet.
+“I'm sorry,” he said to the soup. It had been a very good soup.
+Then he kicked the cauldron over.
+
+@soggy
+It went across the floor in a brown wave.
+The cards tried to stand in it and could not. Their corners went soft. Their knees, which they had not had to think about before, began to give way, and I watched Dennis enjoy that more than was strictly kind.
+!{"enemy":{"n":"Club Patrol","hp":40,"max":200}}
+SOGGY. -40.
+
+@sevenspear
+The seven was still dry. He had got up on the table leg, and he drew back his last spear and aimed it past Dennis, past the lid, straight at the little bed behind the stove.
+The Rabbit saw it and could not move.
+Dennis could not move fast enough either, so he did not try. He just leaned. He leaned his whole big back into the way and let it have him.
+!{"hp":37}
+HEALTH: 37 of 170.
+
+@candy
+He went down on one knee in the soup with the spear standing out of him.
+“You,” said the Rabbit, “are a great fool.”
+“Yeah. Hand me the tin.”
+Two sweets. One was pink. One tasted of shoe.
+!{"hp":87,"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Pepper Cloud (benched)"]}
+HEALTH: 87 of 170. Comfits x2 left.
+
+@pigrun
+The pig, meanwhile, had found the soup.
+She came through the middle of the battle at full gallop, snout down, hoovering, and went straight between the seven's table leg and the floor. The table leg went one way. The seven went the other.
+She landed in the deepest part.
+!{"enemy":{"n":"Club Patrol","hp":30,"max":200}}
+ASSIST: PIG. -10. She was not trying to help.
+
+@snap5
+He stepped back to give himself room.
+SNAP.
+“I re-set it for you, squire,” said Bill proudly, from behind the coal scuttle. “Never leave a job half done.”
+The bed-sized trap had Dennis by the foot, sneaker and all.
+!{"hp":62}
+HEALTH: 62 of 170.
+He could not walk and he could not leave. The one card still standing saw it, and smiled with what was left of his mustache.
+
+@duel
+That left the nine.
+He was soaked to the middle and listing, and his ink mustache had run down into a sort of beard, but he got his spear up, and he did not run. I will give him that.
+“One man,” said the nine. “One room.”
+“Yeah,” said Dennis, and came up off the knee, trap and all. “My room.”
+
+@lidtoss5
+He did not even think about it. The lid came off his arm, and it was round, and it was flat, and a flat thing is a flat thing.
+It went across the kitchen humming blue, took the helmet off the nine, took the spear out of his hands, and came back off the far wall close enough to part Dennis's hair.
+!{"enemy":{"n":"Club Patrol","hp":0,"max":200}}
+PIZZA TOSS. It works with armor on the other end. -30.
+
+## Feeding time
+
+@victory5
+The nine sat down in the soup and could not get up again.
+!{"enemy":null,"xp":2100}
+VICTORY. +600 XP.
+^LEVEL UP! LEVEL 7|3 points. Health restored.
+!{"lv":7,"next":2800,"hp":170}
+LEVEL UP. You are now Level 7. Health restored. You have 3 points.
+
+@points5
+He sat down on the edge of the sprung trap to do it, because he had been told not to stand on it and nobody had said anything about sitting.
+Muscle. Grit. The third one he did not fight. He just held his hand flat and let it hop wherever it liked.
+“There you go,” he told it.
+I must say he is becoming less fun to steal from.
+!{"stats":[10,2,18,6],"max":180,"hp":180}
+MUSCLE: 10. SPEED: 2. GRIT: 18. NONSENSE: 6. HEALTH: 180.
+
+@heap
+What was left was a heap of wet cards and a heap of tin.
+The floor trap opened by itself. It did not wait to be asked. The long gap of it came sliding across the boards toward the cards, and the cards saw it, and began, in very small wet voices, to scream.
+FEED THE WATCH? Ten cards. Hunger will be fully satisfied.
+
+@refuse5
+It was a good offer. Every one of them had tried to stick him.
+He looked at the heap. Then at the wall, where he had written his mother's name in charcoal where he could see it.
+“Tin,” said Dennis.
+He planted his wet sneaker in front of the trap. “You get the tin. You get the hats and the pointy sticks. You don't get nothing that talks.”
+
+@armor
+So he stood over it and fed it by hand, helmet by helmet, breastplate by breastplate, spear by spear, and the watch chewed, and grumbled, and chewed.
+!{"hunger":35}
+HUNGER: 35. It is not the same. You know it is not the same.
+“I know,” said Dennis. “Eat your hat.”
+
+@hang
+He hung the cards up to dry.
+He did it with clothes pegs, on a string across the stove, all ten in a row, dripping. The nine hung at the end with his beard of ink.
+“You're sparing us,” said the nine, upside down.
+“I'm drying you. Then you're gonna walk out.”
+“She'll ask what happened.”
+“Tell her the soup was good.”
+
+@report
+When they were stiff enough to stand he let them out the door, one at a time. The nine stopped on the sill.
+He looked back at the bed, and the pig, and the writing on the wall, and he took longer over it than a man needs to.
+“Her Majesty says,” he said, “that anyone who keeps a Hole will be hungry sooner or later, sweetie. She says there's a place at her table when you are.” He straightened his helmet, which he no longer had. “Those were the words.”
+And under the door he went.
+
+@quiet
+It got quiet. Bill was snoring in the window. The pig was asleep in the empty cauldron.
+“How'd she know to say that,” said Dennis, “before I even did nothing?”
+The Rabbit had its eyes shut. It was not asleep, because it took care to breathe much too evenly.
+Then it asked me nothing at all, and I told Dennis nothing at all, which I think we can agree was professional of both of us.
+
+## The room next door
+
+@morning
+He slept four hours on the floor with a flour sack under his head.
+When he woke he lay looking at the wall and reading it over. Mom. Alder Street. Hatchback. He got them all. He lay a while on the word hatchback, because he could see the street and could not quite see what color the doors were.
+He got up and wrote that down too: doors, question mark.
+
+@newdoor
+On the far wall, where there had been nothing but brick, there was a second door.
+It was small, round at the top and painted the color of a mushroom's underside. It had not been built. Bill swore to that with some feeling, on account of the frame.
+^A DOOR HAS APPEARED|Your Hole has found a neighbor.
+
+@smoke
+Something on the other side of it was smoking.
+The smoke came under the door slow and blue and sweet, and it did not spread out as smoke ought. It made a ring. The ring rose, and turned, and became a letter, and then there was another.
+W. H. O.
+Dennis, coughing, picked up his ladle.
+END OF CHAPTER FIVE. Next: Who Are You?

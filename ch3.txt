@@ -1,0 +1,373 @@
+## The rules
+
+@beach
+The door ran aground on gray sand with a long, rude scrape.
+Dennis climbed off on his hands and knees, which is how he does most things involving knees. He dragged the Rabbit up the beach after him. Then he lay face down for a while and held the ground, in case it had plans to leave.
+The gloves were full of sea. He peeled them off, wrung them out, and put them away.
+The ground did not leave. The animals came closer.
+
+@crowd
+There was a lizard in a tool belt. There were two red crabs who stood too near each other, the way brothers do. There was a duck with a black eye and the look of someone who had given one back. There was a mole, a very old lobster, and something like a guinea pig that would not stop shaking.
+Every one of them was staring at the lump under his shirt.
+“Is that what I think it is?” said the duck.
+“It's a pager,” said Dennis.
+The watch growled.
+“That is not a pager,” said the duck, and took another step back.
+
+@dodorules
+The Dodo waddled down the sand. He wore his whistle on a shoelace and held it as though it had cost him a great deal.
+“You are wet,” said the Dodo.
+“Yeah,” said Dennis. “I been in the ocean.”
+“Then you are entered. All wet persons are entered. That is the Caucus Race.” He drew himself up. “There is no start. There is no finish. You run until you are dry, or until I blow the whistle, whichever is crueler.”
+“And the eating part?”
+“Oh, that's not me,” said the Dodo. “That's the Sweeper.”
+
+@sweeperfar
+He pointed a stubby wing down the beach.
+Far off, where the sand met the fog, something large and round was coming along at a gentle pace. It had tusks. It had tucked a white napkin under its chin.
+It was crying.
+“Whoever is last,” said the Dodo, lowering his voice, “he has for supper. He feels dreadful about it. That has never once stopped him.”
+
+@protest
+“Okay,” said Dennis. “Hard pass. I got a hurt guy here.”
+“Then he'll be last,” said the Dodo.
+Dennis looked at the Rabbit. The Rabbit looked back with its one open eye, and did not ask for anything. I think that was the worst thing it could have done.
+“Leave me on the sand,” said the Rabbit. “I am nearly done, and he has good manners.”
+“Shut up.”
+“You keep saying that.”
+“You keep earning it.”
+
+@piggyback
+He turned around, got down on one knee, and said the other thing about knees under his breath. He hauled the Rabbit up onto his back. He tied its arms around his neck with the chain of its own watch, what was left of it, and stood.
+“This is gonna go great,” said Dennis.
+The whistle went.
+
+## Bad knees
+
+@run
+^THE CAUCUS RACE|Run in a circle. Do not be last.
+Everybody ran. That is, everybody ran in whichever direction occurred to them, and then in a circle, because the Dodo had drawn one with his foot.
+Dennis ran the way a washing machine walks across a floor. His sneaker slapped. His sock slapped. The Rabbit's chin knocked against the top of his head on every step.
+They were in last place inside of nine seconds.
+
+@crabs
+^FIGHT: THE CRAB BROTHERS|They do not mean anything personal. They mean to not be eaten.
+The crabs had noticed that there was one slow person in this race and that he was, for the moment, behind them. They would like him to stay there.
+They fell back, one on each side.
+“Nothing personal, mate,” said the left one.
+“Bit personal,” said the right one. “I don't like his hat.”
+Then they went for his ankles.
+
+@pinch
+A claw closed on his right ankle, just above the good sneaker. Another found the meat of his calf on the other side and settled in like it meant to stay.
+!{"enemy":{"n":"The Crab Brothers · Lv 2","hp":60,"max":60},"hp":104}
+HEALTH: 104 of 120.
+“Ow! Get! What is wrong with you?”
+“Loads,” said the right crab, and squeezed.
+Dennis could not kick. Kicking requires standing on one knee at a time, and neither knee would agree to be the one.
+
+@whip
+He dug in his pocket and came out with four feet of Mouse whisker.
+I will admit I did not see it coming. He has coiled a great many hoses. He flicked it out low and sideways, the way you free a cord that has caught on a chair leg, and it wrapped around both crabs at once.
+He did not stop running. He simply took them with him.
+
+@drag
+They bounced behind him over every rock on the beach.
+“Ow,” said the left crab. “Ow. Fair. Ow.”
+“You gonna quit?”
+“We quit!”
+He shook them loose and coiled the whisker back up, neatly, because that is how he was raised.
+!{"enemy":null,"xp":220}
+VICTORY. +80 XP.
+
+@duck
+Ahead of him, a long way ahead, was the duck.
+The duck was winning, if a race with no finish can be won, and she intended to keep it that way. She glanced over her shoulder, saw him gaining by the inch, and slowed down on purpose.
+“You're the one with the Watch,” she said.
+“I'm the one with a pager.”
+“Well,” said the duck, “you can just lose it,” and kicked a bill full of sand into his eyes.
+
+@sandblind
+^FIGHT: THE DUCK|One black eye so far today. Hunting for company.
+!{"enemy":{"n":"The Duck · Lv 2","hp":40,"max":40},"hp":89}
+HEALTH: 89 of 120.
+He ran blind. The duck went to work on his ear. Her beak was not sharp, but it was thorough, and she did not let go to breathe.
+“Get off my ear!”
+“Drop the Watch!”
+“It's in my chest, lady!”
+“Then drop your chest!”
+The Rabbit swatted at her weakly with one paw. She swatted back. For a moment there was a full slap fight going on over the top of his hat.
+
+@trip
+Then the knees filed their formal complaint.
+The left one locked. The right one went somewhere private. Dennis Pike left the ground for the first time since the sinkhole, turned slightly in the air, and came down with all two hundred and thirty pounds on the leader of the race.
+!{"enemy":{"n":"The Duck · Lv 2","hp":0,"max":40}}
+CRITICAL HIT. Gravity helped.
+
+@flatduck
+The duck lay flat in a duck-shaped dent, feet waving. “You sat on my whole race,” she said.
+
+@trophy
+^ACHIEVEMENT: PARTICIPATION TROPHY|You fell over and it worked. +1 Grit.
+!{"enemy":null,"xp":300,"stats":[5,2,13,1],"max":130,"hp":99,"bag":["1 pizza, no lid","The Rabbit's spare gloves","White folding fan","5 tart coins","Mouse whisker","A Very Dry History","Participation Trophy"]}
+ACHIEVEMENT UNLOCKED: PARTICIPATION TROPHY. You fell over and it worked. Reward: +1 Grit. VICTORY. +80 XP.
+A small gold cup dropped out of the sky and hit him on the head. On top of it was a little gold man, face down.
+“They made that fast,” said Dennis.
+I had it ready. I had a feeling about the knees.
+
+@level3
+^LEVEL UP! LEVEL 3|3 points. Health restored.
+!{"lv":3,"next":600,"hp":130}
+LEVEL UP. You are now Level 3. Health restored. You have 3 points.
+The light came up through the sand. The pinches closed. His ear, which had been folded like a tortilla, unfolded.
+He placed his points while jogging, poking at buttons that bobbed along beside him. One in Muscle. One in Grit.
+The third one moved on its own.
+!{"stats":[6,2,14,2],"max":140,"hp":140}
+MUSCLE: 6. SPEED: 2. GRIT: 14. NONSENSE: 2. HEALTH: 140.
+
+## Up the chimney
+
+@cottage
+On the next lap the tide had gone out a little, and there was a house on the course.
+It had not been there before. It sat half sunk and crooked in the wet sand, a small white cottage with a green door and a brass plate, and the running animals simply parted around it.
+The brass plate said W. RABBIT.
+“My summer house,” said the Rabbit, quietly. “I had forgotten I had a summer.”
+Dennis slowed. He should not have. But the voice it said that in was not a voice you jog past.
+
+@chimney
+Somebody on the roof was screaming.
+Or in the roof. The screaming came from the chimney, where two green feet and the end of a tail stuck straight up into the air and kicked.
+“Little help!” said the chimney. “Anybody! I'm a licensed professional!”
+It was the lizard. He had cut across the roof to save time, and the roof had other ideas.
+
+@stuck
+“Dennis,” said the Rabbit. “You're last.”
+“I know.”
+“You're last and you're stopping.”
+“I know! You think I don't know? He's stuck.”
+“You don't know him.”
+Dennis was already looping the whisker around the lizard's ankles. “I didn't know you either,” he said, and the Rabbit had nothing at all to say to that for quite some time.
+
+@pull
+He planted both feet against the chimney and leaned back.
+“Who put you in here?”
+“Nobody put me,” came the muffled answer. “I got kicked. Years back. Great big girl, filled the whole house up, had her foot right in the fireplace. I went up like a rocket. I've been nervous of this flue ever since.”
+“So why'd you climb on it?”
+“Professional pride!”
+The Rabbit's whole body had gone stiff on Dennis's back. “A girl,” it said. “How large?”
+“Larger every time I tell it, squire.”
+
+@midnight
+Right then, in the middle of the pull, his chest went off.
+BONG. It struck so hard that his teeth buzzed. It went on striking, past twelve, to thirteen, and every animal on the beach ducked without breaking stride.
+!{"days":6}
+COUNTDOWN: 6 DAYS.
+Your once-a-day is good again, Dennis. Try not to need it.
+
+@pop
+He pulled.
+The lizard came out of that chimney like a cork, in a great black cloud, and took three bricks with him. Two of the bricks missed.
+!{"hp":126}
+HEALTH: 126 of 140.
+Dennis lay on his side with the Rabbit on top and a brick by his face. The lizard landed on his feet beside him, black from nose to tail, and immediately looked up at the roof.
+“Now see, that's shoddy,” he said. “That mortar's all sand. I'd never have signed off on that.”
+
+@bill
+^NEW ALLY: BILL|Builder. Lizard. Has opinions about your mortar.
+“Bill,” said the lizard, and stuck out a sooty hand. “Carpentry, masonry, light plumbing. No thatch. I don't do thatch.”
+“Dennis. Pizza.”
+“You pulled me out.”
+“Yeah.”
+“In last place.”
+“Yeah, well.”
+Bill considered him for a long moment, the way a man considers a wall that should not be standing and is. “Right,” he said. “Well, you can't run with him hung round your neck like that. It's a disgrace. Hold still.”
+
+@harness
+He did it in under a minute. He kicked a chair to pieces that had washed up by the door, ran two loops of twine through the frame, padded it with the spare bits of an umbrella, and buckled the whole thing across Dennis's shoulders with his own second belt.
+The Rabbit sat in it facing backward, like a small dreadful king.
+^ACHIEVEMENT: UNION LABOR|You now have a guy. Reward: better posture.
+ACHIEVEMENT UNLOCKED: UNION LABOR. You now have a guy. Reward: better posture.
+“I can breathe,” said the Rabbit, surprised. “So can I,” said Dennis.
+“I can see,” said the Rabbit, “what's behind us.” It paused. “Run.”
+
+## The Sweeper
+
+@caught
+But it was not them that the Walrus had caught up with.
+Next came the duck. She was limping badly along the waterline, one wing held out crooked from where a certain large man had landed on it. The whole field had passed her. Nobody had looked.
+She was last.
+The Walrus loomed over her with his napkin tucked and a fork the size of a garden rake, weeping freely.
+“I want you to know,” said the Walrus, “that I deeply sympathize.”
+
+@duckeyes
+She had bitten his ear. She had put sand in his eyes. She had wanted him eaten very much indeed, not five minutes ago.
+The duck looked up the beach, found him, and did not ask for anything either.
+“Oh, what is it with you people and the looking,” said Dennis.
+He checked the little door, only there was no little door. He checked for somebody better. There was a lobster, running.
+“Not my problem,” he said, and was already turning around.
+
+@walrus
+^BOSS FIGHT: THE SWEEPER|He is very sorry about this. He has been very sorry four thousand times.
+!{"enemy":{"n":"The Walrus · Lv 5","hp":200,"max":200}}
+He stepped in between the fork and the duck and stood there, puffing.
+“Sir,” said the Walrus, dabbing one eye. “You are cutting in.”
+“She's not last. I'm last.”
+“Are you quite sure? There's no refunds.”
+“I've been last since the whistle.”
+The Walrus sighed so that his whole front rippled. “Then it is my painful duty,” he said, and it did not look painful at all when he licked his mustache.
+
+@flipper
+The flipper came around first. It was as wide as a car door and it arrived with about the same manners.
+!{"hp":84}
+HEALTH: 84 of 140.
+Dennis skidded on his backside through the wet sand, twisting so that the chair and its passenger came up on top.
+
+@plate
+The Walrus travelled with his own china. It rode in a little cart behind him, stacked and clean.
+Dennis had no lid. He had thrown his lid. He checked his empty hand, and then the cart, and his wrist began to remember a second-floor balcony on Canal Road.
+A flat thing is a flat thing.
+The dinner plate left his fingers humming blue and broke across the Walrus's nose.
+!{"enemy":{"n":"The Walrus · Lv 5","hp":170,"max":200}}
+PIZZA TOSS. It works with plates. -30.
+
+@flop
+“That,” said the Walrus, with real feeling, “was from a set.”
+Then he jumped. I did not know he could. He did not get far off the ground, but with him it is not the height.
+The whole beach bounced. Dennis was underneath the edge of it, and the edge was plenty.
+!{"hp":37}
+HEALTH: 37 of 140.
+He could not get his breath. The fork came down and stuck in the sand beside his neck, quivering, and the Walrus apologized for missing.
+
+@legs
+“Bill!” Dennis wheezed, and threw him one end of the whisker.
+A carpenter does not need it explained. Bill caught it, ran a half hitch around the china cart, and yanked it tight just as the Walrus reared up for another go.
+Over went the Walrus. Over went the cart. There was a long and expensive noise.
+!{"enemy":{"n":"The Walrus · Lv 5","hp":150,"max":200}}
+It was not enough. He was already rolling back up.
+
+@tusk
+He came up swinging his head, and one tusk caught Dennis along the ribs before he could get the chair out of the way.
+!{"hp":7}
+HEALTH: 7 of 140.
+“You can't hurt him,” said the Rabbit. “Look at him. He's all padding, and the sea keeps him soft.”
+Bill, flat behind the cart, shouted, “He's a wet-weather animal, squire! Them things crack if they dry out!”
+Dry.
+Dennis put his hand in his back pocket.
+
+@book
+It was a small book. A mouse's mother had written in the margins.
+He had not opened it. He opens very little. But he has heard it through item six, and someone had asked him, in its way, to get past that.
+He stood up. He had to use the fork to do it. He wiped his eye, found the place with a sooty thumb, and cleared his throat.
+“Item seven,” read Dennis. “Saucers, chipped. To be reported in triplicate.”
+The Walrus stopped.
+
+@reading
+“Item eight. Saucers, chipped, previously reported. See item seven.”
+The tears quit first. They just stopped, halfway down, and turned to salt.
+“Sir,” said the Walrus. “Please. I'm not comfortable.”
+“Item nine. For the purposes of item eight, a saucer shall be considered chipped if a reasonable person would consider it chipped.”
+Steam rolled off him. His mustache stood out stiff. The napkin crackled.
+!{"enemy":{"n":"The Walrus · Lv 5","hp":90,"max":200}}
+Dennis reads slowly. He follows with his finger and he goes back when he loses the line. For this particular weapon, nothing on earth could be better.
+
+@cracking
+“Item ten. Persons who are not reasonable.”
+“Stop it!” The Walrus tried to hump toward him, and his flippers squeaked on the sand like new shoes.
+“Item eleven.” Dennis lost his place, found it, lost it again. “Item. Hang on. Item eleven. Hang on.”
+“Item eleven,” said Dennis, with great care. “Reserved.”
+!{"enemy":{"n":"The Walrus · Lv 5","hp":0,"max":200}}
+It was too much. The Walrus toppled over, stiff as a loaf from last week, and begged for a bucket.
+
+@feed
+The watch came up out of his shirt, chewing, and dragged him a full step toward the Walrus, who had eaten four thousand runners.
+FEED THE WATCH? +300 XP. Hunger will be satisfied.
+Dennis held the chain in both fists and thought about it longer than he had the last time. I watched him do the sum.
+“He's been stuck in this dumb circle a long time,” he said finally. “Somebody hands you a fork and a schedule. You know?”
+He shut the lid.
+!{"hunger":25}
+HUNGER: 25. I have been very patient with you.
+
+@victory3
+Bill brought a bucket. Dennis poured it over the Walrus's head, and then another one.
+!{"enemy":null,"xp":600}
+VICTORY. +300 XP. Softened, not slain.
+^LEVEL UP! LEVEL 4|3 points. Health restored.
+!{"lv":4,"next":1000,"hp":140}
+LEVEL UP. You are now Level 4. Health restored. You have 3 points.
+He did not even wait for the buttons to stop bobbing. Muscle. Grit. And he slapped the third one before it could move, and it moved anyway.
+!{"stats":[7,2,15,3],"max":150,"hp":150}
+MUSCLE: 7. SPEED: 2. GRIT: 15. NONSENSE: 3. HEALTH: 150.
+
+@napkin
+The Walrus sat up, dripping, and dabbed himself.
+“Nobody has ever poured the second bucket,” he said.
+He rummaged under the napkin and laid his things on the sand, one at a time, very properly. “Those are the rules,” he said. “You'll find the knife is for oysters. I shan't be needing it for some time.”
+
+@loot3
+LOOT: One oyster knife. Short, sharp and honest. Your first real weapon.
+LOOT: The Walrus's napkin. Wipes off anything. Think hard about what you would like to get off.
+LOOT: A tin of comfits. Six sweets. Each one puts back 25 Health.
+!{"bag":["1 pizza, no lid","The Rabbit's spare gloves","White folding fan","5 tart coins","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x6"]}
+Dennis picked up the knife and turned it over. It was about as long as his finger.
+“It's a little guy,” he said, and put it in his pocket with the point down.
+
+## All must have prizes
+
+@whistle
+The Dodo blew his whistle. Everyone stopped where they were, mid-step, and fell over.
+“The race is concluded,” said the Dodo. He thought about it for a long while with one wing against his forehead. “Everybody has won.”
+There was a tired cheer.
+“And all must have prizes.”
+There was a much better cheer. Then every head on the beach turned, slowly, toward the man with the box.
+
+@hungryeyes
+“Oh, no,” said Dennis. “No, this is somebody's. This is paid for. This is Fourteen Burrow Lane's.”
+“I live at Fourteen Burrow Lane,” said the Rabbit, over his shoulder.
+There was a silence.
+“You're the order?”
+“I was hungry. I had been hungry since the Third Queen.” The Rabbit's voice got very small. “I never have time to go out.”
+
+@sharepizza
+So he sat down on the wet sand and opened the box.
+He did it properly. He counted heads. He tore the slices so they came out even, and when they did not come out even, he made his own the small one.
+The crabs took one between them and argued about it. The lobster ate his with his eyes shut. The guinea pig stopped shaking for the first time since we met him.
+The duck took hers without looking at him. After a while she moved over and sat against his leg, and pretended that she hadn't.
+^ACHIEVEMENT: THIRTY MINUTES OR FREE|Delivered. Very late. No charge.
+ACHIEVEMENT UNLOCKED: THIRTY MINUTES OR FREE. You delivered it. Very late. No charge.
+
+@thimble
+!{"bag":["The Rabbit's spare gloves","White folding fan","5 tart coins","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x6","Silver thimble"]}
+“But he must have a prize himself,” said the lobster.
+The Dodo felt about in his feathers and drew out a silver thimble. He presented it with a short speech, which was mostly the word “elegant.”
+LOOT: One silver thimble. Unidentified. Somebody large once wanted it back.
+Every animal clapped. It is the silliest thing I have seen all week. Dennis held that thimble in his big dirty hand and could not, for some moments, make his mouth work.
+He has not been clapped for since a school play in which he was a rock.
+
+@campfire
+Bill built a fire out of the rest of the chair. It did not get light, not the way you are used to, but it got warm.
+“Where you sleeping, squire?” said Bill.
+“I'm not sleeping here. I got a shift. I got, what is it, Gary's gonna kill me.”
+“You've got a hungry watch, a sick rabbit and six days,” said Bill. “What you need is four walls and a door that shuts. That thing of yours can claim a room, you know. Claim it, build it up, keep it fed. I could do you something lovely with a room.”
+
+@gary
+He was telling Bill about his job. “So then this guy,” he said, grinning, licking his thumb, “my manager, twenty-six years old, wears a lanyard. Tells me I'm crushing it. So, uh.”
+He snapped his fingers.
+“So this guy.”
+The watch ticked once, contentedly, and burped.
+!{"hunger":30}
+HUNGER: 30. I helped myself.
+
+@forget
+He sat very still. He still had the lanyard. He had the gelled hair and the little voice and “big guy.” Where the name should have been there was a clean, smooth place, like a tile gone from a floor.
+He laughed, once. “Good,” he said. “Take him. Who cares.”
+Then he stopped laughing.
+“It doesn't know that's a bad one,” he said slowly. “Does it? It's not gonna only take the ones I don't like.”
+“Small ones first,” said the Rabbit, with its eye shut. “I did tell you.”
+Dennis sat by the fire and said his own mother's name to himself, three times over. Then he took out the order slip, turned it to the blank side, borrowed Bill's pencil, and began to write things down.
+
+@smell
+He was still writing when the wind changed.
+It came down off the dunes, hot and brown and stinging. The crabs sneezed. The Dodo sneezed. Somewhere far inland a plate smashed, and then a second plate, and a woman's voice screamed that there was not nearly enough of it in the soup.
+Bill was already packing his tools.
+“Pepper,” he said. “That's Her Grace's kitchen. Nice solid building, that. Lovely walls.” He wiped his nose and looked at Dennis. “Only the cook's still in it.”
+END OF CHAPTER THREE. Next: Too Much Pepper.

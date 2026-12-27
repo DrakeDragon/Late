@@ -1,0 +1,367 @@
+## The last morning
+
+@meet29
+^DAY BREAKS|One day left on the clock.
+!{"days":1}
+May I?
+Her house ran. Ours ran after it, all that day and most of the night, Kitchen first, with the Gatehouse sloshing and Bill roaring about the joists.
+At sunrise hers ran out of field. The two of them stopped, ours on table legs and hers on knees, and stood looking at each other like dogs.
+
+@big29
+Ours came up to about her second window.
+“That's a lot of house,” said Dennis.
+“That's a lot of floor,” said Bill, and spat on his hands.
+
+@invite29
+The front door of the castle opened and the Knave put his head out.
+He had a tray of tarts. He looked as though he had not slept since we left him with it.
+“She says you're to come in,” said the Knave. “She says it's going cold.”
+
+@tarts29
+Dennis looked at the tray.
+“You ever eat one of them?”
+“Not since the trial,” said the Knave. “Either one.”
+“You want to?”
+The Knave thought about it, the way a man thinks who has been told what he wants by a great many people.
+“I don't think I like them,” he said, surprised, and set the whole tray down on the step.
+
+@party29
+Dennis did not take everybody. He took who had to go.
+The Rabbit rode on his back with its arms tied round his neck by what was left of a watch chain. The Dormouse rode in the hood. I came in the way I generally come, which is by already being there.
+
+@stay29
+Percy stood at the edge of the Kitchen on his post.
+“Shall we wait, sir?”
+“Yeah. If I holler, don't.”
+“Don't wait, sir,” said Percy, and wrote it on the back of his hand.
+
+## Lunch
+
+@hall29
+It was not a throne room. It had a throne in it.
+It was a school lunchroom about a mile long, with paper snowflakes gone yellow, a steam table, a clock over the door, and benches and benches and benches. There was a tray at every place.
+There was nobody at any of them.
+
+@serve29
+Maud was serving.
+She had the crown on over the hairnet and the ladle in her red hand, and she was going down the line putting a scoop on every tray. She bent to each empty place and said something to it.
+
+@talk29
+“Eat your greens, Robbie. There you are, lovey. No, you can't swap. Careful, that's hot.”
+She did not hurry. She did not skip one. The food on the trays behind her was from yesterday, and under that from the day before.
+
+@cold29
+I have watched a great many dreadful things with enormous pleasure.
+I wish to report that I did not care for this one.
+
+@sees29
+She saw him at the end of the second bench, and her whole face came up like a lamp.
+“There's my big boy,” said Maud. “Look at you. You're late. Sit, sit. Seat one.”
+There it was. D. PIKE, on a folded card, in front of the only hot tray in the room.
+
+@tray29
+On the tray was a square of chocolate cake with white icing. It was burnt on the bottom. You could smell it.
+The watch on his chest jumped like a fish.
+^HUNGER 95|It knows that smell better than you do.
+!{"hunger":95}
+
+@rule29
+He stood with his hands at his sides.
+“Nobody eats nothin' from nobody else,” said Dennis. “It's on the wall.”
+“Not even from somebody who made it with love?”
+And the terrible part was that she had.
+
+@wasnt29
+“You weren't there, Miss Maud,” said Dennis. He said it gently, the way you tell a customer they got the wrong house. “When I was ten. You wasn't there.”
+The ladle stopped.
+
+@angry29
+“I was there for all of them,” said the Queen. “Every single one. Who else was?”
+She set the ladle down on the steam table, neatly, and reached behind the throne.
+
+## The heart halberd
+
+@halberd29
+It was taller than the door. The head was a red heart as big as a car hood, sharp all the way round, and it came up off the floor with a noise like a lunch bell underwater.
+!{"enemy":{"n":"The Heart Halberd · Lv 64","hp":22000,"max":22000}}
+“Nobody,” said Maud, “leaves the table.”
+
+@swing29
+The first swing took out nineteen benches.
+He went under it. The Rabbit's ears did not, quite, and the Dormouse said a word I did not know she had.
+
+@under29
+“Miss Maud,” said Dennis from under a table, “I don't wanna fight you.”
+“Then sit down!”
+“I don't wanna do that neither.”
+
+@swing29b
+She swung flat, low, the way you'd clear crumbs.
+He put the glaive in the way. It rang from his wrists to his back teeth and threw him the length of the steam table, through the gravy, through the peas, and into a stack of trays that had been waiting ages for somebody.
+HEALTH: 290.
+!{"hp":290}
+
+@gravy29
+“He is all over gravy,” I remarked, having been asked to narrate.
+“Is that helpin'?”
+“It is accurate.”
+“Tell me where she's at.”
+“Left,” I said. “Your left. Now.” He rolled. The bench he had been lying on became two shorter benches.
+
+@tea29
+He used Tea Break.
+The cup appeared. The halberd stopped. The Queen looked at the cup and checked the clock.
+“Oh, is it my break?” said Maud. She sat down on a bench and drank it with him. It was a perfectly pleasant twenty seconds. Then she thanked him, wiped her mouth, and tried to take his head off.
+
+@wrong29
+He used Wrong Address.
+The halberd vanished in mid-swing. There was a pause, about the length of a very short man being surprised.
+It came back with a slip of paper stuck on the point. The paper said CRUSHING IT, BIG GUY.
+
+@room29
+“All right,” said Dennis. “Room Service.”
+The tenants came in through the window in their night things. The oysters took the benches. Stanley, Norman and Winifred, late of the Full Deck, took the Queen's apron strings.
+
+@pull29
+“Stanley?” said the Queen.
+It stopped her for a full breath. She had had Stanley for a great many years, and she had never once heard him called anything.
+“Yes, Majesty,” said Stanley politely, and pulled.
+!{"enemy":{"n":"The Heart Halberd · Lv 64","hp":11000,"max":22000}}
+
+@percy29
+Percy came through the door last, on his own, with a bench leg.
+“I told you don't wait,” said Dennis.
+“You did, sir. I didn't.” Percy took his place beside him and held the bench leg wrong. “I haven't waited the least bit.”
+
+@down29
+Then the halberd came down straight, with all of her on it.
+There was no room to go under. There was room to go left, and left was where the Dormouse had just jumped to.
+
+@stay29b
+He did not go anywhere.
+He planted his feet, held the Soup Glaive flat over his head in both hands, and said the name of it.
+I'm Not Leaving.
+
+@hold29
+The point stopped an inch above his cap. His knees went into the linoleum. The linoleum went into the floor.
+He stayed. She leaned. He stayed longer than she leaned, which is the whole of the skill, and there is no trick in it at all.
+
+@snap29
+The handle broke in the middle.
+!{"enemy":{"n":"The Heart Halberd · Lv 64","hp":0,"max":22000}}
+^LEVEL UP! LEVEL 64|3 points. Table manners.
+!{"enemy":null,"lv":64,"xp":201600,"next":208000,"hp":750,"max":750}
+
+## Her Hole
+
+@scratch29
+She did not pick up the pieces. She looked at the floor.
+There was the scratch. There is always the scratch. It opened.
+!{"enemy":{"n":"Her Hole · Lv 65","hp":30000,"max":30000}}
+
+@eats29
+Her dungeon came up out of it, all at once, and started on ours.
+A lunchroom has a great many rooms behind it. The dish room went for the Moss Garden. The walk-in cooler swallowed half the Shallows. The vice principal's office, which had only a clipboard in it, attacked the Tulgey Wood.
+
+@wood29
+That was a mistake by the office.
+The Tulgey Wood does not argue. It took the clipboard, then the desk, then the man's brown jacket off the back of the chair, and it did not give any of it back.
+
+@dish29
+The dish room fought the Moss Garden to a standstill. It had steam and it had spray and it had a great conveyor full of dirty trays.
+The moss simply lay there and grew. By the time the dish room noticed, it was green up to the knobs.
+
+@dee29
+The walk-in cooler had Dee by the leg.
+He blew the whistle once, which meant ditch, and twice, which meant soldiers, and then he hit the cooler door with his ugly sock hand so hard it latched. From the outside.
+“Contrariwise,” said Dee to the door, and his voice cracked, and he said it again properly.
+
+@rose29
+The Rose Room tree fought the trophy case and lost two branches.
+“Still here,” said the tree, “you painted tin,” and fell on it.
+
+@tilt29
+But the floor was tipping. Everything in that room ran downhill to the mouth: benches, trays, a year and a half of cake, the Dormouse on her stomach, and Dennis after her with the Rabbit flapping.
+“Bill!”
+
+@hang29
+He caught the Dormouse by the hood with one hand and a table leg with the other.
+The mouth was close enough to smell. It smelled of floor cleaner and old milk. His boots were over the lip.
+“Let go of me, Mr. Pike,” said the Rabbit, on his back, where the old chain was parting link by link. “I am very light. You will hardly notice.”
+“Shut up.”
+He had two hands. I counted them for him, in case it helped.
+@hang29b
+The table leg began to come away from the table.
+He did not choose. He took the Dormouse's hood in his teeth, got the freed hand back over his shoulder, and closed it on the Rabbit's collar. That left one hand for the three of them, on a leg with one screw in it.
+!{"hp":140}
+HEALTH: 140 of 750. His shoulder came out, and he did not let go with it.
+“Bill,” he said, around the hood. It did not come out loud. He tried again.
+
+@level29
+Bill was already on his knees with the spirit level.
+He had wedges. He had shims. He had the tooth on the end of his drill. He went along the joists swearing without a single pause for breath, and the bubble came creeping in between the two little lines.
+
+@flat29
+The floor lay perfectly flat.
+Nothing rolled. A marble would have sat on it all day. The mouth opened as wide as it liked, and there was no longer any way to get to it except to walk, and nobody walked.
+“There,” said Bill, and lay down on it, and cried.
+
+@sing29
+The oysters had won their recount.
+All sixty stood round the edge of the Hole and sang the second verse. There is no second verse. They made one up, in sixty versions, and the Hole, which had swallowed everything else, could not get it down.
+
+@shut29
+It gagged. It shrank. It closed to a crack, and the crack to a scratch.
+!{"enemy":{"n":"Her Hole · Lv 65","hp":0,"max":30000}}
+^LEVEL UP! LEVEL 65|3 points. You have eaten a castle.
+!{"enemy":null,"lv":65,"xp":208000,"next":214500,"hp":760,"max":760}
+^ROOM CLAIMED: THE LUNCHROOM|Seventh room. Everybody gets a chair.
+!{"dungeon":"7 rooms: Kitchen, Moss Garden, Rose Room, Gatehouse, Shallows, Tulgey Wood, Lunchroom · 2 traps"}
+
+@card7
+ROOM STATUS: THE LUNCHROOM.
+LIVES HERE: anybody who wants a chair.
+FIGHTS WITH: nothing. It is done fighting.
+TRAPS: none. You may sit.
+
+## The last seconds
+
+@crown29
+It should have been over. Her house was inside his house.
+But the Queen was standing in the middle of the flat floor with the ladle in one hand and the other on the watch under her collar, and the watch was still hers, and it was hungry.
+
+@open29
+She opened it.
+Nothing came out. That is how you know. The snowflakes began to go, and then the ends of the benches, and then the word for bench.
+
+@ask29
+“Mr. Pike,” said the Rabbit, in his ear. “I said I should ask you one thing.”
+Dennis stood still. The room was disappearing toward them from the far end.
+“Will you hold my watch?”
+
+@yes29
+He had had a whole day to think up a way to say no.
+He reached up over his shoulder and held out his hand.
+“Yeah,” said Dennis. “I got it.”
+It was a very small watch. It weighed nothing, and he held it in both hands.
+
+@spill29
+The Rabbit took hold of the waistcoat and tore the lining from top to bottom.
+Seconds went everywhere. They came out like rice from a split bag, bouncing, thousands of them, every one a second somebody could have had and had been made to wait for.
+
+@stop29
+And it stopped.
+^COUNTDOWN STOPPED|You have as long as there is.
+The clock over the door stopped. The Queen's ladle stopped dripping halfway through a drop. The oysters stopped with all sixty mouths open.
+
+@still29
+Who was left was Dennis, who had the watch. The Rabbit, who had paid. Maud, who was to be told something.
+And me, because I am not in time to begin with, and have never found it a comfort until then.
+
+@maudsees29
+Maud could move her eyes. She moved them to the exact spot.
+“You,” she said. “You told me it would keep them safe.”
+I could have been anywhere else. I had been anywhere else for a long while.
+I looked at Dennis. He did not prompt me. That was the worst part and also the best.
+
+@look29
+“Does she have to hear it from me?” I said, very low.
+“Who else done it?” said Dennis.
+I looked for somebody. I looked thoroughly. There was nobody else in the building who had done it.
+
+@truth29
+“I told you it would keep them safe,” I said. “I knew it would not. I wanted to watch you say yes, and I enjoyed it when you did. You believed me because you loved them. There was nothing wrong with you. It was me.”
+
+@heard29
+It is not a long speech.
+Nothing swallowed the end of it. No bell rang over it. She heard it to the last word, and then there was a space afterward, and she had that too.
+
+@ladle29
+“I fed them,” said Maud at last.
+“Yes ma'am,” said Dennis. “You did.”
+“I fed them and then I fed it.” Her chin was going. “So I wouldn't have to stop serving lunch.”
+
+@toast29
+Dennis went in his coat pocket.
+He had put it by at supper the other night, without thinking about it: a piece of Percy's toast, black on one side and bread on the other. Two days had not improved it. He broke it, and it did not break evenly, and he held out the bigger half.
+
+@eat29
+“You ain't ate,” said Dennis. “Sit down. I'll wait.”
+She looked at it for longer than she had listened to me.
+Then the Queen of Hearts sat on a child's bench with her knees up, and ate burnt toast, first.
+
+@half29
+When she had swallowed, he ate his.
+The watch on his chest had been snapping up loose seconds off the floor this whole time like a hen. Between that and the toast it went quiet, and nearly fat.
+^HUNGER 40|For the first time since the car.
+!{"hunger":40}
+
+## Punctual
+
+@last29
+There were not many seconds left on the floor.
+He turned his head to tell the Rabbit, and the Rabbit's chin was not moving on his shoulder.
+
+@floor29
+He laid it on the linoleum. There was hardly anything there to lay. An outline, two ears, a collar.
+“Hey,” said Dennis. “Buddy. Rabbit.”
+It was what he had said the first time, in the rain.
+
+@nokey29
+He did not sing. He went through his bag instead, fast, spilling things. Gloves. Fan. A striped sock.
+Then he had it in his hand. Once a day, it starts a thing again from where it stopped. It was a new day. It had been a new day for about six hours.
+
+@wind29
+He set the key to the little watch he was holding, and turned it, gently, the way you'd do a thing that could strip.
+Nothing.
+He turned it again. The Dormouse said, “Come on, come on, come on,” which is the most words in a row she has ever used for hoping.
+
+@tick29
+Tick.
+The Rabbit's nose moved. It came back exactly as far as it had gone and not one whisker farther: thin, grey, see-through at the ears, and breathing.
+“Am I late?” said the Rabbit.
+
+@ontime29
+Dennis looked at the watch. I looked at the watch. It is the only time I have known one in this country to be right.
+“Nah,” said Dennis, and had to stop, and start again. “Nah, man. You're right on time.”
+^ACHIEVEMENT: PUNCTUAL AT LAST|One lady heard one sentence.
+
+@name29
+The Hungry Watch hiccupped.
+It had eaten more than it could hold, and something small came back up, the first small thing to go. The Rabbit's eyes opened wide.
+“Wendell,” said the Rabbit. “My name is Wendell.”
+
+@level66
+^LEVEL UP! LEVEL 66|3 points. Take your time.
+!{"lv":66,"xp":214500,"next":221100,"hp":770,"max":770}
+He did not look at the number. He was saying Wendell over, so that somebody else would have it.
+
+@points29
+Later he spent nine points without much interest.
+Three on Muscle, three on Grit, three on Nonsense.
+!{"stats":[79,33,48,65]}
+STATS: Muscle 79, Speed 33, Grit 48, Nonsense 65.
+
+@resume29
+Then time picked up again where it left off.
+The drop came off the ladle. The oysters finished the note. The clock over the door went on, and it still said one day, and nobody had spent any of it.
+^CROWN: 96|There is only one other head in front of yours.
+!{"crown":96}
+
+@seat29
+Maud looked at the empty benches, all the way down, as far as they went. I think she had never before seen them empty.
+“Robbie isn't coming,” she said.
+“No ma'am.”
+“None of them are coming.”
+“No,” said Dennis, and he stayed where he was while she had that one, too.
+
+@crownoff29
+Maud tried to stand, and the crown was too heavy for her.
+It had not been, a minute before. It slid off over one ear and rang on the floor and rolled, except that the floor was level, so it did not roll. It just sat there at his feet.
+
+@catch29
+She went over after it.
+He caught her. She was no weight at all. Where the broad red woman had been there was somebody small and old in a hairnet, looking up at him.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","The Soup Glaive (weapon)","Eye lamp","The list","The Warden's keys","A spirit level","An order slip","Place card (D. PIKE, SEAT ONE)","The Rabbit's watch","Crown of Hearts (on the floor)"]}
+Under her collar the watch was still ticking. It had not had any toast.
+END OF CHAPTER TWENTY-NINE. Next: It Gets Hungry.

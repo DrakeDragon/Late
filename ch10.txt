@@ -1,0 +1,269 @@
+## Posters
+
+@trees10
+By breakfast there was one on every tree.
+There were posters on the gateposts and posters on the hedge. There was a poster on a passing tortoise, who did not appear to have been consulted. From every one of them a tired man in a tin hat looked out, with a knitted bobble sticking up on top.
+Dennis walked down the road looking at himself a couple of hundred times.
+
+@read10
+WANTED, said the poster. DENNIS PIKE. DELIVERS.
+Under the picture, in a large round hand, the sort that writes names inside children's coats, it said: HAVE YOU SEEN THIS BOY?
+“I'm forty-four,” said Dennis.
+There was smaller print at the bottom. He had to put his nose to it. REWARD, it said, A HOT MEAL. And under that: IS HE EATING ENOUGH?
+
+@dee10
+One poster had been drawn on.
+In the corner, in pencil, were two little hats, one on top of the other, and an arrow pointing from the hats to the bobble. That was all. No message. Dennis looked at it longer than at any of the rest, and then he looked over at the far hill, keeping well to the left of the tree, and there was nobody on it.
+He folded that one and put it in his apron.
+
+@meeting10
+The tenants held a meeting in the Rose Room. He had not called it.
+“Does it mean we'll be sent back?” said the Five.
+“Nobody's getting sent back.”
+“It says a hot meal,” said the Seven, who was edge on. “For whoever tells. It's a very long time since some of us had a hot meal.”
+Everyone looked at the Seven. The Seven looked at the floor.
+“I make soup,” said Dennis. “Every day. You want hot meals, you ask me.”
+“Oh,” said the Seven, and came round to face the front.
+
+@sock10
+The Dormouse slept through all of it, with one foot out.
+He had found the sock at the bottom of the teapot, stiff with old tea. He had washed it in the soup kettle, which I mention only so that you will know about the soup, and dried it on the stove rail. Now he eased it onto the bare foot.
+She opened one eye, the first time I had seen it done.
+“You found it,” she said, and shut it again.
+
+## Running
+
+@pack10
+He waited until the lamps were low. Then he took the lid, the ladle and the oyster knife, and nothing for the road but a lump of sugar.
+“Where are we going?” said the Rabbit.
+“You're inside a watch that's inside me. You're going where I go. They're staying.”
+“And the rooms?”
+“The poster's got my face on it. Not the pig's. Not the kid's. I walk off far enough, nobody's got a reason to come here.”
+
+@road10
+The rooms stay where they are built, you understand. The watch carries the keeping of them, and the doors open where they please, but a house is a house. He shut the gate behind him with great care so it would not click.
+It clicked.
+He walked. For the first time in this whole affair he had gone anywhere without somebody bleeding, shouting or asking him for something, and he did not seem to care for it.
+
+@gears10
+“That's a good plan, Mr. Pike,” said the Rabbit, from a tree stump, where it had no business being so soon. “I had one like it.”
+“Yeah? How'd it go?”
+The Rabbit coughed. Three gears came up into its paw. It looked at them with some surprise, as if there were more than it had budgeted for.
+“I ran a very long way,” it said. “I was never late for anything again. There was nothing to be late for.”
+
+@turn10
+Dennis stood in the road.
+Far behind him, faint, came a sound I knew. It was a large mousetrap going off. After it came a china teapot's worth of yelling, and after that, carrying beautifully on the night air, a whistle.
+They had not come for him first. They had gone to the house.
+“Cat,” said Dennis. “Are they—”
+“Yes,” I said, because he asked.
+
+@run10
+^SKILL USED: KNIGHT'S LEAP|Two forward, one to the side. Again. Again. Again.
+I have watched this man complain about his knees for nine chapters of his life. He did not mention them once. He went back up that road two squares at a time with the pot lid banging on his back.
+“Not my problem,” he was saying. “Not my problem, not my—ah, shut up.”
+
+## Ambush
+
+@suit10
+They were drawn up in front of the gate in one straight line.
+Diamonds. The whole suit, Ace to King, red as a butcher's apron, every spear at the same height. The Clubs had been policemen. These were the other thing.
+The gate was off its hinges. Behind it he could see the gardeners back to back, and the rose tree with a torn branch, and somebody small in one sock.
+
+@boss10
+^BOSS FIGHT: THE SUIT OF DIAMONDS|Thirteen cards. One drill. They have never once broken line.
+!{"enemy":{"n":"Suit of Diamonds · Lv 17","hp":1500,"max":1500}}
+“Dennis Pike,” said the King of Diamonds, who had half a face, having been printed that way. “You're to come and be fed.”
+“You broke my gate.”
+“Spears,” said the King, and thirteen points came down together.
+
+@orders10
+Dennis came up behind them puffing like a kettle and stopped where everyone could see him.
+“Here,” he said. “It's me. It's my face on the trees. Leave them alone.”
+The King did not turn his head. “We've orders for the face,” he said, “and orders for the leftovers.”
+I watched Dennis hear that word, leftovers. He tightened his apron strings.
+“Come over here and say that,” he said, and walked at them.
+
+@wall10a
+It was like walking into the front of a harrow.
+He got three on the lid. The other ten found the tin, and the Thorn Jacket, and him. He was driven back a step, and another, and the line came after him keeping perfect time.
+!{"hp":144}
+HEALTH: 144 of 250.
+
+@midnight10
+Then midnight struck, with the spears still in him.
+!{"days":8,"hunger":80}
+COUNTDOWN: 8 DAYS. HUNGER: 80.
+Thirteen men stood within reach, each as full of days as a fruit. The watch did not suggest. It pulled. His shadow began to go round and wet at the edges, and the Ace looked down at his own feet.
+“No,” said Dennis, and stamped on it. “Not them. You wait.”
+
+@gards10
+“Oi!” said somebody behind the line.
+The Five brought his rake down on the Two of Diamonds. The Seven turned edge on, slipped between the Eight and the Nine, turned front again, and pushed them apart. The Two of Spades bit somebody.
+“We're your people,” said the Five. “You can't run off with that.”
+“I know,” said Dennis. “I know. I'm sorry. Get the Four.”
+
+@crease10
+The Ace of Diamonds came in low, under the lid.
+Dennis did not see him. The Two of Spades did. The Two had no business in a fight, on account of being a two, and knew it, and stepped in front regardless.
+He meant to go edge on. He turned a moment too soon. The point took him flat across the middle, and he folded over it and did not unfold.
+“Kid,” said Dennis. “Kid!”
+@fold10
+He dropped the ladle. You do not drop a ladle in the middle of thirteen spears. He dropped it, and got the Two under the arms, and turned his own back to the lot of them.
+They used it.
+!{"hp":121}
+HEALTH: 121 of 250.
+“You okay? Talk to me.”
+“I'm a two, sir,” said the Two, into his apron. “It's mostly fold.”
+Dennis smoothed him out on his knee as well as a man can with spears in him. The crease would not come out. I may as well tell you now that it never did.
+
+@roses10
+The rose tree had been waiting for them to stand still.
+It came over the top of the wall with all its mouths open. It could not get through a Diamond, but it could certainly pick one up, and it picked up three, and held them over its head while they discussed the matter.
+!{"enemy":{"n":"Suit of Diamonds · Lv 17","hp":1150,"max":1500}}
+TENANT ACTION: ROSE TREE. -350.
+
+@bill10
+“Heads down!” said Bill, which from Bill is a serious remark.
+He had been saving the thing in the sack. It did not hiss any more. It did one enormous orange thing instead, and Bill went straight up past the moon still holding the string.
+!{"enemy":{"n":"Suit of Diamonds · Lv 17","hp":900,"max":1500}}
+TENANT ACTION: BILL. -250. Bill: airborne.
+
+@dor10
+The bang woke nobody who was not already awake. It did make one person cross in her sleep.
+She came out through the gap where the gate had been, spoon first. The line was bent by now, and there were knees showing all along it.
+“Five,” CRACK, “more,” CRACK, “minutes.”
+!{"enemy":{"n":"Suit of Diamonds · Lv 17","hp":670,"max":1500}}
+ALLY ACTION: SLEEP FIGHTING. -230.
+
+@rally10
+Then the King rallied them.
+I must be fair to him. Half his face and all of his courage were printed on. He shouted and they closed up, nine of them still on their feet, around the Dormouse, with their spears pointing in.
+She went on snoring in the middle of it.
+Dennis was on the wrong side of nine men and one hundred and four hit points of skin.
+!{"hp":104}
+HEALTH: 104 of 250.
+
+@whistle10
+He felt in his apron for something to throw and found the sergeant's whistle.
+It was slightly sneezed on. He wiped it. These men had been drilled since they left the box to do what a whistle told them, and it did not occur to any of them to ask whose.
+He blew two sharp ones.
+^LOOT USED: SILVER WHISTLE|About face.
+All nine turned smartly round and marched.
+
+@trap10
+They marched in perfect time. They marched very well. They marched in a straight line through the Rose Room door, where Bill and Dennis had left the bed-sized mousetrap reset, on the principle that you never know.
+SNAP.
+!{"enemy":{"n":"King of Diamonds · Lv 17","hp":160,"max":160}}
+Eight of them. The King, being at the back, had stopped.
+
+@king10
+He and Dennis faced one another across the gravel.
+“You can't feed them all,” said the King, breathing hard. “Sooner or later you'll have one over. She always said. You can't keep feeding and have nobody go in.”
+“Then I'll cook more,” said Dennis.
+The King lowered his spear and ran at him.
+
+@lid10
+^SKILL USED: PIZZA TOSS|It comes back.
+He did not try anything clever. He let the man come on, and threw the lid at the half of the face that was looking, and stepped aside on his bad knees, and hit him with the ladle as he passed.
+!{"enemy":null}
+LID AND LADLE. -160.
+The King lay down on the gravel like any other card.
+
+@level10
+^LEVEL UP! LEVEL 15|3 points. Health restored.
+!{"lv":15,"xp":10500,"next":12000,"hp":260,"max":260}
+And while he was still looking at that one:
+^LEVEL UP! LEVEL 16|3 more. The neighbors are talking.
+!{"lv":16,"xp":12000,"next":13600,"hp":270,"max":270}
+
+@points10a
+!{"stats":[19,2,27,15]}
+STATS: Muscle 19, Speed 2, Grit 27, Nonsense 15.
+
+## The Queen
+
+@pig10
+Large Pepperoni, who had spent the battle under a bucket, came out and trotted along the row of prisoners, inspecting each. At the King she stopped, considered him, and sneezed.
+It was the only unkind thing done to any of them afterward.
+
+@spare10
+Thirteen Diamonds sat in a row against the wall.
+The watch was still pulling. Dennis walked down the row with his hand on his chest and looked each of them in the face, and each of them looked back, and when he reached the end of the row he turned round and picked up their spears.
+Thirteen spears, thirteen helmets and the hinges off the broken gate went down the Hole.
+!{"hunger":15}
+HUNGER: 15. It will do.
+
+@claim10
+^ROOM CLAIMED: THE GATEHOUSE|Room 4. Somebody has to mind the door.
+The watch wound. You could hear it from across the yard, click after click, as it does when there is a new room to carry.
+!{"days":12,"dungeon":"4 rooms: Kitchen, Moss Garden, Rose Room, Gatehouse · 1 trap"}
+COUNTDOWN: 12 DAYS.
+The Five hung a lantern over the arch without being asked.
+
+@card4
+ROOM STATUS: THE GATEHOUSE.
+LIVES HERE: whoever has the door.
+FIGHTS WITH: a gate that shuts hard.
+LIGHT: one lantern, from the Five.
+
+@chair10
+The Rabbit sat on the step of the new gatehouse to get its breath, and did not entirely get it.
+“You came back,” it said.
+“Don't make a thing of it.”
+“I shall not.” It turned a gear over in its paw. “She offered me a chair once, you know.”
+“Who did?” said Dennis, and then the satchel arrived with the rest of the loot, and the Rabbit seemed very glad of the interruption.
+
+@loot10
+LOOT: One herald's satchel, red. One pair of diamond knee guards, barely used. One sealed card.
+He strapped on the knee guards first, and sighed a long sigh of pure love. He put the satchel on his shoulder. He turned over the sealed card, and broke the seal with his thumb.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x2","Silver whistle","Knee guards","Herald's satchel"]}
+
+@cardq10
+It was the Queen of Hearts.
+It was only a playing card. It showed a stout woman with a small crown and a great deal of red, printed twice, once right way up and once upside down.
+Then the one that was right way up wiped her hands on her front.
+
+@queen10
+“Sweetie,” said the card.
+I have known that voice a long time. It is a warm voice. It is warm the way a kitchen is at five in the morning when somebody has got up before you.
+“Look at you,” she said. “Look how thin. Are you getting anything hot?”
+
+@hello10
+Dennis had the ladle up. He did not seem to know what to hit.
+“You're her,” he said.
+“I'm Maud, lovey. You've had such a night. Did all my boys behave?”
+“Your boys broke my gate.”
+“Did they? I'll have their heads.” She said it as one says one will have a word. “And you sent every one of them home with his own. Well. We've all started out like that.”
+
+@seconds10
+“You tuck them in,” said the Queen. “I hear you leave the foot loose.”
+He went stiff from the tin hat to the boots.
+“So did I,” she said. “Come to lunch, Dennis. There's plenty. There's seconds. There's a chair for you and a little one for her, and you needn't go hungry ever again. Neither of you. Not you, and not that thing.”
+The watch in his chest ticked once, hard, the way a dog's tail hits the floor.
+
+@crown10
+Above the world, the little gold shape filled by itself.
+He had not fed anybody. He had not so much as been rude.
+^CROWN RISING|She only had to say it kindly.
+!{"crown":10}
+CROWN: 10.
+
+@no10
+“No thank you, ma'am,” said Dennis.
+It came out in exactly that shape. Somebody had raised him to say it. He could not have told you who.
+Her eyes crinkled. “Such manners,” she said. “That's all right. I'll keep it warm. You'll be in for lunch, sweetie. They always are.”
+Then she was a card again, printed twice, and he stood holding it until the Rabbit took it gently away.
+
+@smell10
+The Dormouse was sitting up in bed. She was actually sitting up, both eyes open, holding the blanket to her chin.
+“Was that her?” she said.
+“That was a card.”
+“Don't go to lunch,” said the Dormouse. “I fell asleep so I wouldn't hear her ask.” She looked at him a while longer. Then her eyes closed and she slid sideways, and he caught her head before it met the frame.
+
+@wall10
+He went in to the kitchen wall.
+He looked at MOM, and Alder Street, and stopped, and DUM, and the little SOCK. Under all of it he wrote, large, so that he would still know it if he forgot everything else:
+THEY ARE MY PROBLEM.
+Then he asked the Seven how many it took to hang a gate.
+END OF ACT ONE. Next: Some Assembly Required.

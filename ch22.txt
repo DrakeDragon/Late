@@ -1,0 +1,349 @@
+## Come hungry
+
+@pack22
+He did not sleep.
+By grey light he had the spoon in his apron, the sock on the glaive, the ropes over his shoulders and the kitchen behind him, and he was standing in the road looking both ways.
+
+@up1
+The kitchen had a new roof. Bill had been up all night with his hammer, nailing tin over tin, and would not say where the tin came from.
+^ROOM UPGRADE: THE KITCHEN|An iron roof. Arrows stick in it and go no further.
+
+@muster22
+“You ain't all goin',” he said.
+“Nobody asked you, sir,” said the Two of Diamonds, who had ironed himself under a flour bin and nearly lay flat.
+Bill had a sack. The pig had no luggage.
+“No bang,” said Dennis.
+“You said that about the kitchen. I'm asking about a castle.”
+
+@think22
+Dennis thought about the castle.
+“Okay,” he said. “Castle, you can bang.”
+I have never seen a lizard so happy. He had to sit down.
+
+@rabbit22
+The Rabbit was not coming.
+It lay in the gatehouse with the blanket to its chin, and its voice had gone small. “She wrote that there is a chair,” it said. “Do not sit in it.”
+“I ain't goin' to sit.”
+
+@hungry22
+“Do not go hungry either.”
+“I'm at twenty.”
+“I did not mean the watch,” said the Rabbit, and watched him for longer than he liked, and then had a fit of coughing that used up the rest of what it had to say.
+
+@where22
+“Where is it, Cat?”
+I told him. I did not make him guess, and I did not do the business with the arrows pointing two ways. I had been asked to wake him next time, and I was taking a broad view of it.
+
+@straight22
+A Rook goes straight.
+He had not considered what that meant until he met a hedge, and after the hedge a pond, and after the pond a very surprised family at breakfast. He said sorry to the family. He did not slow down.
+
+## The house of cards
+
+@castle22
+It stood on a bare hill, five storeys high, and every bit of it was cards.
+Cards leaning on cards for walls. Cards laid flat for floors. Some were painted stone colour, but most had not been bothered with, and you could see their faces.
+
+@alive22
+The walls were looking at him.
+That is the thing to understand about that castle, and I want it understood early. She does not build with timber. Every card in it was on duty. Every card in it had a voice.
+
+@wall22
+“Halt!” said the left side of the gate.
+“Who goes there?” said the right.
+“Tell him to wipe his feet,” said a piece of the second floor.
+!{"enemy":{"n":"The Card Castle · Lv 45","hp":9000,"max":9000}}
+^RESCUE: THE CARD CASTLE|Two hundred on the walls. One small person inside.
+
+@warden22
+On top of the gate stood the Ten of Hearts, Warden.
+He was wide, and pleased, and had a great ring of keys and a napkin tucked in at the neck.
+“Mr. Pike! You're expected. Come in alone, unarmed and on an empty stomach, and take your seat.”
+
+@no22
+“Send her out,” said Dennis.
+“She's at table.”
+“Send her out at table. I'll carry the table.”
+The Warden laughed until his napkin came loose, and then he dropped his hand, and the arrows came.
+
+@arrows22
+They came from the whole face of the castle at once.
+Dennis got the kitchen between them and the others. It stood there taking arrows in the roof like a porcupine's mother.
+ROOM SERVICE: shelter.
+
+@address22
+“Door,” said Dennis, to the gate, in a friendly way. “Ain't you s'posed to be over at the other castle today?”
+WRONG ADDRESS.
+The gate thought about it. A look of dreadful alarm came over both halves, and they got up and hurried off.
+!{"enemy":{"n":"The Card Castle · Lv 45","hp":7600,"max":9000}}
+
+@bang22
+Bill put his sack under the east corner.
+I will say only that he has waited all his life to be allowed, and that it was worth it to him, and that the east corner went up so high that several of its members saw the sea for the first time.
+!{"enemy":{"n":"The Card Castle · Lv 45","hp":5800,"max":9000}}
+
+@charge22
+Then he went in.
+The kitchen would not fit through the gate, so he brought the gate's surroundings in with him. Pepper to the left. Pans to the right. In the middle, one large man with a sock on his spear.
+!{"enemy":{"n":"The Card Castle · Lv 45","hp":4500,"max":9000}}
+THE SOUP GLAIVE. -1,300.
+
+@two22
+The Two of Diamonds fought beside him with a mop.
+He was not a good fighter. He had been a two all his life. But he knew how a card folds, and he told Dennis in a low voice where to put the point so that it would fold and not tear.
+Dennis put it there, every time.
+
+@level22a
+^LEVEL UP! LEVEL 46|3 points. Health restored.
+!{"lv":46,"xp":103500,"next":108100,"hp":570,"max":570}
+It was a clean fight. I want that noted too.
+
+@stairs22
+The stairs were worse.
+They went round and up, and every step was a Four lying flat, and a Four who is being trodden on has opinions. “Ow,” said the stairs. “Mind it. Ow. Some of us have corners.”
+
+@rail22
+Halfway up, the banister came at him.
+It was five Sixes holding hands. Dennis ducked under the first, took the second on the pot lid, and tied the other three in a bow that they were some time getting out of.
+!{"enemy":{"n":"The Card Castle · Lv 45","hp":2700,"max":9000}}
+“That ain't regulation,” said a Six.
+
+@big22
+At the top stood a Jack of Hearts who had been eating well.
+He filled the passage from wall to wall, and he had a mace. “Fifty men have tried this passage,” he said. “I am the reason you have not heard of them.”
+
+@fan22
+Dennis did not argue with the reason.
+He took out the white folding fan and fanned him, politely, as one would a lady at a hot dinner. The Jack went down to the size of a playing card, which to be fair is what he was.
+ITEM USED: WHITE FOLDING FAN. One Jack, pocket size.
+
+@swing22
+The mace did not shrink.
+It swung by on its own account and caught Dennis in the ribs, and he sat down three stairs, and the stairs complained.
+!{"hp":430}
+HEALTH: 430 of 570.
+
+@roof22
+He came out on the roof of the gallery with the whole courtyard below.
+They had a catapult there, loaded with a kettle of something brown and boiling, and aimed at the kitchen, where sixty small persons had their faces to the window.
+
+@jump22
+He did not stop to think about the drop.
+He went off the gallery with the glaive under him and cut the rope on the way past, and the kettle went straight up, stayed there a moment to consider, and came down on the crew.
+!{"enemy":{"n":"The Card Castle · Lv 45","hp":900,"max":9000}}
+THE BIG DROP. -1,800.
+
+@yield22
+The rest of the walls began to sag.
+They had stopped shouting. A voice near the bottom asked, in a reasonable tone, whether anybody had discussed terms. Another said that terms sounded very nice.
+He had won. I want that noted more than anything. Right there, he had nearly won.
+!{"enemy":{"n":"The Card Castle · Lv 45","hp":300,"max":9000}}
+
+## The table
+
+@hall22
+!{"enemy":null}
+The hall in the middle had one table.
+It was very long, with a white cloth. At the far end was a high chair with a cushion, and in the chair, in a clean pinafore, asleep, with her chin nearly in a bowl, sat the Dormouse.
+
+@chair22
+At the near end was the other chair.
+It was his size. There was a plate, and a knife and fork laid properly, and a small card standing up with DENNIS written on it in that round, careful hand.
+He could smell it. It was what his insides had been asking for since the first night.
+
+@dee22
+Dee stood behind the Dormouse's chair.
+He had a ladle. He was filling her bowl, and being careful not to spill, with his tongue between his teeth like any boy trusted with a job.
+“She has to have some,” said Dee. “Then she stays. That's how it works.”
+
+@spoonful22
+“Kid. Don't.”
+“You could sit. If you sit, I don't have to give her any.” The ladle wavered. “Auntie said. One chair or the other.”
+
+@warden22b
+The Warden came down the stairs behind a hundred men.
+!{"enemy":{"n":"The Ten of Hearts · Lv 48","hp":4500,"max":4500}}
+^BOSS FIGHT: THE WARDEN|He has all the keys and most of the soldiers.
+“Sit,” said the Warden, “or she eats.”
+
+@fight22
+Dennis did not sit.
+He went across the table. Plates flew. He got as far as the middle before the hundred men came down on him from both sides, and they were not there to stab him. They were there to lie on him.
+!{"hp":360}
+HEALTH: 360 of 570.
+
+@pile22
+It is a very good way to beat a strong man.
+Cards on cards on cards. When the Two tried to pull them off, they lay on the Two. When the pig bit one, two more lay down. Bill was outside looking for another corner.
+!{"hp":140}
+HEALTH: 140 of 570.
+
+@gets22
+^PASSIVE: GETS UP|Once in a fight, when you would stay down, you don't.
+!{"hp":300}
+He heaved up with a score of them on his back, and took two steps, and saw the ladle tip over the bowl.
+Then another score landed, and he had used the only one he had.
+
+@lips22
+Dee put the spoon to her lips.
+She was asleep. Her mouth was a little open, the way it is. She would swallow if it touched.
+The far end of the table was thirty feet away, and he could not move one of them.
+
+## The Queen's way
+
+@lid22
+His right hand was free. It was lying on the floor beside the watch.
+I knew before his fingers moved. I have seen it done. I saw it done the first time, from a shelf, by a woman with red hands who had a room full of children behind her.
+
+@stop22
+“Dennis,” I said. “Don't.”
+I have not asked him for anything before. I have asked him things. That is not the same.
+He looked straight at me from under all those elbows.
+
+@sent22
+“I sent her home,” he said. “I ain't losin' her twice.”
+“They can talk.”
+“I know they can talk.”
+He opened the lid.
+
+@open22
+It did not come up out of the grass, this time. It came up out of the floor, all of it, as wide as the hall.
+He did not tell it what to take. He did not have to. It has only ever wanted one thing from him.
+!{"enemy":{"n":"The Ten of Hearts · Lv 48","hp":2000,"max":4500}}
+
+@swallow22
+It took the men off his back first.
+They went in saying things. One was saying that he had not been paid. One was saying a woman's name. One was only saying no, no, no, in a high voice, and clinging by his corners to the edge.
+
+@walls22
+It did not stop at the hall.
+The floors came down, and the floors were men. The walls slid in, asking each other what was happening. The voice from the second storey that had told him to wipe his feet went past quite close, and it was not being funny any more.
+
+@three22
+A Three of Hearts had got hold of a table leg.
+He had thrown his spear away. He had both hands round the wood. “I give up,” he said, to Dennis, because Dennis was standing now, and was close enough to take his hand.
+
+@asked22
+“Sir,” said the Two of Diamonds. “Sir, that one's finished. He's finished, sir. You can stop it now.”
+Dennis heard him. I watched him hear him.
+He was looking past them both, at the chair.
+
+@gone22
+The leg broke.
+There is nothing clever to say about it. I have looked.
+
+@warden22c
+The Warden went last, holding his keys.
+“She'll love this,” he screamed. He said nothing else twice. “She'll love it! She'll love it!”
+The keys stayed behind on the floor.
+!{"enemy":null}
+
+@quiet22
+Then it was quiet on the hill.
+There was no castle. There was a table and two chairs, out of doors, on a flat place, with the wind moving the cloth.
+The Hole shut itself. It did not need to be asked.
+
+@boxes22
+The boxes came up one after another, pleased as anything.
+^THE HOLE FEEDS|Speakers: 200. Portions: generous.
+!{"crown":70,"hunger":0}
+^ACHIEVEMENT: FAMILY RESEMBLANCE|She'd be so proud. +10 Muscle.
+!{"stats":[58,33,27,44]}
+
+@level22b
+^LEVEL UP! LEVEL 47|3 points. Health restored. You have never felt better.
+!{"lv":47,"xp":108100,"next":112800,"hp":580,"max":580}
+
+@full22
+That was the worst of it. He told me so.
+He was not hungry. For the first time since the road he was not hungry at all, anywhere. His knees did not hurt. His ribs did not hurt. He stood in the wind feeling like a man of twenty after a good night.
+
+## Backing away
+
+@wake22
+She had woken at the second storey.
+The bowl was upset. The spoon Dee had held was on the cloth. She was standing up on the chair in her pinafore, and she had seen all of it, every bit, with her eyes open.
+
+@hi22
+“Hey, kid,” said Dennis.
+He used his soft voice. He held out his hand, the right one.
+“It's me. You're okay. I come to get you.”
+
+@back22
+She got down off the chair on the far side.
+She took one step backward, and then another, never looking away from him. She did not cry and she did not make a sound, and she went on until the Two of Diamonds was between them, and there she stopped, and took hold of his torn corner.
+
+@hand22
+Dennis left his hand out a long time.
+Then he looked at it, and put it behind him.
+
+@deeleft22
+Dee was at the edge of the hill.
+He had lost the red cap. He was holding the blue one to his chest, and his face was quite wet, rattle or no rattle.
+“I only had one to lose,” said Dee. “You took two hundred.”
+
+@bridge22
+“Kid —”
+“The broken bridge. Just you. No house.” He put the cap back on. “I'm not scared of you. I want you to know that I am, and I'm coming anyway.”
+He got that in the wrong order, and did not fix it, and was gone.
+
+@home22
+They walked home.
+She rode with the Two. Dennis came behind, pulling the kitchen, far enough back that she would not have to keep checking.
+She checked.
+
+@rabbit22b
+The Rabbit heard it all without opening its eyes.
+“Did you sit in the chair?”
+“No.”
+“No,” it said. “You did not need to.” And it turned its face to the wall, which I have never seen it do, to him or anybody.
+
+@dark22
+He sat on the floor outside her door.
+The wedge of card was still under the short leg of the bed. He could see it through the crack. He did not go in to fix anything.
+
+@sing22
+Much later he sang.
+He has one song he knows all the way through. It is from the radio, about a pizza place, and it promises that they will be at your door while it is hot. He sang it very low, and badly, twice.
+
+@door22
+Nothing came from inside.
+Somewhere in the second time through, the door moved. It did not open. It shut the rest of the way, quite gently, and the catch clicked.
+He finished the verse.
+
+@spoon22
+He laid her teaspoon on the floor in front of the door, where she would find it.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","The Warden's keys"]}
+
+@list22
+Then he took the list to the Two of Diamonds.
+“Put it down,” he said. “What I did. You write it, so I can't fix it up.”
+The Two wrote for some minutes, slowly. He is not a practised man with a pencil.
+
+@words22
+It said: HE WAS SAVING HER. THEY SAID STOP. HE HEARD.
+Dennis read it, and read it again, and did not argue with any of it.
+
+## Count
+
+@points22
+^POINTS|Three from the castle and three from the table.
+!{"stats":[60,33,29,46]}
+STATS: Muscle 60, Speed 33, Grit 29, Nonsense 46.
+Nothing went into Speed, then or after. His knees had sent word that thirty-three was as much as they meant to do.
+Muscle sixty. He did not look at it.
+
+@midnight22
+At midnight the watch took its day.
+!{"days":13}
+COUNTDOWN: 13 DAYS. HUNGER: 0. CROWN: 70.
+
+@cat22
+“Say somethin' funny,” said Dennis, in the dark.
+I tried. I want him to have that, that I did try. I had the owls, still, from two nights ago.
+“I can't,” I said.
+
+@end22
+“Yeah,” said Dennis.
+He sat against her door with his eyes open until it got light. The spoon was where he had left it.
+END OF CHAPTER TWENTY-TWO. Next: Sorry About the Hats.

@@ -1,0 +1,355 @@
+## Something in the field
+
+@runner24
+Dee came in without using the gate.
+He had gone out at first light to look at the drums. He was back before I had finished wondering where he was, with grass stuck to him, and he had both caps on.
+“There's a door,” said Dee.
+“There's lots of doors.”
+“In the field. Just a door. Nothing round it.”
+
+@stairs24
+The drums had not stopped.
+They had gone all night, from the hill, and everybody at breakfast was pretending that a person could get used to anything. The Two of Diamonds stirred the porridge in time to them without meaning to.
+Dennis got up with his mouth full and went to see.
+
+@field24
+The hill was red from one end to the other.
+It was not a red hill. It was Hearts, rank behind rank, and Spades with pikes, and Clubs with something heavy on wheels. They were not coming. They were standing where he could count them.
+Halfway between the hill and the gate, all by itself in the grass, stood a door.
+
+@door24
+It was brown.
+It had a chain lock, hanging slack on the outside where no chain lock has any business to be. It had a peephole of brass gone cloudy. The bottom edge was swollen, on the left, where the damp had got in.
+Dennis stopped about ten feet off.
+“That's mine,” he said.
+
+@cat24
+“Is it a picture of yours?” I said, though I knew.
+“That scratch is where I hit it with the hand truck.”
+I looked at the scratch. It was a very good scratch. Nobody copies a scratch so lovingly unless they mean something by it.
+
+## Fitting fee
+
+@carp24
+Somebody was on the other side of the frame, on his knees, with a mouthful of nails.
+He wore a square paper hat, new, and a pencil behind each ear. He stood up by instalments, being long, and he did not seem at all surprised.
+“Morning,” said the Carpenter. “That'll be six hundred for the fitting.”
+
+@bill24
+“You're working for her.”
+“I'm working. Her money's round, same as anybody's.” He unrolled a bill until it reached the grass. “Frame, hinges, one scratch, distressing of. Call-out. Then there's you wrecking my last saw.”
+“I ain't payin' for a door.”
+“Then you can't open it.”
+
+@saw24
+He drew a new saw out of the grass.
+It was taller than the old one, and it had Her Majesty's heart stamped on the blade.
+“Company tool,” said the Carpenter, with some pride.
+!{"enemy":{"n":"The Carpenter · Lv 45","hp":4600,"max":4600}}
+^REMATCH: THE CARPENTER|Contractor. Now salaried, which has made him worse.
+
+@cut24
+The first cut took the top off the grass in a half circle.
+The second took the peak off Dennis's cap. He did not like that. He has had the cap four years.
+!{"hp":520}
+HEALTH: 520 of 610.
+
+@nails24
+Then the Carpenter spat nails.
+He spat them in a stream, fast, each one landing flat in the sleeve or trouser leg that it meant to, and in less than a breath Dennis was fixed to the turf like a tarpaulin.
+!{"hp":440}
+HEALTH: 440 of 610.
+
+@rip24
+“Hold him there,” said the Carpenter to nobody, and measured him.
+Dennis looked at the nails. He considered his trousers, which were the only ones he had in either world. Then he stood up.
+It made a noise. Much of the trousers stayed behind.
+
+@kitchen24
+He did not have to fetch the kitchen.
+It came with him now, the whole weight of it, whenever he set his feet and asked. The air over his shoulder filled up with shelves, and the pepper mill came round like a cannon on a swivel.
+!{"enemy":{"n":"The Carpenter · Lv 45","hp":3100,"max":4600}}
+ROOM SERVICE. -1,500.
+
+@sneeze24
+The Carpenter sneezed with his mouth full.
+I shall leave out where the nails went. Some of them are in the paper hat. The hat was never the same, and neither was one of the pencils.
+
+@level24a
+^LEVEL UP! LEVEL 51|3 points. Trousers not included.
+!{"lv":51,"xp":127500,"next":132600,"hp":620,"max":620}
+
+@split24
+The Carpenter came round behind with the saw held high.
+Dennis did not turn. He let the sound come, dropped on one clockwork knee, and drove the haft of the glaive back under his own arm.
+!{"enemy":{"n":"The Carpenter · Lv 45","hp":900,"max":4600}}
+BLIND THRUST. -2,200.
+
+@settle24
+The saw stood upright in the ground, humming.
+“All right,” said the Carpenter from the grass. “Say five hundred.”
+Dennis set the point of the glaive by his nose.
+“Say it's on the house,” said the Carpenter.
+!{"enemy":null}
+
+@level24b
+He left the man his hat and took his level, the kind with a bubble in it.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","The Warden's keys","A spirit level"]}
+LOOT: ONE SPIRIT LEVEL.
+
+## The terms
+
+@peep24
+He put his eye to the peephole.
+I have been inside most things, but I let him have this one to himself. He went on looking. His breath fogged the brass and cleared and fogged.
+“The light's on,” he said.
+
+@herald24
+A Heart came down from the hill with a white flag on a stick and a letter on a tray.
+He did not kneel, and he did not sneer. He had the face of somebody delivering food.
+“Compliments of Her Majesty,” he said, “and it's still hot.”
+
+@terms24
+The letter was on lined paper, torn out of something.
+SWEETIE, it said. YOU LOOK SO TIRED. IT'S A REAL DOOR. GO ON HOME. THE WATCH STOPS WHEN IT SHUTS BEHIND YOU. I WON'T SEND A SOUL AFTER YOU. I CAN'T, IT ONLY FITS ONE.
+
+@terms24b
+Underneath, smaller:
+KEEP YOUR LEVELS. KEEP WHAT YOU REMEMBER. I'LL LOOK AFTER THE CHILDREN.
+The last word had been gone over twice.
+
+@ask24
+Dennis folded it up small.
+“Cat. Is it real?”
+There is nothing I should have liked better than to say no. It was a short word. I had it right there behind my teeth.
+“Yes,” I said.
+
+@others24
+The tenants had come as far as the gate.
+Nobody said anything about it. Bill looked at his boots. The Two of Diamonds read the letter over Dennis's arm, and then read it again, and then held the mop straight.
+“You'd get your knees back, sir,” said the Two. “Your own ones.”
+“They weren't that good.”
+
+@paw24
+The Dormouse walked past all of us to the door.
+She stood a long way from him, as she has ever since the castle, and put out her paw to the knob. It stopped an inch short, against nothing at all, and pressed there, and could not get nearer.
+ONE FITS. Just as the lady said.
+
+## It sticks
+
+@knob24
+“I'm just gonna look,” said Dennis.
+People have said that to me at so many doors.
+
+@stick24
+He turned the knob and pushed and it did not move.
+Of course it did not. It was August on the far side. He did not even think: he lifted on the knob, put his hip low against the panel, and gave it one short bump.
+
+@open24
+It came open with a squeal.
+That was how he knew. The Carpenter could copy a scratch. Nobody could have copied what it took to get in.
+
+@step24
+The smell was wet plaster, old coffee and cardboard.
+He stood on a square of brown carpet. Behind him, through the frame, lay a whole green field with his friends in it, looking very small and very brightly lit.
+He did not look at them. I noticed that he took care not to.
+
+@flat24
+It was one room.
+There was the bed, unmade, on the side he sleeps on. There was the soup pot under the leak, brim full, with a drop hanging over it. There was the window that looked at the side of another building.
+
+@pot24
+The first thing he did was empty the pot.
+He did not decide to. He picked it up with both hands, carried it to the sink without spilling a drop, tipped it out, and put it back exactly on its ring on the floor.
+Plink, said the ceiling, into the empty pot.
+
+@fern24
+We will now discuss the fern.
+It was dead. I had said so and I stand by it. It was brown in every part except one, at the bottom, on the side where the pot had been running over, where there was a single green curl about as long as a paw.
+
+@card24
+The card was on the refrigerator.
+HAPPY BIRTHDAY FROM ALL OF US AT LUBE AND TIRE. TEN PERCENT OFF ALIGNMENT.
+He read it under the magnet shaped like Ohio. He read it for longer than it takes.
+
+@phone24
+There was a red light blinking on the counter.
+He keeps the old machine because the telephone came with the internet. One message. He stood looking at it with his finger over the button, and I do not think he has been so frightened of anything since the Jabberwock.
+
+@gary24
+“Dennis. It's Gary.”
+There was a fryer behind him, and somebody shouting about ranch.
+“It's Friday, man. You still got the hot bag. That's company property. That's like thirty dollars.”
+
+@gary24b
+Then nothing. Gary had not hung up. You could hear him not hanging up.
+“Are you sick or something?” said Gary, in a smaller voice. “Somebody should probably... I don't know. Call me back, big guy.”
+Click.
+
+@again24
+He played it again.
+Friday. I told you at the very beginning that a man like that could go missing a long time before anybody checked. I said Gary would notice on Friday and he would be annoyed.
+I had not thought past annoyed.
+
+@bed24
+Dennis sat down on the bed.
+The springs knew him. His whole back let go at once. He could have lain down, and if he had lain down I do not believe he would have got up again for a hundred years.
+
+## One man
+
+@shutit24
+The door stood open beside him.
+“You shut that,” said Dennis, without looking round, “and that's it?”
+“That is it. The watch stops. You wake up on Friday with a sore back.”
+“What happens to them?”
+
+@cat24b
+“I shall not tell you,” I said. “You know what happens to them. And if I go on about it, that is pushing.”
+He looked at me then.
+“I have done enough pushing,” I said.
+It was more than I meant to say. He was too tired to pick it up. He will.
+
+@through24
+From inside, through the frame, he could see the hill.
+The red had started to move.
+It had not waited for him to choose. A wedge of Spades, sixty at least, was coming down off the slope with their pikes level, straight for the gate, and the gate was full of people watching a door.
+
+@see24
+The Two of Diamonds had his back to them.
+So had Bill. Dee had seen, and was shouting, and no sound of it came through at all. One small person was not looking anywhere but in.
+
+@stand24
+Dennis stood up off the bed. I have not seen him lift anything harder, and I have seen him lift a kitchen.
+He switched off the light. He checked that the stove was off, though he had not used it since spring.
+
+@fern24b
+He filled a coffee mug at the tap and gave it to the fern.
+He left the card. He left the pot under the drip. At the threshold he stopped, went back, and pressed the button on the machine.
+“Gary,” he said to it. “I ain't comin' in. Bag's in the car.”
+
+## No forwarding address
+
+@slam24
+He stepped out and took hold of the knob.
+It stuck, naturally. It stuck as if it did not want him to. He had to lift and lean and give it his hip, twice, and on the second bump it banged home, and the chain swung and rattled against the wood.
+!{"days":9}
+
+@achieve24
+^ACHIEVEMENT: NO FORWARDING ADDRESS|You cannot go home. You checked.
+The door stayed where it was, shut, brown, in a field. The peephole was dark.
+His face was wet. He used the whole sleeve on it, and picked up the glaive.
+
+@charge24
+The Spades were thirty yards off.
+!{"enemy":{"n":"Spade Vanguard · Lv 48","hp":6000,"max":6000}}
+^BATTLE: THE SPADE VANGUARD|Sixty pikes, one direction.
+
+@brace24
+He planted his back against his own front door.
+It did not give. It was never going to give; I believe we have established that. The first rank hit him and the second rank hit the first, and the whole wedge split on either side of the frame.
+!{"hp":470}
+HEALTH: 470 of 620.
+
+@dee24
+Dee went round the back of them.
+He fought for the house the way he had fought against it, all shoes. He took the pins out of the second rank's knees, so to speak, and was gone before the third could turn.
+!{"enemy":{"n":"Spade Vanguard · Lv 48","hp":4100,"max":6000}}
+
+@bang24
+Bill asked politely.
+“One,” said Dennis, around a pike.
+It was a beautiful one. It lifted the left half of the wedge, turned it over in the air and set it down on the right half.
+!{"enemy":{"n":"Spade Vanguard · Lv 48","hp":2200,"max":6000}}
+BANG. -1,900.
+
+@ten24
+The captain was a Ten, and large, and he went for the Two of Diamonds.
+Dennis got there with half his trousers. He took the pike on the haft, twisted, and put his whole weight down, and it snapped. The other half went into the back of his hand.
+!{"hp":330}
+HEALTH: 330 of 620.
+
+@down24
+“GET DOWN,” said Dennis.
+It was not a skill. No name came up. It was only his voice, but it came out of him large and perfectly calm, and every Spade left standing went to its knees in the grass.
+
+@kneel24
+So did Bill.
+So did the Two of Diamonds, halfway, before he caught himself on the mop.
+Dennis stood in the middle of them with his chest going, and he did not tell anybody to get up. Not for a moment. Not for several. He liked it.
+!{"enemy":null,"crown":72}
+CROWN: 72.
+
+@up24
+Then he saw the Dormouse.
+She had not knelt. She was standing quite upright by the gatepost, looking at him, with her eyes wide open.
+“Up,” said Dennis quickly. “Get up. Go on home. All of you.”
+The Spades went.
+
+@level24c
+^LEVEL UP! LEVEL 52|3 points. Health restored. Hand works again.
+!{"lv":52,"xp":132600,"next":137800,"hp":630,"max":630}
+
+## What he did with the evening
+
+@points24
+^POINTS|Six of them.
+!{"stats":[65,33,34,51]}
+STATS: Muscle 65, Speed 33, Grit 34, Nonsense 51.
+
+@trap24
+He built a thing before supper.
+He took the Carpenter's nails and the glue out of the grass, and fitted the gatehouse with a door of its own that sticks. It sticks for anybody who has not been shown the hip.
+!{"dungeon":"6 rooms: Kitchen, Moss Garden, Rose Room, Gatehouse, Shallows, Tulgey Wood · 2 traps"}
+^TRAP BUILT: THE AUGUST DOOR|Holds anyone who was not raised with it.
+
+@up5
+The oysters, not to be outdone, spent the evening digging. By dark the Shallows came up to the Walrus's chin.
+^ROOM UPGRADE: THE SHALLOWS|Deeper water. It holds its own tide now.
+
+@show24
+Then he showed everybody the hip.
+He showed Dee. He showed the Two, who has none to speak of. He showed the oysters, out of fairness. Last he went and did it slowly, by himself, several times, not looking round, where somebody small could see.
+
+@hunger24
+He did not eat.
+The porridge was there and he looked at it. The watch had been running up its bill all day, and there was nothing to pay it with that he was willing to pay.
+!{"hunger":55}
+HUNGER: 55.
+
+@wall24
+He stood in front of the kitchen wall with the charcoal.
+Mom. Alder Street. Hatchback. He read them over. Then, at the bottom, where there was still a clean place, he wrote GARY CALLED.
+He considered it, and underlined it.
+
+@rabbit24
+“Did you shut it?” said the Rabbit, from the gatehouse, without turning over.
+“Stuck a little.”
+“But you shut it.”
+“Yeah.”
+The Rabbit was quiet so long that I thought it had run down.
+
+@rabbit24b
+“I did not,” it said. “When it was my door.”
+Dennis waited.
+“I left it open behind me. I thought I should be back for tea.”
+He sat down on the floor by it and stayed until its ears stopped moving.
+
+@joke24
+“Tell it,” said Dennis, on the doorstep. “You owe me one.”
+I had been working on it since noon.
+“How many cats does it take to shut a door?”
+“I dunno. How many?”
+
+@joke24b
+“None. We are on whichever side you didn't want us.”
+He thought about that.
+“That's worse than the owl,” said Dennis.
+“Considerably.”
+“Good,” he said, and shut his eyes.
+
+@night24
+The drums changed after midnight.
+There was a new sound under them, a wooden knock, regular. Out in the dark field somebody was trying a brown door, gently, and finding that it stuck.
+It tried and tried, and gave up.
+What came at dawn was one clean wooden crack from the hill, and something pink went over the gatehouse, screaming.
+END OF CHAPTER TWENTY-FOUR. Next: Croquet.

@@ -1,0 +1,358 @@
+## Wake up
+
+@wake21
+I woke him.
+I had been deciding since the light went out on the hill, and I am not a creature who decides quickly when the deciding might be noticed afterwards.
+“Dennis,” I said. “There was a boy up there. He had two hats on.”
+
+@count21
+He did not say what. He did not say where. He was on his feet with the glaive before I had quite finished being pleased with myself.
+“When.”
+“Last evening.”
+“Last evenin'.” He squinted at the sky, which was turning grey. “You sat on that all night?”
+
+@sat21
+“I sat on it.”
+He waited for the joke. I had one. It was a good one, about owls, and I found that I could not get it to come out.
+“Okay,” said Dennis. “Later.”
+There is no word I like less, from him.
+
+@sent21
+He did not need anybody to tell him who was at home.
+He had sent her there himself. At sundown, every sundown, the Dormouse walked back to the house, because her bed was there, and he had a notion that a kid should sleep in her own bed. He had been rather proud of the notion.
+
+@rabbit21
+“Two's on watch,” said the Rabbit from its blankets. “Bill is there. The oysters. The Stag children.”
+“That's cards and clams and babies.”
+“Then you had better not be long,” said the Rabbit, and tried to sit up, and could not manage it the first time.
+
+@gryphon21
+The Gryphon was asleep on his rock with his head under one wing.
+“You fly,” said Dennis.
+“I teach,” said the Gryphon, without coming out. “School's over.”
+“What do you want for it?”
+
+@trophy21
+An eye opened. It went over the bag, item by item, and stopped.
+It was the Participation Trophy.
+“I never got one of those,” said the Gryphon, in a voice that was not at all steady.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list"]}
+ITEM TRADED: Participation Trophy. One ride, one way.
+
+## The gate
+
+@fly21
+I will say this for flying. It is quick.
+Dennis hung under the Gryphon with a claw through the back of his coat, and the whole country went past underneath, square after square, brook after brook. The Rabbit and the pig and the rest came after on whatever had legs.
+
+@smoke21
+He saw the smoke from four squares off.
+It was not much smoke. It was a thin, neat line, going straight up, the way smoke goes when somebody has set a fire on purpose and is standing by to keep it tidy.
+
+@gate21
+The gate was off its hinges again.
+That was the third gate. He had hung the last one himself with a plate out of his own armor, when he still had armor.
+“I'm not landing in that,” said the Gryphon.
+
+@drop21
+He did not land in it. He let go.
+!{"hp":470}
+HEALTH: 470 of 520. It was a long way to let go from.
+
+@hearts21
+The yard was full of Hearts.
+These were not the Clubs, who carry clubs, or the Diamonds, who can be talked to. Hearts are the Queen's own. They wear their red where you can see it and they do not stop for lunch.
+!{"enemy":{"n":"Suit of Hearts · Lv 38","hp":5200,"max":5200}}
+^RAID: THE SUIT OF HEARTS|Thirteen at the gate. They were told you were out.
+
+@two21
+In the door of the Gatehouse stood the Two of Diamonds, alone.
+He had a crease across his middle so deep that he could not quite straighten, and one corner torn away. He held a mop.
+“Sir,” he said, without looking round. “Nobody has got past.” Then he looked at the ground. “Through the door.”
+
+@scrap21
+Dennis went into them from behind.
+He did not call for quarter and he did not offer it. The glaive went round low, and two cards folded at the knee. It came back high, and a third found itself looking at the sky.
+!{"enemy":{"n":"Suit of Hearts · Lv 38","hp":4100,"max":5200}}
+THE SOUP GLAIVE. -1,100.
+
+@heart21
+The Ace came at him with a halberd, and Dennis remembered school.
+“Say,” he said, parrying. “Your bottom heart's on upside down.”
+It was. It is on every one of them, that is how they are printed, but the Ace had never been told, and he looked.
+DERISION. The Ace is off balance.
+
+@house21
+He was standing inside his own gate.
+HOUSE CALL: every room strikes.
+The moss came up round their ankles. The Rose Tree was away, but its cuttings were not. Water came out of the Shallows across the yard with sixty small persons riding it, all cross.
+!{"enemy":{"n":"Suit of Hearts · Lv 38","hp":1500,"max":5200}}
+
+@flee21
+The Hearts broke.
+They did not break toward him. They broke for the gate, carrying their wounded, in far better order than broken men have any right to, as if they had only been waiting for a signal.
+!{"enemy":null}
+
+@level21a
+^LEVEL UP! LEVEL 42|3 points. For coming home.
+!{"lv":42,"xp":86100,"next":90300,"hp":530,"max":530}
+“Where is she,” said Dennis, who was not listening.
+
+## Two hats
+
+@dee21
+Tweedledee was sitting on the kitchen chimney.
+He wore the red cap on top of the blue one. He had got thinner. He was swinging his heels against the bricks, and in his lap, held in both arms, was a large brown teapot.
+
+@pot21
+The teapot snored.
+It was a very small snore, and it came out of the spout.
+Dennis stopped so fast that the knees made a noise.
+“She goes in real easy,” said Dee. “You sing to her. Did you know that? You never sang to her once.”
+
+@hours21
+“Put her down, kid.”
+“She said you'd be out. She knows your hours.”
+“Who's she?”
+“Auntie,” said Dee, and his chin did something, and stopped. He had given that rattle away. There was not much left in him to cry with.
+
+@gone21
+Then he was not on the chimney.
+He was by the gate. Dennis had not seen him cross the yard, and I had, barely. Out past the gate the Hearts were forming up again round a covered cart, and Dee was walking toward it in no particular hurry.
+
+@reach21
+Dennis ran to the gate and stopped in it.
+Outside, there was no House Call. He had tried it at the pump. Out there was one man with a soup glaive against nine Hearts, a boy quicker than he was, and a fire.
+
+@fire21
+The fire was the other thing.
+Two of the Hearts had torches, and they were not going to the cart. They were coming back round the side of the house toward the kitchen, where the oysters had all run to hide, that being the warm room and they were very young.
+
+## Room service
+
+@think21
+“Rooms stay where they're built,” said Dennis. He was talking fast.
+“Yes.”
+“But I carry the keepin' of 'em. In the watch.”
+“I believe that is how it was put.”
+“So who says the room can't come?”
+
+@nobody21
+I looked for somebody who said it. There was nobody.
+There was the Rabbit, just arriving over the hill on the back of Mr. Stag, grey to the ears. Dennis shouted the question at it across the whole field.
+“Only a Rook,” shouted the Rabbit, and coughed, and something rang on the road. “And you are not one!”
+
+@rope21
+Dennis took off his apron.
+He took the strings of it, and every rope Bill had, and he put them round the kitchen, under the eaves, and brought the ends over his shoulders. Bill watched this with deep professional interest and mentioned a small charge under one corner.
+“No bang.”
+“Small one.”
+“No.”
+
+@wheel21
+The kettle wheel went under the back corner.
+He had been carrying it since a tea table in a road, with no idea at all what it was for. It turned out to be for this.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list"]}
+
+@pull21
+He pulled.
+Nothing happened. He pulled again, bent nearly double, and the knees began to click, one click, two clicks, like a man winding something that does not wish to be wound.
+!{"hp":410}
+HEALTH: 410 of 530.
+
+@knees21
+Something small and gold dropped out of his trouser leg and rolled in the dirt.
+He saw it. He knew whose it was.
+“Go on,” called the Rabbit, who had seen it too. “I did not give you those to stand still on!”
+
+@tear21
+The kitchen came up off its foundations with a noise like a tooth.
+It dragged. The pots swung. Sixty oysters screamed with pure delight, and Large Pepperoni ran round and round it, and it moved. One foot. Three. Out through the gap where the gate had been.
+
+@rook21
+^PROMOTION: ROOK|You moved the castle. It was not specifically forbidden.
+!{"rank":"Rook","crown":45}
+^FIFTH SKILL SLOT: ROOM SERVICE|The room you carry fights wherever you do.
+!{"skills":["Sir, I Just Deliver It","Extra Spicy Delivery","Tea Break","Wrong Address","Room Service"],"hp":500}
+HEALTH: 500 of 530. CROWN: 45.
+
+@march21
+I have seen a king move and a queen move. I had never before seen a kitchen come across a field at a man's heels with the stove lit.
+The Hearts with the torches saw it too. They had been about to set fire to a house. It is hard to know what to do when the house comes to you.
+
+## Castling
+
+@torch21
+The kitchen sneezed.
+It had a great deal of pepper saved up. The torches went out, and then the torches went away, and then the two men holding them went end over end into the brook.
+!{"enemy":{"n":"Heart Guard + Tweedledee · Lv 44","hp":4400,"max":4400}}
+ROOM SERVICE. -900.
+!{"enemy":{"n":"Heart Guard + Tweedledee · Lv 44","hp":3500,"max":4400}}
+
+@skillet21
+The rest closed round him. He could not turn quickly, with a house on.
+So he did not turn. The pans came off their hooks on the near side and the far side both. Oven mitts were thrown. A ladle, unattended, was observed to do good work against the Seven of Hearts.
+!{"enemy":{"n":"Heart Guard + Tweedledee · Lv 44","hp":2900,"max":4400}}
+
+@ram21
+Four of them brought up a battering ram and ran it at the kitchen wall, where the little ones were.
+Dennis stepped in front of it.
+He took it in the chest. He did not go back a foot, there being a kitchen behind him.
+!{"hp":310}
+HEALTH: 310 of 530.
+
+@ramback21
+Then he took hold of the end of the ram and did a thing with it that I can only call laundry.
+!{"enemy":{"n":"Heart Guard + Tweedledee · Lv 44","hp":1700,"max":4400}}
+
+@level21b
+^LEVEL UP! LEVEL 43|3 points. Health restored.
+!{"lv":43,"xp":90300,"next":94600,"hp":540,"max":540}
+
+@fast21
+Then Dee came in.
+He had set the teapot down on the cart, carefully, with a sack under it. He came in under the glaive, and round behind it, and hit Dennis three times in the back of the knee before the first one had arrived.
+!{"hp":390}
+HEALTH: 390 of 540.
+
+@could21
+Dennis could have said it.
+He had the lesson. A true thing, said to a person while he is busy. He had the truest thing there was for that boy. It was about who was standing in the grass when a brother went down a hole.
+I saw it get as far as his mouth.
+
+@shut21
+He shut his mouth on it.
+“Naw,” he said, to nobody, and ate a kick in the ribs that he might have stopped.
+!{"hp":250}
+I mention it because no skill was awarded and no box came up.
+
+@letgo21
+Dee had no such scruple.
+“You had his hand,” said Dee, in a small clear voice, right by his ear. “You had it. And you let go.”
+It was not a lie. It was not altogether so, either, but there was enough in it.
+!{"hp":20}
+HEALTH: 20 of 540.
+
+@down21
+He went down on his face with the house on top of him.
+The oysters stopped screaming with delight and began screaming the other way. The Hearts stood round in a ring. One of them raised his halberd and took his time about finding the place.
+
+@gets21
+There was a snore from the cart.
+It was small. It came out of the spout.
+^PASSIVE: GETS UP|Once in a fight, when you would stay down, you don't.
+!{"hp":180}
+
+@rise21
+He got up with all of it.
+He got up with the stove and the flour bins and sixty children and the roof. I have heard the Mock Turtle say there is no new way to get up. He would have had to sit down.
+“Get,” said Dennis, “off my lawn.” It was not his lawn. They got.
+
+@sneeze21
+The stove door flew open. The pepper mill came round like a boom.
+!{"enemy":{"n":"Heart Guard + Tweedledee · Lv 44","hp":0,"max":4400}}
+ROOM SERVICE: THE BIG SNEEZE. -1,700.
+^BATTLE WON|The house is standing. The house is also walking.
+!{"enemy":null}
+
+@level21c
+^LEVEL UP! LEVEL 44|3 points. For the little ones.
+!{"lv":44,"xp":94600,"next":99000,"hp":550,"max":550}
+
+## Taken
+
+@cart21
+The cart was already moving.
+It was on the far side of the brook and going fast, with a boy standing up in the back of it, holding a teapot.
+Dennis took three steps. The house came three steps after him, groaning. It could not cross water.
+
+@cut21
+He could cut the ropes.
+Without the kitchen he might catch a cart. He got the glaive under the first rope, and looked round, and there were two Hearts crawling out of the brook with a torch that had somehow stayed lit.
+He looked a long time for a man who had no time.
+
+@stay21
+He stayed where he was.
+He stood between the torch and the warm room until both of them thought better of it and ran. By then the cart was a red speck, and then it was not anything.
+
+@dee21b
+Dee's voice came back over the water.
+“Can't carry everybody,” it said.
+
+## The little bed
+
+@bed21
+He set the kitchen down where the gate used to be. He did not go into it.
+He went to the little room, where the bed was. He had built that bed. It had one leg shorter than the others and a wedge of card under it.
+It was empty.
+
+@wall21
+The covers were turned back, neatly.
+On the wall above the pillow, in charcoal, were three letters. DUM. Under them, low down, where someone short might see it, somebody had drawn a teaspoon.
+Dennis once wrote SOCK in that very spot. He knew what he was being told.
+
+@spoon21
+The real one was on the floor, half under the bed.
+He picked it up. It was still a little warm, or he thought it was. He has asked me since whether a spoon can stay warm that long, and I said yes, and I do not know.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","A teaspoon (hers)"]}
+
+@card21
+On the pillow lay a card with a lace edge.
+LUNCH, it said, in a round, careful hand, the hand of someone who has written a great many names on a great many bags. SHE IS HAVING HERS. THERE IS A CHAIR FOR YOU. COME HUNGRY, SWEETIE.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","A teaspoon (hers)","Lunch invitation"]}
+
+@sit21
+He sat down on the floor with his back to the bed.
+He did not shout. I would have liked him to shout.
+“I sent her,” he said. “Every night. Go on home, get in your own bed.”
+The Two of Diamonds stood in the door, bent, holding the mop, and could not think what to say either.
+
+@blame21
+“I could have woken you,” I said.
+It was out before I had looked at it. I do not as a rule let things out that way.
+Dennis did not turn his head. “Yeah,” he said.
+He did not tell me it was all right. It was not.
+
+@next21
+It was a long while before he spoke again.
+“Next time,” he said, “you wake me.”
+I have been told to go away by experts. I have been shouted at by a Duchess and pelted by a Queen. Nothing has sat on me like next time.
+
+## Counting
+
+@hole21
+There was still the watch to think of. It does not wait on anybody's feelings.
+Thirteen halberds, a battering ram and a quantity of red tin lay about the field. Nothing among them could talk. Dennis stood by the lid, and the Two of Diamonds came and stood by him, because nobody opens it alone.
+
+@feed21
+“That was her turn,” said the Two. “Tonight. It was her turn to stand by.”
+Dennis was quiet for some time.
+“I'll take it,” he said.
+^THE HOLE FEEDS|No speakers. Plenty of iron.
+!{"days":14,"hunger":20}
+COUNTDOWN: 14 DAYS. HUNGER: 20.
+
+@level21d
+^LEVEL UP! LEVEL 45|3 points. It did not feel like anything.
+!{"lv":45,"xp":99000,"next":103500,"hp":560,"max":560}
+
+@points21
+!{"stats":[48,33,27,44]}
+STATS: Muscle 48, Speed 33, Grit 27, Nonsense 44.
+He put nothing in Grit. He said he had done about enough of standing there.
+
+@sock21
+He tied the striped sock round the glaive, just below the blade.
+He used a double knot and pulled it with his teeth.
+Then he went to see to the Two's corner, and put all sixty oysters to bed, and hung the gate, the fourth one, in the dark.
+
+@list21
+Last he took out the list.
+He wrote for a while by the eye lamp. I looked over his shoulder, expecting my own name, and something after it that I would not care for.
+He had written, SING TO HER.
+
+@end21
+The kitchen stood where the yard ended, with its ropes still on.
+He did not take them off. He studied them, and then at the road the cart had gone, and then, one after another, at every room he had.
+“How many of them can I carry,” said Dennis.
+END OF CHAPTER TWENTY-ONE. Next: Family Resemblance.

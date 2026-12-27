@@ -1,0 +1,388 @@
+## Come alone
+
+@walk26
+He went alone.
+He said so to the gatepost, and to the Two of Diamonds, who was pretending to be asleep, and twice to me.
+“You don't count,” said Dennis. “You're always here.”
+
+@walkb26
+It was two miles to the castle in the dark, and every square of it had been told he was coming.
+Windows shut. A hedge turned its back. The only light on the road was the footman, ahead of us, looking at the sky.
+
+@gate26
+The castle gate stood open. That is never good.
+Over it hung a new banner, still wet. JUSTICE, it said, and underneath, smaller, REFRESHMENTS PROVIDED.
+!{"hunger":10}
+
+@gatecard26
+A Three of Clubs held out a tray of tarts.
+“Ain't hungry,” said Dennis.
+It was true, too. He had not been hungry since the nineteen. He did not care to think about that, and so he thought about it all the way up the stairs.
+
+## The court
+
+@court26
+I have been to a great many trials. I have never stayed for the end of one.
+The room was tall and red and smelled of wet paint. At the top sat the King of Hearts, small, with a crown balanced on top of a wig on top of another wig.
+
+@jury26
+Twelve animals sat in the jury box with slates.
+There was a Duck, a Lory, a Guinea Pig, two Moles and a Crab who had brought his own cushion. All of them were writing hard, although nothing had happened yet.
+
+@slates26
+Dennis leaned over to look.
+The Duck had written DUCK. Under it he had written DUCK again. The whole box was putting down its names, over and over, so as not to forget them before the verdict.
+He watched that for a long time. He knew what it was.
+
+@herald26
+By the steps stood an empty stool with a brass trumpet lying on it.
+That is the herald's place. A certain rabbit used to fill it. A Five of Hearts read the charge instead, with his finger under the words, and got “feloniously” wrong three ways.
+
+@king26
+“How do you plead?” said the King.
+“I hit him,” said Dennis.
+The whole box wrote HIT HIM.
+“You're not supposed to say that,” said the King, much upset. “We have three days set aside.”
+
+## The prosecutor
+
+@knave26
+The Knave of Hearts rose from his table.
+He was a neat card with a small moustache and clean corners. He had been in that dock himself once, over a matter of tarts, and had come out of it employed.
+
+@knaveb26
+“I did not take them,” he said, seeing Dennis look. “It did not signify.”
+His voice was soft and tired. He sounded like a man who has stayed late every night for a great many years and has stopped expecting anybody to mention it.
+
+@exhibit26
+“Exhibit A,” said the Knave.
+Two cards carried in a windshield, star-cracked across, out of a hatchback the color of an old bandage.
+Dennis knew it at once. There was still some white fur caught in the middle of the star.
+
+@exhibitb26
+“Exhibit B.”
+It was red, and small, and it had brass buttons and a long dark stain down the front.
+“That was on him,” said Dennis, and stood up. “He had that on. He's sick. Who took that off of him?”
+
+@clock26
+“Sit down, please,” said the Knave. “Outbursts are one day each.”
+The great clock over the King's head gave a lurch. Dennis looked at his watch.
+!{"days":6}
+He sat down.
+^COURT COSTS|One day. Please consider your outbursts.
+
+## Guilty of something
+
+@plead26
+“Tell 'em what you want,” said Dennis. “The light was yellow. I had eight minutes on a pizza and I gunned it.”
+He swallowed.
+“Then I put it in reverse.”
+
+@reverse26
+It was quiet.
+“There wasn't nobody around. I had my hand on the stick and I was gonna go.”
+He had never told that to anybody. He told it to a Crab on a cushion.
+
+@knavec26
+“But you did not go,” said the Knave.
+“Hand wouldn't.”
+“No.” The Knave turned over a paper. “So I understand. A very reliable hand. Somebody went to a great deal of trouble to find it.”
+
+@grin26
+I was up in the rafters, comfortably invisible.
+I had been enjoying the Crab. I stopped enjoying the Crab.
+
+## Exhibit C
+
+@slip26
+“Exhibit C,” said the Knave, and held up a slip of paper.
+14 BURROW LANE. LARGE PEPPERONI. TIP: YES.
+The ink was curly and purple. It was still wet. It was smiling a little.
+
+@nolane26
+“Is there a Burrow Lane, Mr. Pike?”
+“No.”
+“Did your Mr. Gary write this?”
+Dennis went on looking at it. “Gary prints,” he said. “He can't do the loopy ones.”
+
+@paw26
+The Knave turned the waistcoat over on the table.
+On the back, high up between the shoulders, where a rabbit could not reach and a motorcar would not touch, was one round print with four round toes.
+It was purple, too.
+
+@call26
+“The court calls the Cat.”
+I did not come. I am not a dog.
+“The Cat need not trouble himself,” said the Knave. “He has already given evidence. I have it here. He could not help himself. He narrated.”
+
+@pages26
+He put on spectacles and read, with no expression at all.
+“He reached the curb. He hesitated,” read the Knave, “which I had not planned on.”
+He took off the spectacles.
+“Planned,” he said.
+
+@boo26
+“Then something behind him, something with a very wide smile, said, ‘Boo.’ I was nowhere near it. I was, at most, very slightly behind it.”
+The Duck wrote BEHIND IT and underlined it until the slate squeaked.
+
+@lie26
+“I believe the witness has a saying,” the Knave went on. “That he has never told a lie that could be proven.”
+He laid the waistcoat over the slip, so the two purples lay side by side.
+“Here is one,” he said gently. “Proven.”
+
+## Did you
+
+@up26
+Dennis did not look at the Knave. He looked up.
+He is the only person who has ever known exactly where to look.
+“That true?” he said.
+
+@rafter26
+I had several good answers. I had one about the meaning of the word behind. I had a very fine one about paws not being hands, which I had set up on the first night for just such an occasion.
+I looked at them all.
+
+@yes26
+“Yes,” I said.
+
+@still26
+He did not shout. I should have liked him to.
+He sat with both hands flat on his knees, the good one and the other, and breathed, and the whole court waited for him to do something loud.
+CROWN: 85.
+
+@offer26
+“Then there we are,” said the Knave. He sounded kind.
+“The rabbit was pushed. The driver is blameless. Acquitted, Mr. Pike. Give the court the Cat and you may go home with your conscience perfectly clean.”
+
+@clean26
+It was a good offer. It was the thing he had wanted on the wet road, more than anything in either world. Somebody saying it was not your fault.
+He thought about it until the Crab began to snore.
+
+@mine26
+“Light was yellow,” said Dennis.
+“I beg your pardon?”
+“He pushed him. Fine. I was still goin' too fast. I still about drove off.” He stood up. “Cat's got his. I got mine. You don't get to scrub it.”
+
+@sorry26
+The Knave looked at him with what I believe was real interest.
+“Nobody,” he said, “has ever handed one back.”
+The clock lurched again.
+!{"days":5,"hunger":20}
+
+## Third shelf
+
+@recess26
+The King called a recess for lunch.
+Everyone filed out to eat. Dennis stayed where he was until the room was empty, and then he took the piece of charcoal out of his pocket and looked at his own arm, where he had copied it: THIRD SHELF.
+
+@stair26
+The larder was down a back stair.
+He did not ask me the way. He found it by the cold.
+“I can tell you,” I said, “that the second door on the left—”
+He opened the first one.
+
+@larder26
+It was a long room with shelves to the ceiling.
+On the first were jars. On the second were things in jars. On the third, in a pie dish with a lid of pastry not yet put on, five small hedgehogs were asleep in a heap.
+^RESCUE: THIRD SHELF|You said you wouldn't forget. Annoying of you.
+
+@cook26
+The Seven of Spades who did the baking came round the shelves with a rolling pin.
+“Them's for supper,” he said.
+Dennis had the pie dish in one hand and no weapon in the other. He thought about it quickly.
+
+@wrong26
+“Wrong Address,” he said, and the Seven of Spades, rolling pin and all, was delivered to the duck pond.
+He buttoned the babies, one at a time, into the inside pockets of the card coat. They prickled the whole way back up.
+
+## The witness
+
+@dormouse26
+When the court came back, there was somebody in the witness stand.
+Only the top of a hat showed. A clerk put down two dictionaries and a cushion, and up she came, in her dishcloth armband, holding her list.
+
+@nocome26
+“I told you stay home,” said Dennis.
+“You told me nothin',” said the Dormouse. “The paper said you come alone. It didn't say about me.”
+She had walked the two miles behind us. I had seen her, and had not mentioned it.
+
+@ask26
+“Small person,” said the Knave. “When the accused opened the Hole upon nineteen officers, did he ask you?”
+“He asked.”
+“And what did you say?”
+“Nothin'.”
+
+@didit26
+“And what did nothing mean?”
+She did not look at the Knave. She looked across the room at Dennis, and she took her time.
+“Means no,” she said. “He knows it means no. He did it anyway.”
+
+@slate26
+All twelve slates squeaked at once.
+Dennis did not argue. He nodded, several times, with his mouth shut hard, and did not take his eyes off her.
+“Yes, ma'am,” he said. “I did.”
+
+@door26
+“So you are afraid of him,” said the Knave, smoothly.
+She thought about it.
+“Sometimes.” She turned a page of her list. “He showed me how the door goes. The one that sticks. He did it real slow, a lot of times, and didn't look round.”
+
+@know26
+“What has that to do with anything?” said the Knave.
+“Means I can get out,” said the Dormouse.
+Dennis put his hand over his eyes.
+
+## Contempt
+
+@sack26
+“This witness,” said the King, who had been handed a note, “is to be suppressed.”
+Two Tens of Clubs came down the room with a sack.
+I have seen it done. A witness goes in, the neck is tied, and somebody large sits on it.
+
+@stand26
+Dennis got up.
+He did not have his glaive. They had taken it at the door and hung it with the umbrellas. So he took hold of what was nearest, which was the witness stand, waited until she had hopped down, and pulled it out of the floor.
+^BATTLE: THE BAILIFFS|Objection, sustained, by you, with furniture.
+!{"enemy":{"n":"The Court Bailiffs · Lv 55","hp":6400,"max":6400}}
+
+@swing26
+It weighed about as much as a hatchback door and swung much better.
+The first Ten went over the front bench. The second went over the first.
+OBJECTION! -2,000.
+!{"enemy":{"n":"The Court Bailiffs · Lv 55","hp":4400,"max":6400}}
+
+@spears26
+Then the doors banged and the rest of the guard came in, a dozen of them, with spears.
+He backed up to the witness dock with her behind his boots. A point went through the card coat, missed five hedgehogs by the width of a hair, and found a rib.
+!{"hp":480}
+HEALTH: 480 of 660.
+
+@room26
+“Room Service,” said Dennis.
+The kitchen did not care that this was a court. It arrived through the far wall, shelves first, and the pepper mill came round on its swivel and coughed once down the whole length of the guard.
+ROOM SERVICE. -2,400.
+!{"enemy":{"n":"The Court Bailiffs · Lv 55","hp":2000,"max":6400}}
+
+@sneeze26
+You cannot hold a spear and sneeze like that. They tried it. Several stabbed the ceiling.
+Dennis waded in with the stand held crosswise and simply walked them backwards, all of them in a row, and out through the double doors, and shut the doors.
+!{"enemy":{"n":"The Court Bailiffs · Lv 55","hp":0,"max":6400}}
+
+@level26a
+^LEVEL UP! LEVEL 56|3 points. No further questions.
+!{"enemy":null,"lv":56,"xp":154000,"next":159600,"hp":670,"max":670}
+The Lory wrote LEVEL 56 and then looked worried, not knowing whose name that was.
+
+## The jury box
+
+@verdict26
+“Verdict!” screamed the King. “Sentence first!”
+The jury box stood up.
+I do not mean the jury. I mean the box. It rose on four thick wooden legs with all twelve of them still in it, and opened its gate like a jaw.
+!{"enemy":{"n":"The Jury Box · Lv 57","hp":7800,"max":7800}}
+
+@juryup26
+“Guilty!” said the box, in twelve voices.
+It did not have to hit him. Every time it said the word, something sat on his shoulders, heavy and wet, and his knees went a little further toward the floor.
+!{"hp":360}
+HEALTH: 360 of 670.
+
+@guilty26
+“Guilty,” said the box. “Guilty. Guilty.”
+He was down on one knee. The trouble was that he agreed with some of it. It is very hard to fight a thing while you are nodding.
+!{"hp":210}
+HEALTH: 210 of 670.
+
+@name26
+The Duck was crying. She was writing DUCK as fast as she could, and the box was walking her toward the King with all the rest, and you could see that she had lost the K.
+
+@sort26
+Dennis looked at the Duck.
+“You're Duck,” he said. “Hey. You're Duck. You're Crab. Lory. You two are Moles. Get out of the box.”
+“We're the jury,” said the Lory, uncertainly.
+“You're Lory. Get out.”
+
+@hop26
+The Guinea Pig went first, over the side. Then the Moles.
+Every one that climbed out, the voice got smaller. Guilty, said nine of them. Guilty, said four. The Crab would not go without his cushion, and Dennis threw it to him.
+!{"enemy":{"n":"The Jury Box · Lv 57","hp":2600,"max":7800}}
+
+@smash26
+Then there was only a box, with its mouth open, saying nothing to anybody.
+He brought the witness stand down on it from as high as he could reach.
+CONTEMPT. -2,600.
+!{"enemy":{"n":"The Jury Box · Lv 57","hp":0,"max":7800}}
+
+@level26b
+^LEVEL UP! LEVEL 57|3 points. Health restored. You may step down.
+!{"enemy":null,"lv":57,"xp":159600,"next":165300,"hp":680,"max":680}
+^ACHIEVEMENT: CONTEMPT OF COURT|And it of you.
+
+@adjourn26
+The King had got under the throne.
+“The court is adjourned,” said his wigs. “Sentence will be delivered. By hand. By Her Majesty.”
+The clock lurched once more, for the furniture.
+!{"days":4,"hunger":45,"enemy":null}
+
+@knaved26
+The Knave was tidying his papers among the splinters. He had not moved all through it.
+“I did my work well,” he said.
+“Yeah,” said Dennis. “You're real good. You eat today?”
+
+@tart26
+The Knave stopped tidying.
+He did not seem able to find the answer. He looked at the tray of tarts for a long time, and did not take one, and then Dennis picked up the waistcoat and the slip, and we left him looking.
+
+## The road home
+
+@points26
+On the steps he took his glaive back from among the umbrellas, and spent his points without being asked.
+Two on Muscle, two on Grit, two on Nonsense.
+!{"stats":[70,33,39,56],"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","The Warden's keys","A spirit level","The Rabbit's waistcoat","An order slip"]}
+STATS: Muscle 70, Speed 33, Grit 39, Nonsense 56.
+
+@road26
+It was light when we started back.
+The Dormouse rode in the card coat's hood. The hedgehogs rode in the pockets. Nobody rode anywhere near me, because I was walking a little to one side.
+
+@home26
+The mother hedgehog had come as far as the sign at the Sixth Square.
+She counted them out of his pockets. She counted them again. Then she bit him on the thumb, quite hard, and held on to the thumb for some while afterward.
+
+@tell26
+I find I cannot walk in silence.
+“The sun came up over the Sixth Square,” I said, “looking rather pleased with itself, and our hero—”
+“Don't.”
+
+@slipb26
+He had the slip out.
+“You wrote this.”
+“Yes.”
+“Gary handed it to me and didn't even look at it.”
+“No.”
+
+@why26
+“Why me?”
+I could have told him about the fifty dollars. I could have told him that I had looked at a very great many people, and that most of them would not have put the car in park.
+It would all have been true. It would have sounded like a reason.
+
+@rabbitq26
+“He's dyin',” said Dennis. “That little guy. 'Cause you wanted a delivery.”
+There was nothing behind my teeth. I looked.
+“Yes,” I said.
+
+@quit26
+He stopped in the road.
+The Dormouse put her head down inside the hood, where she could not see his face.
+“Quit tellin' it,” said Dennis.
+
+@teller26
+“I am the Cat,” I said. “It is what I do. Somebody has to say what happens, or how will anyone know that it—”
+“Not you.” His voice was perfectly quiet. It was not the big one. He was careful that it was not the big one. “Not about me. Not no more.”
+
+@beg26
+I have been told to go by queens.
+I have been told by a Duchess, a gardener, two armies and a man with a broom. I have never once found it difficult to ignore.
+“Dennis,” I said. “I only wanted you to
+
+@end26
+END OF CHAPTER TWENTY-SIX. Next: No Narrator.

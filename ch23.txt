@@ -1,0 +1,358 @@
+## Three things to leave
+
+@morning23
+The spoon was still there.
+He studied it, with a neck that had a door-shaped crease in it. He did not move it. He has learned that much.
+
+@down23
+The first thing he did was put the kitchen back.
+He walked it backward onto its own foundations, inch by inch, and took the ropes off, and rubbed the two grooves they had left in his shoulders. The oysters complained. They had liked travelling.
+
+@cap23
+The second thing came out of his apron.
+It was a small red cap. He had found it lying in the grass at the foot of the hill, after the boy had gone, and had not known what to do with it then, and did not altogether know now. Inside the band, in careful stitching, it said DUM.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","The Warden's keys","A red cap (small)"]}
+
+@two23
+“I'm goin' to the bridge,” he told the Two of Diamonds.
+“I'll get my mop, sir.”
+“He said just me.”
+“He is the enemy, sir. People don't generally do what the enemy says.”
+“I'm doin' it.”
+
+@rabbit23
+He looked in at the gatehouse.
+The Rabbit had its face to the wall. He told the back of its head where he was going. The back of its head did not answer, though one ear came up an inch and stayed up until he had gone.
+
+@road23
+So there were two of us on the road.
+I came because I cannot be left behind, being wherever I am. He did not speak to me for the first mile and I did not try him. I had nothing that I could have said in that sort of voice.
+
+## The wrong sort of insects
+
+@horsefly23
+The first thing that came at him was a rocking-horse fly.
+It is made entirely of wood, about as big as a Shetland pony, and it gets about by swinging itself from branch to branch. There were thirty of them and they had not had their sap.
+!{"enemy":{"n":"Rocking-horse Flies · Lv 40","hp":3200,"max":3200}}
+^SWARM: ROCKING-HORSE FLIES|Wooden. Hungry. Mostly splinters.
+
+@nothit23
+Dennis stood with the glaive and did not swing it.
+He had Muscle sixty. He sized up the first fly, and his own arm, and I saw him wonder whether the fly had anything to say. The fly hit him in the face.
+!{"hp":540}
+HEALTH: 540 of 580.
+
+@ask23
+“Can you talk?” said Dennis.
+It creaked at him. He waited. It creaked again, in exactly the same way, on the same beat, as a chair does.
+“Good,” said Dennis, with real gratitude, and took it apart.
+!{"enemy":{"n":"Rocking-horse Flies · Lv 40","hp":1900,"max":3200}}
+
+@chop23
+It was the best half hour he had had in a week.
+Wood went everywhere. He used the flat of the blade and the butt of the haft and, once, another fly. When it was over the wood was stacked higher than his knee, and he was breathing like himself.
+!{"enemy":null}
+
+@toyfly23
+One was very small.
+It had not attacked anybody. It sat on a twig going to and fro, to and fro. He considered it, and then he put it in his apron pocket, where it went on rocking against his stomach.
+
+@level23a
+^LEVEL UP! LEVEL 48|3 points. For asking first.
+!{"lv":48,"xp":112800,"next":117600,"hp":590,"max":590,"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","The Warden's keys","A red cap (small)","A very small rocking-horse fly"]}
+
+@dragon23
+The snap-dragonflies came at dusk.
+Their bodies are plum pudding, their wings are holly leaves, and their heads are raisins burning in brandy. They travel in a cloud, and the cloud is on fire.
+!{"enemy":{"n":"Snap-dragonflies · Lv 43","hp":3600,"max":3600}}
+
+@burn23
+They got into the seams of the Card Coat.
+He beat at one shoulder and the other caught. He rolled. He came up smoking, with a pudding stuck to the back of his neck, saying several things about Christmas.
+!{"hp":410}
+HEALTH: 410 of 590.
+
+@spicy23
+He tried Extra Spicy Delivery, which was a mistake.
+Pepper does not put out brandy. It only makes brandy sneeze, and a sneeze that is on fire goes a very long way.
+!{"enemy":{"n":"Snap-dragonflies · Lv 43","hp":2600,"max":3600},"hp":350}
+HEALTH: 350 of 590.
+
+@lid23
+Then he thought about kitchens.
+What do you do with a pan that has caught? He got the lid off his own back, and clapped them down over the cloud, a lidful at a time, until there was no air left in it.
+!{"enemy":{"n":"Snap-dragonflies · Lv 43","hp":0,"max":3600}}
+
+@supper23
+He ate one of the puddings.
+It could not talk. He made certain. He had put nothing else in his mouth for pleasure since the table, and he chewed this a long time and then could not finish it.
+!{"enemy":null,"hunger":10,"days":12}
+COUNTDOWN: 12 DAYS. HUNGER: 10.
+
+@level23b
+^LEVEL UP! LEVEL 49|3 points. Health restored. Mind your eyebrows.
+!{"lv":49,"xp":117600,"next":122500,"hp":600,"max":600}
+
+## The broken bridge
+
+@bridge23
+It was once a fine bridge.
+It crossed a long way of nothing, with a river at the bottom of it too far down to hear. Now it went out from either side and stopped, and in the middle there were only some posts, and ropes, and a few planks with their minds not made up.
+
+@wait23
+Dee was not there.
+Dennis sat on the end of the planks and waited. He waited all that day. The watch grew hungry, and he sat with his hands in his armpits so that neither of them should be anywhere near it.
+!{"days":11,"hunger":20}
+
+@tove23
+In the night the thing under the bridge came up.
+It was a tove, a slithy one, part badger and part lizard and mostly corkscrew. It had a nose that could open a bank, and it was the size of a van.
+!{"enemy":{"n":"The Bridge Tove · Lv 46","hp":4200,"max":4200}}
+^MINI BOSS: THE BRIDGE TOVE|It gyres. It gimbles. It has been at it all night.
+
+@gimble23
+It gimbled him.
+I had not known what that was until I saw it done. It goes in at the front of the coat and round and round, and you come out some distance from where you started.
+!{"hp":430}
+HEALTH: 430 of 600.
+
+@unscrew23
+Dennis got hold of the nose.
+It turned him. He let it, twice, to learn which way the thread ran. The third time he turned it the other way, hard, until the tove came unwound from tip to tail and lay there looking surprised.
+!{"enemy":{"n":"The Bridge Tove · Lv 46","hp":900,"max":4200}}
+MUSCLE CHECK PASSED. -3,300.
+
+@flee23
+It was beaten, and it could not talk, and the watch knew both.
+His right hand went to the lid by itself. He watched it go. He slapped it with his left and held it, and the tove, being no fool, took itself off down the nearest post.
+!{"enemy":null}
+
+@level23c
+^LEVEL UP! LEVEL 50|3 points. Half a hundred. There is no cake.
+!{"lv":50,"xp":122500,"next":127500,"hp":610,"max":610}
+
+@tie23
+He took off his apron strings.
+He put his right arm behind his back, and with his left hand and his teeth, which was slow work, he tied the wrist to the belt and pulled the knot down tight.
+“There,” he said. “Now you can't.”
+
+@cat23
+“And if I find a way?” I said, because somebody had to be the watch's side of it.
+“Then you tell me.”
+“I told you last time.”
+“Tell me louder,” said Dennis.
+
+## Two hats short
+
+@dee23
+Dee came with the sunrise, on the far side.
+He was so fast now that he arrived in pieces: the sound of his shoes, and then his shoes, and then the rest. He was wearing the blue cap. There was nothing on top of it, and he kept putting his hand up there to see.
+!{"days":10,"hunger":30}
+COUNTDOWN: 10 DAYS. HUNGER: 30.
+
+@alone23
+“You came by yourself,” said Dee.
+“You said.”
+Dee looked behind Dennis, and under the bridge, and up. He had plainly expected a house.
+“What's wrong with your arm?”
+“Ain't nothin' wrong with it. It's stayin' there.”
+
+@insult23
+“That's cheating,” said Dee. “You can't go easy. I haven't got any easy.” His voice cracked in the middle. “You're supposed to do it all, so it counts.”
+!{"enemy":{"n":"Tweedledee · Lv 49","hp":5000,"max":5000}}
+^DUEL: TWEEDLEDEE|One hat. Nothing left to sell but one thing.
+
+@first23
+He came across the posts without touching most of them.
+Dennis had one hand and a spear meant for two. He swung where Dee was, which is the wrong place to swing, and got a shoe in the ear and another in the kidneys.
+!{"hp":480}
+HEALTH: 480 of 610.
+
+@plank23
+The fight went out over the middle.
+Dee on the ropes, running along them like a tune. Dennis on the planks, one at a time, testing each with his weight, which is considerable, while each gave its opinion in creaks.
+
+@sweep23
+Then Dennis stopped chasing.
+He had watched a Gryphon do this. He planted the butt of the glaive in a plank and waited, and when the shoes came round he did not swing at all. He let them run into it.
+!{"enemy":{"n":"Tweedledee · Lv 49","hp":3900,"max":5000}}
+HAFT TRIP. -1,100.
+
+@bite23
+Dee came up off the planks with his nose bleeding.
+He did not feel it. He went round behind, where there was no hand, and kicked the back of both clockwork knees, and Dennis came down on one of them, and something small and gold went over the side.
+!{"hp":300}
+HEALTH: 300 of 610.
+
+@ticket23
+Then Dee stopped, on a post, and took out a ticket.
+I knew the paper. It was off the Hatter's pad, with a price on it and a line for signing, and everything on it was filled in but the last word.
+“I've got one left,” said Dee.
+
+@left23
+“What is it?” said Dennis, though I think he knew.
+“What he looked like.”
+The wind got into the ropes.
+“I been keeping it. It's the best one. It'll go for loads. I'll be faster than anything there is.”
+
+@why23
+“Kid. You sell that, what are you fightin' me for?”
+Dee opened his mouth to say, and thought, and held the ticket tighter.
+“I'll write it down,” he said.
+“I got a whole list of stuff wrote down. It ain't the same.”
+
+@sign23
+Dee licked the pencil.
+
+@throw23
+Dennis threw the glaive.
+He threw it away, I mean. Not at anybody. He let go of it over the side to have the hand free, and ran along planks that could not bear a man walking, and they bore him out of sheer astonishment.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","Eye lamp","The list","The Warden's keys","A red cap (small)","A very small rocking-horse fly"]}
+
+@snatch23
+He got the ticket. He did not get it gracefully.
+He got it with his fingers and Dee's whole fist inside them, and tore it out, and put it in his own mouth, and chewed it, and swallowed.
+I never saw him eat anything else made of paper.
+
+@break23
+That was when the bridge gave up.
+The post under Dee went first. He did not have time to be quick. He went down with the planks, and his hand came up out of them, open.
+!{"enemy":{"n":"Tweedledee · Lv 49","hp":2400,"max":5000}}
+
+## Hold still
+
+@catch23
+Dennis caught it.
+He was on his stomach across the last two planks with his left arm over the edge to the shoulder and his right tied behind him, and at the end of the left arm, swinging over all that nothing, was a boy.
+!{"hp":220}
+HEALTH: 220 of 610.
+
+@letme23
+“Let go!” said Dee.
+“No.”
+“Let go. You know how. You did it with him.”
+I watched it go in. It went in all the way.
+“Yeah,” said Dennis. “I did.” His hand did not change at all.
+
+@kick23
+Dee kicked him in the wrist.
+He kicked him in the wrist, the elbow and the face, as fast as he has ever kicked anything, forty times or so, and every one of them counted.
+!{"hp":90}
+HEALTH: 90 of 610.
+
+@plankgo23
+The planks began to slide.
+There was nothing to take hold of but the rope, and nothing to take hold of it with. He looked over his shoulder at the knot, and I looked at the watch, which was lying against the wood with its lid not quite shut.
+“Dennis,” I said, as loud as I have ever said anything.
+
+@mouth23
+“I hear you,” said Dennis.
+He did not untie the hand. He got the rope in his teeth.
+
+@gets23
+^PASSIVE: GETS UP|Once in a fight, when you would stay down, you don't.
+!{"hp":250}
+He did not get up so much as get back, on his knees and his chin, one plank at a time, with a neck like a bollard and a boy dragging behind him over the edge like a sack of laundry that had opinions.
+
+@safe23
+They lay on the stone at the end of the bridge.
+Neither of them had any breath. The lid of the watch clicked shut by itself, in what I can only call a huff.
+
+## Sorry
+
+@offer23
+There was a box. There is always a box.
+^OPPONENT HELPLESS|FINISH HIM for 14,000 XP and +5 Crown?
+!{"enemy":{"n":"Tweedledee · Lv 49","hp":1,"max":5000}}
+Dee could read it too. He lay on his back with his one cap over his eyes and waited.
+
+@no23
+“No,” said Dennis, to the box.
+It asked again, in case he had not understood the figure. It was a very good figure.
+“I said no.”
+!{"enemy":null}
+^BATTLE ENDED|Opponent spared. XP: 0. Crown: no change.
+
+@sit23
+He did not get up to say the next part.
+He sat on the stone with his arm still tied and his face the shape Dee had left it.
+“I wanna say somethin'. You can kick me after.”
+
+@sorry23
+“I had your brother's hand. I didn't hang on to it. I said I was sorry, couple of times, real quick, so I could get on to the next thing. Then I got levels.”
+He stopped and breathed.
+“I'm sorry. He was a kid, and I'm the one that was holdin' him.”
+
+@hats23
+“And I'm sorry about the hats,” said Dennis.
+He reached round left-handed into the wrong side of his apron, with a great deal of trouble, and brought out the red one.
+
+@red23
+Dee did not take it for a long time.
+He looked inside the band. He put it on top of the blue one and held it there with both hands, and then he cried, properly, with his whole face, with no rattle and nobody's permission.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","Eye lamp","The list","The Warden's keys","A very small rocking-horse fly"]}
+^ACHIEVEMENT: SORRY ABOUT THE HATS|No reward. Please do not ask.
+
+@where23
+“Auntie won't have me back,” said Dee, after. “Not if I lost.”
+“You got someplace?”
+Dee shook his head, carefully, on account of the hats.
+“There's soup,” said Dennis. “There's rules. And there's somebody there that gets a say before you come in.”
+
+## Somebody gets a say
+
+@gate23
+He made the boy wait outside the gate.
+Then he knelt in the passage, at a distance, and told the shut door all of it: who was in the road, and what that boy had done to her, and what he himself had done to that boy.
+
+@ask23b
+“He can't come in if you say he can't,” said Dennis. “There ain't no wrong answer. You don't have to say nothin'. Nothin' means no.”
+He waited. He is not good at waiting, and he did it for most of an hour.
+
+@crack23
+The door opened the width of a paw.
+“He sleeps by the door,” said the Dormouse. “Where I can see him.”
+It was not said to Dennis, exactly. It was said to the floor near Dennis. It was the first thing.
+
+@spoon23
+A paw came out.
+It took the spoon. It felt about, and found beside the spoon a very small wooden fly, rocking, and it stopped.
+Then it took that too, and the door shut.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","Eye lamp","The list","The Warden's keys"]}
+
+@join23
+^NEW TENANT: TWEEDLEDEE|Lodger. Runner. Sleeps by the door.
+The Two of Diamonds looked the boy up and down and gave him the mop.
+
+@glaive23
+There remained the matter of the spear.
+Dee was gone and back before anybody had missed him, soaked to the knees, dragging it. The sock was still on. He did not say anything about it and neither did anybody else.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg","The Soup Glaive (weapon)","Eye lamp","The list","The Warden's keys"]}
+
+@rabbit23b
+When Dennis looked into the gatehouse, the Rabbit was facing the room.
+It did not say anything about the chair. It looked at the boy by the door, and at the tied-up arm.
+“You are late,” it said, “for supper,” and moved its feet so that he could sit.
+
+@points23
+^POINTS|Nine of them.
+!{"stats":[63,33,32,49]}
+STATS: Muscle 63, Speed 33, Grit 32, Nonsense 49.
+Grit had moved. He said that was about right.
+
+@owl23
+That night I tried again.
+“What did the owl say,” I said, “after he had watched all night?”
+Dennis waited, with one eye open.
+“Nothing,” I said. “He was still deciding.”
+
+@laugh23
+It is not a good joke. It was a much better one two nights ago, before it was about anybody.
+“That's terrible,” said Dennis.
+“Yes.”
+“That's just a real bad joke, Cat.” His stomach moved, once. “Tell another one tomorrow.”
+
+@drums23
+I was composing it when the drums began.
+They were far off. They came from the direction of the Queen, and they did not stop, and there was one beat in them for every one of two hundred.
+END OF CHAPTER TWENTY-THREE. Next: The Door.

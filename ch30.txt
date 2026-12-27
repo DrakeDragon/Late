@@ -1,0 +1,360 @@
+## Thank you
+
+@hold30
+May I?
+“Go on,” said Dennis. He did not move his arms.
+He sat down on the level floor with the Queen of Hearts in his lap, and she weighed about what a sack of laundry weighs, when it is mostly socks.
+
+@thanks30
+She went on looking up at him.
+“Thank you,” said Maud.
+“For what?”
+“For waiting,” she said. “Nobody waits for the lunch lady.”
+
+@warn30
+Then her hand took hold of his coat, hard.
+“It gets hungry,” said Maud. “Listen to me. It doesn't want the bad things. It can't abide them. It wants you to have a good reason.”
+
+@warn30b
+“Mine was the children,” she said. “It was a very good reason. I couldn't find anything wrong with it for years and years.”
+She pulled him down closer.
+“Don't you have a good reason, sweetie. Not one.”
+
+@two30
+She fumbled the chain over her hairnet and held up her watch.
+It had no numbers and no hands. It was a little gold lid with nothing behind it but dark, and teeth.
+“That's the mouth,” said Maud. “Yours is the count.”
+
+@one30
+I ought to explain.
+There is only the one Watch. It has been in two places, as things here often are when nobody is checking. She had the end that eats. He had the end that tells you how long.
+
+@percymaud30
+Percy brought her a tea towel to put round her shoulders.
+“Shall I take her through, sir?”
+“Yeah. Put her someplace soft. Somebody sit with her.”
+“I'll sit,” said the Knave, from the door. I had never heard him offer anything before.
+
+## The mouth and the count
+
+@jump30
+The mouth did not wait to be put anywhere.
+It leapt off the end of its chain, the way the other one had leapt out of a Rabbit's paw in the rain, and it hit him square in the chest.
+
+@click30
+It clicked shut on top of the count.
+For the first time since the First Queen, the Watch was all in one piece.
+^THE WATCH IS WHOLE|It would like a word.
+!{"enemy":{"n":"The Watch · Lv 72","hp":40000,"max":40000},"hunger":100}
+
+@open30
+The floor did not open this time. He did.
+I mean that the dark came up out of the middle of him and stood around him like the inside of a clock, with gears as big as tables, chewing.
+
+@fight30
+He fought it. He had nothing else he knew how to do with a thing that size.
+He put the Soup Glaive through a gear and the gear ate the blade to the handle. He used Wrong Address, and it arrived. He used Tea Break, and it drank both cups.
+HEALTH: 310.
+!{"hp":310}
+
+@house30
+“Room Service,” Dennis managed, from somewhere under an escapement.
+The Kitchen came through the wall. It did not use the door. It planted one oak leg in the middle of the nearest gear and stood on it, while every pot it owned went in after.
+
+@gear30
+Three gears cracked. The Rose Room got a branch in the fourth and twisted. Bill went by riding the big wheel, sawing at the teeth with a saw that was not equal to it, and said as much at the top of his voice.
+!{"enemy":{"n":"The Watch · Lv 72","hp":26000,"max":40000}}
+The gears grew back. They grew back bigger, with more teeth, and the Kitchen limped.
+
+@reason30
+Then it quit hitting him and showed him something.
+It showed him the yard, five years on. Percy on his post with his name right. Dee asleep in the middle of the floor. Sixty oysters, all sixty, old.
+
+@offer30
+“It will keep them safe,” said the Watch.
+It did not say it in my voice. It said it in his own, the nice one, the one he uses on old ladies who tip.
+All it wanted was the kitchen on Alder Street. Just that. A small thing, he was hardly using it.
+
+@wants30
+He thought about it.
+I want that set down fairly. He did not throw it back in its face. He had every one of them in front of him, safe, for the price of one yellow room, and he thought about it hard.
+
+@askcat30
+“Cat,” he said. His voice had got small. “Is it true?”
+I have been asked that once before, about this same article.
+“It will not,” I said. “It will keep them. There will be nobody left in you who knows what they were kept for.”
+
+@noreason30
+Dennis breathed out.
+“That's a real good reason,” he told the Watch, politely. “You did a nice job on it.”
+“Nah.”
+
+@rage30
+It did not care for that.
+It came down on him with every gear at once, and he went to one knee, and then to both.
+HEALTH: 40.
+!{"hp":40}
+It had only to wait. It is extremely good at waiting.
+
+@dorm30
+Somebody took hold of his ear.
+“No,” said the Dormouse.
+She was not speaking to him. She had climbed up into the dark, in her nightcap, and she was looking the Watch full in its works.
+
+@name30
+“You want my name,” said the Dormouse. “No.”
+A gear stopped.
+It was not a large gear. But I saw it, and so did she, and she turned round and hollered for everybody.
+
+@nos30
+They came in one at a time, and every one said who was talking.
+“Percy. No, thank you.”
+“Stanley. No.” “Norman. No.” “Winifred. Certainly not.”
+“Bill. Not on my floor.”
+“Dee,” said Dee. “Nohow.”
+
+@oys30
+The oysters voted. It was sixty to nothing.
+They have never agreed on anything before or since, and two of them looked quite ill about it.
+
+@wendell30
+Last came the Rabbit, carried in by the tree, which was complaining.
+“Wendell,” said the Rabbit, and seemed to enjoy it very much. “No. I am afraid I have not the time.”
+
+@mine30
+The gears were hardly turning.
+The Watch swung the whole of itself round to the exact spot. It remembered who had spoken for it the first time.
+“Tell them,” it said, in my voice, “that it will keep them safe.”
+
+@catno30
+It would have been so easy. I had said it once and I had enjoyed it.
+“Ask me anything else,” said the Cheshire Cat. “No.”
+!{"enemy":{"n":"The Watch · Lv 72","hp":4000,"max":40000}}
+
+@stand30
+Dennis got up.
+He got up one leg at a time, with a noise, the way a man gets up who is forty-four and has been on both knees. He did not hit it. He put his hand over it, on his chest, and stood there.
+I'm Not Leaving.
+
+@starve30
+“I ain't got a reason for you,” he said. “I got people. That ain't the same thing.”
+The Watch chewed. There was nothing in its mouth. It chewed slower, and slower, and stopped.
+!{"enemy":{"n":"The Watch · Lv 72","hp":0,"max":40000}}
+^LEVEL UP! LEVEL 69|9 points at once. You said no.
+!{"enemy":null,"lv":69,"xp":234600,"next":241500,"hp":800,"max":800}
+
+## The Watch stops
+
+@count30
+The dark folded up and went back inside.
+We were in the lunchroom. The clock over the door said it was Friday.
+He looked down at his chest. The hand on the count went round to the top, and touched it.
+^THE WATCH HAS STOPPED|0 days.
+!{"days":0,"stopped":true}
+
+@kept30
+It did not give anything back.
+The radio in the yellow kitchen stayed quiet, and so did the other things, some of which he does not know to miss. But it had quit. Whatever he had left, he was going to keep.
+
+@rule30
+There is one rule of the Watch that nobody had got round.
+When it stops, the one who carries it is taken to Her, and his head comes off. I had told him so the first night. He had been rather busy since.
+
+@drag30
+The chain pulled.
+It took him off his feet and dragged him up the long aisle between the benches on his back, to Her. To where She sits.
+
+@empty30
+There was a throne at the end. There was nobody in it.
+There was only the crown on the seat, and above the seat, on a long arm, a round steel saw blade as wide as a wagon wheel, just beginning to turn.
+^OFF WITH HIS HEAD|By order of the Queen. Position vacant.
+
+@vacant30
+The chain laid him down under it neatly, neck first.
+The blade came down an inch. It was waiting, you see. It is only a saw. Somebody has to give the word, or somebody has to say otherwise.
+
+@who30
+“Who's Queen?” said Dennis, looking straight up.
+“Whoever has that on,” said Bill, who had run after him with no breath left. “It's a hat job. Always was.”
+
+## The throne
+
+@reach30
+He did not want it. I have been inside him, so to speak, and I can report that he wanted it about as much as a second shift.
+He reached up backward, past the teeth of the thing, and got two fingers on the rim.
+
+@crown30
+He pulled it on over the red cap.
+It did not fit. Then it did.
+^CHECKMATE: QUEEN|You move any way you please.
+!{"rank":"Queen","lv":72,"xp":255600,"next":262800,"hp":830,"max":830,"crown":96,"skills":["I'm Not Leaving","Tea Break","Wrong Address","Room Service","",""]}
+^LEVEL UP! LEVEL 72|Three at once. Promotion comes with back pay.
+
+@sixth30
+^SIXTH SKILL SLOT|It is empty. Nothing has to go in it today.
+A sixth place opened, next to the others. He looked in it, and left it how it was.
+
+@pardon30
+The saw blade sat there humming.
+“Off with his head?” said the saw, or somebody, in a thin voice, to the Queen.
+“Nah,” said the Queen.
+
+@stop30
+The blade stopped.
+It fell off its arm, having nothing else to do, and rang on the level floor, and lay there, because it could not roll.
+
+@points30
+He sat up and spent eighteen points, and did not read them as he went.
+Six on Muscle, six on Grit, six on Nonsense.
+!{"stats":[85,33,54,71]}
+STATS: Muscle 85, Speed 33, Grit 54, Nonsense 71.
+
+## One short
+
+@loot30
+!{"bag": ["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Comfits x2","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Herald's satchel","Brass bell","Hatpin (Sharp)","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Soup Glaive (handle only)","Eye lamp","The list","The Warden's keys","A spirit level","An order slip","Place card (D. PIKE, SEAT ONE)","The Watch (stopped, lid on the pot)","Crown of Hearts (on over the red cap)"]}
+The loot, when the Queen got round to it, was not much to look at.
+One gold watch, stopped. One saw blade, barely used. One heart off a halberd, which Percy had already hung by the door.
+
+@billsaw30
+He gave Bill the saw.
+Bill took it in both arms. He had not had a sound one since the Carpenter. He checked it from the side, and along the edge, and then he had to go and stand facing a wall.
+
+@watch30
+The Watch he put in the big soup pot, the tenants’ one, and put the lid on.
+“Nobody opens it alone,” said the Dormouse, and wrote that on the pot.
+“Nobody opens it at all,” said Dennis.
+She wrote that underneath, and underlined it.
+
+@climb30
+Then the crown began to think.
+It is very comfortable for the wearer. It told him that he had done so well. It told him that he, of all people, would be fair. The number went up while it talked.
+^CROWN: 99|Almost yours. Almost you.
+!{"crown":99}
+
+@nice30
+“I'd be good at it,” said Dennis slowly.
+The alarming thing is that he would.
+“I'd make sure everybody ate. I'd never let nobody get up hungry.” He stopped. He heard it. “Oh,” he said. “That's a reason.”
+
+@saw30
+He did not try to take it off. It would not come.
+He borrowed the saw blade back off Bill, held it in both hands, carefully, and set the edge to the back of the crown, where there was a point he could not see, and leaned.
+
+@snip30
+The point came off with a small sour noise.
+It lay in his palm like a tooth. The number tried for a hundred, got to ninety-nine, and stayed there, trying.
+
+@give30
+He held out the point to the Dormouse.
+“You keep that,” said Dennis. “Any time I start soundin' real reasonable, you stick me with it.”
+She tried it on his thumb at once, to see that it worked.
+
+@hungry30
+The trouble was that the crown was still hungry.
+It wanted a subject. Any subject would do. He looked round at all of them, and every one looked extremely like something a person could give an order to.
+
+@plate30
+The Dormouse set a plate in front of him.
+On it was one piece of toast, black on one side.
+“Eat it,” said the Dormouse. “It can't talk.”
+
+@first30
+“That an order?”
+“Yes.”
+The Queen did as he was told. So began the new reign, and in my view it sets a promising tone.
+^HUNGER 75|One plate at a time.
+!{"hunger":75}
+
+## Breakfast, same people
+
+@breakfast30
+So they had breakfast.
+They had it in the lunchroom, which is ours now, at one table, pushed short. Nobody had to sit anywhere. Percy burned everything with great confidence.
+
+@dee30
+Dee lay down after his eggs in the very middle of the floor, as far from any door as the room permits, with the ugly sock on his hand, and went to sleep.
+The Dormouse found NOT YET on her list, and drew a line through the first word.
+
+@post30
+Bill had offered to fix the sign on Percy's post.
+Percy would not hear of it. He said PERSY was spelled how it had been put up by somebody in a hurry who wanted him to have one.
+
+@maud30
+Maud had a plate. The Knave sat by her and cut it up.
+She ate first, because she was told to, and she complained about the eggs, which the Rabbit says is a very good sign in a person of her age.
+
+@wend30
+“Cat,” said Wendell Rabbit. “Have you the time?”
+“Breakfast,” I said.
+I gave it to him without a single condition, and he put down his fork and thought it over, and said that would do nicely.
+
+@seat30
+The Dormouse had set one more place than there were people.
+I saw it. I took care not to mention it.
+“That's yours,” she said to the exact spot. “You comin' or not?”
+
+@asked30
+I had said that I should like to be asked again.
+I had not considered what one does when it happens. I put my chin on the table beside the plate, having brought only the chin and the rest of the head, and stayed.
+
+@knave30
+The Knave wanted to know what he was to do now.
+“What do you want to do?”
+“Dishes,” said the Knave, after the longest think of his life. “Something where you can tell when you've finished.”
+
+@oysters30
+The oysters asked for a second verse to be made law.
+The Queen said he would not make it a law, but they could sing it if they liked. This caused enormous confusion. No Queen had ever before declined to make them do something.
+
+@ma30
+Afterwards Dennis sat with the Dormouse and her list.
+“Yellow walls,” he said. “Radio on top of the icebox. She sings the wrong words. I don't remember how it sounds, so put down that she did it loud.”
+She put LOUD.
+
+@ask30
+Then he sat a while.
+“Could you look?” said Dennis. He did not look at me. “At my place. Just the one thing. If it ain't pushin'.”
+It was not pushing. He had asked.
+
+@fern30
+It is raining through the ceiling at his place. The light on the machine is blinking again, which may very well be Gary.
+His own soup pot is still under the drip. Beside it stands the fern, brown as ever, with two green curls at the bottom. Yesterday there was one.
+
+@tell30
+I told him. I added nothing whatever.
+“Two,” said Dennis.
+He said it again. Then he put his hand over his eyes, under the crown, and left it there, and everybody found something to do with their eggs.
+
+## Smoke
+
+@list30
+“What've I got?” said Dennis. “All of it. Read it off.”
+Level seventy-two. Queen. A house with seven rooms that walks. A crown with a point missing. No days left, and no hurry. Twenty-odd tenants, sixty oysters, one Rabbit with a name.
+
+@ach30
+“And a cat,” said the Dormouse, with her mouth full.
+I did not interrupt. I was busy.
+^ACHIEVEMENT: BOOK ONE|You were late. You came anyway.
+
+@smoke30
+It was Stanley who smelled it.
+He was at the window, being proud of standing up. “Majesty,” he said. “There's smoke.”
+
+@far30
+It was not a large smoke. It came from the last hill, past the Sixth Square and the Eighth, where the squares run out.
+There was a small woman in a blue dress standing on the top of it.
+
+@match30
+She had a knife in one hand. She held up the other so that we would be sure to see.
+Then she struck a match.
+
+@kitchen30
+Dennis looked at the match, and then at his Kitchen, standing outside on its four table legs with the breakfast things still in it.
+He got up. The crown did not fit, and then it did. He took the last piece of toast for later.
+
+@cat30
+May I?
+“Yeah,” said Dennis, pulling on his boots. “Tell it.”
+Now it gets interesting.
+END OF BOOK ONE. LATE, by Silas Mercury Hatherly.

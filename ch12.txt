@@ -1,0 +1,279 @@
+## The table
+
+@caddy12
+He would not have gone, had it not been for the noise the Rabbit made.
+It was a small noise. It was a watch being wound past where it stops. Dennis heard it from across the yard, and put down the soup, and found the old thing on its crate with its eyes open and nothing going on in them.
+“Hey,” he said. “Hey. What do you need?”
+“Nothing, Mr. Pike,” said the Rabbit, in three separate installments.
+
+@ask12
+“Cat. What fixes him.”
+“Oil,” I said. “Six O'Clock oil. One man sells it.”
+“The not-invited man.”
+“The very same.”
+“What's he want for it?”
+“It was on the card,” I said, and watched him remember that it was.
+
+@walk12
+He took the lid, the ladle, the knife and the Rabbit, the Rabbit riding in the herald's satchel with only its ears out.
+Half a mile along, he became aware of squeaking. The three-wheeled trolley was following him. On the middle shelf, among the plate covers, lay the Dormouse.
+“Go home,” said Dennis.
+She snored. The trolley stopped when he stopped.
+“Fine,” said Dennis. “But you don't buy nothing.”
+
+@table12
+The table was set out under a tree, and it was longer than the tree was tall, and then longer than that.
+It had cups for a hundred. It had dirty cups for two hundred more, going back into the distance, each with a brown ring and a spoon standing up. At the near end, crowded together on three chairs, sat a small man under a very large hat, and a hare with straw in its ears.
+“No room!” they cried. “No room!”
+
+@sit12
+“There's a mile of room,” said Dennis, and sat.
+It was the right answer. They were delighted. The Hare poured him nothing out of a pot with no bottom, and the Hatter leaned in until the brim of his hat touched the tin of Dennis's helmet.
+“Have some more,” said the Hatter.
+“I didn't have any yet.”
+“Then you can't very well have less.”
+
+@riddle12
+They would not talk business before the riddle.
+“Why,” said the Hatter, with enormous solemnity, “is a raven like a writing desk?”
+Dennis thought about it honestly, because it had been a long walk and he was glad to be sitting.
+“Neither one tips,” said Dennis.
+There was a silence. The Hare began to cry. The Hatter removed his hat, held it over his heart, and wrote the answer down on his cuff.
+“A hundred and sixty years,” he whispered. “Neither one tips.”
+
+@watchh12
+The Hatter saw the chest.
+His face changed. He gave it a long stare, and then he took out a watch of his own, a large one, with butter in the works, and held it to his ear.
+“Six,” he said. “It's always six. I was singing for her, you understand, and she said I was murdering the time.” He shook the watch. “Time took it personally.”
+
+@shop12
+He flipped the tablecloth.
+Under it was a counter. Over it dropped a sign on two chains. HATS, it said, and beneath that in fresher paint, MEMORIES TAKEN IN PART EXCHANGE.
+^THE SHOP IS OPEN|No refunds. You will not remember wanting one.
+The Hatter rubbed his hands. All at once he was not silly in the least.
+
+## The price
+
+@wares12
+He laid the goods out on green felt.
+A hatpin as long as a man's arm. A thimble's worth of oil in a stoppered bottle, golden, which ticked. And a little paper twist labelled TEA BREAK, that the Hare would not stop sniffing.
+“The oil,” said Dennis. “Just the oil.”
+“One good memory. A whole one. No scraps.”
+
+@offer12
+Dennis was ready for this. He had had a think on the way.
+“I got a whole shift I'd love to get rid of. Rain, flat tire, guy threw a calzone at me.”
+The Hatter looked pained. “Would you pay for a hat with mud?”
+“My old manager.”
+“Already gone. You've been leaving them lying about.”
+Dennis sat still. He had not known that about the manager. That was rather the point of it.
+
+@kid12
+“He bought one off a boy last week,” said the Hare suddenly. “Two hats. Very polite.”
+The Hatter trod on its foot.
+“Wanted to be fast,” said the Hare. “Paid with such a nice one. Something about a rattle. He cried all through it and then he couldn't think why.”
+Dennis put his hand in his apron pocket and left it there.
+
+@dont12
+“Don't sell him the good ones,” said a voice from the trolley.
+The Dormouse had not opened her eyes. She had, at some point, got hold of a saucer.
+“Little Sleeper!” cried the Hare, with real joy, and hopped round the table, and buttered her ears. She let him. She smiled. It seemed that she had napped between these two for a long while, before there were any soldiers.
+
+@choose12
+“Which one, then,” said Dennis.
+The Hatter did not need to hunt. He reached out and tapped the tin hat, once, just above the left eyebrow.
+“You've a birthday in there. You were ten.”
+Dennis's mouth came open a little. I saw it arrive for him. He had not looked at it in years, and there it was, perfectly kept.
+
+@cake12
+A kitchen with one window stuck. A cake that had sunk in the middle, and the middle filled up with more frosting to hide it. A blue candle, and nine white ones, because the blue was for good luck.
+A wrist with flour on it, striking the match.
+“Make it a good one, Denny,” said somebody, and began to sing.
+He sat at the Hatter's table with his eyes shut and sang the second line with her under his breath.
+
+@pay12
+The Rabbit's ears drooped over the edge of the satchel.
+“Mr. Pike,” it whispered. “Not for me.”
+“Shut up,” said Dennis, gently, with his eyes still shut. He held on to the flour a moment longer.
+“Okay,” he said. “Take it.”
+
+@gone12
+The Hatter lifted it out on the point of the hatpin, like a winkle.
+It was small and warm and yellow. He dropped it in a hatbox and put on the lid.
+Dennis opened his eyes. He looked pleasantly about him. “So we gonna do this or what?” said Dennis.
+“It's done,” said the Hare.
+“What'd I pay?”
+I had seen it. I have it still. He did not ask me.
+
+@buy12
+!{"skills":["Sir, I Just Deliver It","Extra Spicy Delivery","Tea Break"],"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x1","Silver whistle","Knee guards","Herald's satchel","Brass bell","Dish cover","Hatpin (Sharp)"]}
+^SHARP LOOT: THE HATPIN|Goes through things that are not expecting to be gone through.
+^NEW SKILL: TEA BREAK|Everyone stops for one sip. You needn't.
+It was, said the Hatter, a very good memory, and so he had thrown in the lot. He is mad. He is not a cheat.
+
+@oil12
+Dennis put one drop of oil where the Rabbit showed him, under the left ear.
+There was a long whirr. The old eyes came round and found him. The ears stood up out of the satchel one after the other.
+“Better?”
+“Considerably,” said the Rabbit, and looked at him, and went on looking, with the face of someone who has just been given something that cost too much.
+
+## Waves
+
+@rise12
+He stood to go.
+Every cup on the table turned its handle toward him.
+“Nobody,” said the Hatter, sadly, “gets up before the tea is finished. It's not my rule. It's the table's.”
+“When's the tea finished?”
+The Hatter showed him the watch. Six.
+
+@midnightx12
+Outside the shade of that tree, the days had not been waiting.
+The watch in Dennis's chest rang out all at once, one midnight on top of another. He had sat down for what he took to be an hour.
+!{"days":8,"hunger":75}
+COUNTDOWN: 8 DAYS. HUNGER: 75.
+“Three days?” said Dennis. “I been here three days?”
+
+@list12
+The Hatter cleared a space and began to set out more cups.
+“The last gentleman sat so long,” he said chattily, “that we use his hat for biscuits.”
+He showed Dennis the biscuits. Dennis looked at the hat, and then at the straps of the satchel, where the Rabbit's newly lively eyes were looking back, and stood up so fast that his chair went over.
+
+@boss12
+^BOSS FIGHT: THE TEA SERVICE|Three waves. Good china. It will not be bringing you the bill.
+!{"enemy":{"n":"The Tea Service · Lv 20","hp":1700,"max":1700}}
+The cups came first. They got up on little china feet and ran down the cloth in ranks, slopping.
+
+@cups12
+He met them with the flat of the lid.
+He was quick, now. He did not stand and take it. He went along the table two up and one over, kicking over chairs behind him, and cups burst round his ankles like hail.
+!{"enemy":{"n":"The Tea Service · Lv 20","hp":1300,"max":1700}}
+WAVE ONE CLEARED. -400.
+
+@tongs12
+Wave two was the sugar tongs.
+There were a dozen, all legs, stalking about like herons and snapping at whatever was narrow. One got him by the nose. One got the Rabbit by the ear.
+!{"hp":214}
+HEALTH: 214 of 290.
+
+@ear12
+The one on the Rabbit's ear did not let go.
+It pulled. The Rabbit did not cry out. It held on to the rim of the satchel with both paws and said, quite calmly, “Mr. Pike, I am being removed.”
+Dennis got his bare fingers between the jaws and pried. The tongs did not care for that, and closed on the fingers as well. He went on prying.
+!{"hp":188}
+HEALTH: 188 of 290.
+By the time it gave, there was a notch out of the left ear, the size of a thumbnail. It has not grown back.
+“It is only an ear,” said the Rabbit. “I have a second.” Its paws did not leave the rim for a long while after.
+
+@saucer12
+Then the saucers joined in, skimming, edge first.
+One took the bobble clean off his tea cosy. He watched it go. He had grown fond of that bobble.
+“All right,” said Dennis. “Now I'm mad.”
+
+@pin12
+He tried the hatpin.
+It was nothing like a ladle. You could not thump with it. He thumped with it several times to make sure, and then he held it the other way, and lunged, and it went in at the hinge of the tongs where all their strength was, and they fell in two neat halves.
+“Oh,” said Dennis, looking at the point. “Oh, I like that.”
+!{"enemy":{"n":"The Tea Service · Lv 20","hp":900,"max":1700}}
+
+@kettle12
+Wave three was the kettle.
+It came rolling up on cart wheels from the far end of the table, black, the size of a hatchback, with its spout lowered at him and steam shrieking out of the lid.
+It fired.
+!{"hp":131}
+HEALTH: 131 of 290. Boiling.
+
+@tea12
+The second shot was already coming, a great brown ball of it, and there was the trolley with the Dormouse on it, directly behind him.
+He had nothing to stop it with that would stop all of it.
+^SKILL USED: TEA BREAK|One sip.
+He put his hand up, and said it, the way it has been said in every back room by every tired person there ever was. “Take five.”
+
+@freeze12
+Everything took five.
+The boiling tea hung in the air with its drops all round it. The kettle held its steam. The Hare stood on one foot with a cup halfway to its mouth.
+Dennis did not sip anything. He wheeled the trolley out of the way, patted the kid, walked round behind the kettle and jammed the hatpin down its spout.
+
+@burst12
+Then they all swallowed.
+The shot went through where he wasn't. The kettle, with nowhere to put its next one, swelled, and turned a surprised color, and came apart into its four best pieces.
+!{"enemy":null}
+HATPIN. -900.
+
+@pieces12
+LOOT: One kettle wheel. One lump of sugar, large. A spout, which Bill would later claim.
+“Cleared!” cried the Hatter, clapping, and seemed truly pleased, until he saw who was standing by the wreck.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x2","Silver whistle","Knee guards","Herald's satchel","Brass bell","Dish cover","Hatpin (Sharp)","Kettle wheel"]}
+
+## Cleanup
+
+@hare12
+The March Hare did not care about the table.
+He cared about the kettle. He had had that kettle since before six o'clock. He stood over the pieces and his ears went flat, and then he picked up the bread knife, and there was nothing comic in the way he did it.
+“My kettle,” said the Hare.
+“I'm sorry,” said Dennis, and meant it. “Put that down.”
+
+@open12
+The watch had been patient through three waves.
+Now the Hole opened in the grass, between the two of them, wide and wet. Dennis felt it go. He clapped both hands to his chest and hauled, and it did not haul back.
+“Stop!” he shouted at the Hare. “Look down! Stop!”
+The Hare was mad. It looked only at him.
+
+@lunge12
+It came across the grass in three great bounds with the knife up.
+Dennis had all the time in the world. He had Speed six and clockwork knees. He had time to grab an ear, or a collar, or to knock it sideways with the lid.
+He stepped aside.
+
+@fall12
+It was a small step. It was the one you make to let somebody pass in a kitchen.
+The Hare went past him with its eyes on the place where he had been, and over the lip. It did not scream. It said, “It's six,” in a reasonable voice, going down, and then the lips met.
+!{"days":10,"hunger":10}
+COUNTDOWN: 10 DAYS. HUNGER: 10.
+
+@crown12
+^CROWN RISING|You are getting good at this.
+!{"crown":18}
+CROWN: 18.
+The little gold shape filled up with a warm noise, like a kettle.
+
+@level12a
+^LEVEL UP! LEVEL 19|3 points. Health restored.
+!{"lv":19,"xp":17100,"next":19000,"hp":300,"max":300}
+^LEVEL UP! LEVEL 20|3 more. A round number. Somebody should bake something.
+!{"lv":20,"xp":19000,"next":21000,"hp":310,"max":310}
+He flinched at the last part and did not know why.
+
+@points12a
+!{"stats":[23,8,27,19]}
+STATS: Muscle 23, Speed 8, Grit 27, Nonsense 19.
+
+@asked12
+“I slipped,” said Dennis.
+He said it to the Hatter. The Hatter did not look up. So he said it to the Rabbit, who shut its eyes. Then he turned round to me.
+“Cat. I couldn't've got him. Right? It was too quick.”
+He wanted it so badly. It would have been two words.
+“You were fast enough,” I said.
+
+@ears12
+The Dormouse was awake.
+She was sitting up on the middle shelf of the trolley with butter on both ears, looking at the grass where nothing showed. She looked at it, and then she looked at him.
+“He used to do my ears,” she said.
+Dennis reached to lift her down. She let him. But she was stiff all the way home, and for the first time since the teapot, she did not sleep.
+
+@hatter12
+The Hatter was alone at the near end of the table.
+He poured two cups. He set one in front of the chair with the straw on it. He waited, with his hat straight.
+“Move down,” said the Hatter brightly, to no one. “Move down, move down. Clean cup.”
+It was still six.
+
+@road12
+They went home the long way, or else the road had got longer.
+The Rabbit talked, for once, and at length, about gear ratios and the price of spectacles, anything at all. It was trying to fill the air for him. Dennis let it run and did not hear a word.
+The new notch in its ear stuck up against the sky. He saw that. He reached back without looking and pulled the flap of the satchel up over it, so the wind would not get in.
+Twice he stopped and looked round at the trolley. Twice the Dormouse looked back.
+
+@wall12
+Back in the kitchen, Dennis took the charcoal.
+He could not write DUM's company on that wall without writing this one, and so he wrote HARE, pressing hard. He stepped back. Something else was bothering him.
+He counted on his fingers. “How old's a guy,” he said slowly, “when he gets a blue candle?”
+Nobody there knew. I did. He put the charcoal down and went to bed without asking.
+END OF CHAPTER TWELVE. Next: Unbirthday.

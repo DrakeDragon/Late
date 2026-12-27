@@ -1,0 +1,317 @@
+## Wipe your feet
+
+@dunes
+They went inland at what passes for dawn down here, which is when the green of the sky gets tired of itself.
+Bill walked in front with his tools clanking. Dennis came behind, bent into the wind, with the Rabbit riding backward on the chair frame and reporting on everything they were leaving. The wind was mostly pepper. It got in the nose first, then the eyes, then other places that had no business being involved.
+“Why is it,” said Dennis, and sneezed, “always uphill?”
+“It isn't,” said Bill. “It was flat a minute ago. It's heard about your knees.”
+
+@lesson
+“Listen,” said the Rabbit into the back of his neck. “If you are going to take a room, you had better know how.”
+“I'm listening.”
+“You are sneezing.”
+“I can do both. I'm talented.”
+!{"hunger":30}
+“First you claim it. A room has a keeper. The keeper must give it up, or be made to. Then you put the Watch to the floor.”
+“Made to how?”
+“There are no forms,” said the Rabbit. “We are not a courteous people.”
+
+@diagram
+“Second, you build. Walls, traps, a bed, whatever your lizard can knock together.”
+“I'm not his lizard,” said Bill.
+“Third, you feed it. Always. And for each room you hold, the Watch winds itself a little further.”
+“So rooms are days,” said Dennis, who does sums slowly but does finish them.
+“Rooms are days.”
+“And if I don't feed it?”
+The Rabbit did not answer that. The watch did. It growled so long and low that Bill walked faster.
+
+@house
+The house sat alone in a hollow, and it was not well. Smoke came out of the chimney in fat brown lumps. The windows bulged and settled, bulged and settled, as if the whole building were working up to something.
+A plate came through one of them.
+Then a ladle.
+Then a small stove lid, which buried itself in the lawn an arm's length from Dennis and stood there humming.
+“Good solid walls,” said Bill, with real affection, and lay down flat.
+
+@footman
+On the step sat a footman in a powdered wig and a blue coat with brass buttons. He was a frog. He was looking at the sky with the patient face of an employee on his seventh hour.
+Dennis walked up, sniffed hard, and knocked.
+“No use knocking,” said the frog, without looking down. “I'm on the same side of the door as you are.”
+“Okay. Can you let me in?”
+“Are you to get in at all? That's the first question.”
+
+@footman2
+Another plate came out the door, which opened for it politely and shut again. It clipped the frog's wig and smashed on a tree. He did not so much as blink.
+Dennis stood there holding the thing he has held on a thousand porches, which is his patience.
+“I got a delivery,” he lied.
+The frog came down off the sky for the first time. “Oh,” he said, and got up at once. “Why didn't you say? Around here a delivery goes right in. It's everybody else we stop.”
+^ACHIEVEMENT: SERVICE ENTRANCE|Nobody ever checks the guy with the food. +1 confidence, not a real stat.
+ACHIEVEMENT UNLOCKED: SERVICE ENTRANCE. Nobody checks the guy with the food.
+
+## Her Grace
+
+@kitchen
+The kitchen was one long room, and the smoke in it was so thick that you could have leaned a bike on it.
+In the middle sat a large woman on a very small stool, in a headdress with two horns, nursing a baby that howled without stopping for breath. At the back a cook in a stained white cap stirred a black cauldron. Every few strokes she stopped, ground a pepper mill the length of a man's leg into the pot, and threw something behind her without looking.
+And on the hearth, comfortable, out of the line of fire, was me.
+
+@cathearth
+Teeth first. It is only polite.
+Dennis watched the grin arrive, and then the rest of me filled in around it, stripe by stripe, and he did not even pretend to be surprised.
+“Oh, good,” he said. “You.”
+“Me,” I said. “Don't mind me. I'm working.”
+“You couldn't have told me about the plates?”
+“I could have.” I washed a paw. “It's a wonderful chapter so far.”
+
+@duchess
+The Duchess is not a beauty. I say this as a friend. Her chin is a tool that could open cans, and she likes to rest it on people's shoulders while she explains things.
+“A delivery,” she said. “How nice. And the moral of that is, one never knows what one will get till one has paid for it.”
+“Ma'am, your baby's breathing that stuff.”
+“And the moral of that is, mind your own lungs.”
+She shook the baby until its howl went up and down like a siren.
+
+@sneeze
+Dennis meant to argue. What came out was a sneeze of such size that it took him off his good foot and into a rack of pans.
+!{"hp":144}
+HEALTH: 144 of 150.
+“That counts?” he said from the floor. “Sneezing counts?”
+Sneezing counts. Everything counts. I have seen a man here lose to a hiccup.
+
+@babytoss
+A card slid out of the Duchess's sleeve, gold at the edges, with a red heart on it. She read it and went the color of the dishrag.
+“Croquet,” she said. “With Her Majesty. I must go and be agreeable.” She stood, and the stool stayed stuck to her for some distance. “Here. You deliver things. Deliver this.”
+And she threw the baby.
+
+@catch
+Now, a man with those knees does not dive.
+He dove.
+He went full length across the flagstones with both arms out, took the whole impact on his elbows and belly, and came up with the infant an inch off the floor, still howling, without a mark on it.
+!{"xp":650}
+CLEAN CATCH. +50 XP.
+The Duchess was already gone. The door closed behind her. He lay there holding somebody else's child and said one word, which I will not repeat in front of it.
+
+@hush
+He did what you do. He sat up, tucked it into the crook of his arm, turned his shoulder to the smoke, and bounced.
+“Okay,” he said. “Okay, boss. I know. It's terrible in here. I'd cry too.”
+The howling dropped to a grumble. The baby looked up at him with small eyes set rather close together and a nose that turned up more than noses usually do.
+“You're a funny-looking little guy,” said Dennis, very gently. “It's all right. So am I.”
+
+## Who's cooking
+
+@noise
+The stirring stopped.
+The cook had not noticed the frog, the sneeze, the Duchess or the flying child. What she noticed was that it had gone quiet.
+“Who,” she said, without turning round, “has been calming things down in my kitchen?”
+Bill, who had just crept in through the window, crept back out through it.
+
+@cook
+^BOSS FIGHT: THE COOK|Twelve years in this kitchen. Not one thank you. She has decided that is your fault.
+!{"enemy":{"n":"The Cook · Lv 6","hp":240,"max":240}}
+She turned. She was short, wide, and red to the elbows, with forearms like two hams and a cleaver stuck through her apron string.
+“Ma'am,” said Dennis, “I'm not here to fight anybody. I'm holding a baby.”
+“Then hold it,” said the cook, and took down a skillet.
+
+@skillet
+The skillet came flat and fast, spinning, and he had one arm full of child. He did the only thing there was to do. He turned around.
+The Rabbit saw it coming. “Oh, no,” said the Rabbit, and pulled both ears down.
+The pan hit the chair frame, went through the padding, and caught Dennis square between the shoulders.
+!{"hp":96}
+HEALTH: 96 of 150.
+“I am,” said the Rabbit, after a moment, “a passenger.”
+
+@hide
+He dropped behind the big table with his back to the wood and the baby under his chin. Crockery broke over his head in a steady rain.
+“Bill! You said nice building!”
+“It is a nice building!” called the window. “I never said nice people!”
+Dennis looked around for anything. There was an onion. There was a mop with no head. And hanging on a nail by the hearth, under my own tail, were two enormous oven mitts.
+
+@mitts
+I moved my tail. That is all I did. I want the record to show it.
+^ITEM EQUIPPED: OVEN MITTS|Stained, stiff, and longer than your forearm. Hot things can't hurt your hands.
+LOOT: A pair of oven mitts. They have seen things.
+He pulled them on with his teeth, one and then the other. He set the baby in an empty bread basket, wedged it under the table where nothing could reach, and tucked a dish towel around it.
+“Stay,” he told it. Then he stood up.
+
+@angry
+The cook did not wait for him to finish standing up.
+She reached up to the rack with both hands and began taking down everything at once: saucepans, lids, a colander, a waffle iron, a surprised fish.
+
+@barrage
+It was a wall of kitchen. Dennis walked into it with his mitts up, batting lids left and right like a man fighting off wasps.
+A saucepan rang off his forehead. A colander settled on his cap and stayed.
+!{"hp":66}
+HEALTH: 66 of 150.
+“Squire!” Bill's head came up in the window. “The lid! Her big lid!”
+
+@lidtoss
+The big lid was round, black and as wide as a hubcap.
+A flat thing is a flat thing.
+He did not even set his feet. He just saw the porch light on a second floor on Canal Road, and his wrist did the rest, and the iron left his mitt trailing blue fire.
+!{"enemy":{"n":"The Cook · Lv 6","hp":150,"max":240}}
+PIZZA TOSS. It works with cookware. -90.
+
+## Seasoned
+
+@mill
+The cook sat down hard and saw stars for about as long as it takes to be insulted.
+Then she reached for the mill.
+She got both fists on the crank of that great pepper mill, braced the base against her hip, aimed it at him like a fire hose, and ground.
+
+@cloud
+The world went brown.
+He could not see. He could not breathe without sneezing and could not sneeze without shutting his eyes, which were shut already. He blundered into the table, the wall, the table again.
+!{"hp":34}
+HEALTH: 34 of 150.
+Somewhere in the fog the cook was laughing and coming closer.
+
+@comfits
+He fumbled the tin open inside his mitt and tipped two sweets into his mouth. One was violet and one was, I think, window putty.
+!{"hp":84,"bag":["The Rabbit's spare gloves","White folding fan","5 tart coins","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x4","Silver thimble","Oven mitts"]}
+HEALTH: 84 of 150. Comfits x4 left.
+The bruises let go. His eyes did not. Candy does nothing for pepper.
+
+@wipe
+There was one thing in his pocket that did.
+Wipes off anything, the card had said. Think hard about what you would like to get off.
+He held the Walrus's napkin over his face and thought about it. I could see him consider, one after another, several large things. His debts. His knees. Gary.
+“Pepper,” he said firmly. “Just the pepper.”
+
+@clear
+One swipe. His eyes came clean, his nose came clean, and there was the cook, an arm's length off, with the cleaver up over her head and an expression of real astonishment.
+Nobody is supposed to be able to see at this point.
+He could.
+
+@cleaver
+She brought it down anyway.
+He got a mitt up. The blade went through the quilting, through the stuffing, and along the back of his arm.
+!{"hp":12}
+HEALTH: 12 of 150.
+The cleaver stuck fast in the table. She pulled at it. It did not care to come.
+
+@pigout
+Under the table, somebody squealed.
+The basket tipped over. Out came the dish towel, running, and in the dish towel was a pig: pink, round, and wearing the baby's bonnet with the strings still tied.
+Dennis stared at it. The pig stared back with the same small eyes, set rather close together.
+“Oh,” he said. “Oh, buddy.”
+
+@pigchaos
+The pig had had enough of this kitchen. It went between the cook's ankles, around the cauldron, and between her ankles again the other way.
+“Get that animal out of my—”
+She went up. Her cap went further up. She landed on her back in the flour bin with her feet waving.
+!{"enemy":{"n":"The Cook · Lv 6","hp":90,"max":240}}
+ASSIST: PIG. -60.
+
+@fan
+She came out white as a wedding cake and swinging the pepper mill like a club.
+Dennis had nothing left in either hand but stuffing. He reached into his back pocket and came out with the Rabbit's white folding fan.
+“Don't fan yourself with that,” said the Rabbit quickly. “Whatever you do. You'll go small.”
+“What if I fan her with it?”
+The Rabbit opened its mouth, thought, and shut it again.
+
+@shrink
+He flicked it open and waved it hard at the cloud that still hung between them.
+It blew every grain of that pepper straight back where it came from, and with it something else. The cook sneezed once and was a head shorter. She sneezed twice and the mill was taller than she was.
+!{"enemy":{"n":"The Cook · Lv 6","hp":40,"max":240}}
+TWENTY GRAINS OF PEPPER AND A BREEZE. -50.
+By the fourth sneeze she was about the size of a salt cellar and still swearing, high up, like a kettle.
+
+## Under new management
+
+@tiny
+He could have stepped on her. I watched the thought go by. The watch watched it too.
+He got down instead, on the good knee, and looked at her.
+“Twelve years?” he said.
+“And not once,” squeaked the cook, “did anybody say it was good.”
+Dennis considered the cauldron for a long moment. He is an honest man in small ways.
+“It had too much pepper,” he said. “But I bet the soup under there was real good.”
+
+@givesup
+The cook stared up at him. Her chin wobbled. Then she burst into tears the size of poppy seeds.
+“It was,” she sobbed. “It was a lovely soup.”
+!{"enemy":{"n":"The Cook · Lv 6","hp":0,"max":240}}
+She untied her apron, which by then was a postage stamp, and laid it down. “Keep it,” she said. “Keep the whole rotten kitchen. I'm going to my sister's.”
+
+@victory4
+!{"enemy":null,"xp":1000}
+VICTORY. +350 XP.
+She marched out under the door without opening it, carrying a thimble's worth of luggage. The frog held his hat over his heart as she passed.
+^LEVEL UP! LEVEL 5|3 points. Health restored.
+!{"lv":5,"next":1500,"hp":150}
+LEVEL UP. You are now Level 5. Health restored. You have 3 points.
+
+@points4
+He put one in Muscle and one in Grit, without looking. Then he held the third button down on the floor under his thumb and stared at me.
+“Not this time,” he said.
+It slid out from under him like soap and landed in Nonsense.
+“You know,” said Dennis, “you got a problem.”
+“I have several,” I said. “I'm very proud of them.”
+!{"stats":[8,2,16,4],"max":160,"hp":160}
+MUSCLE: 8. SPEED: 2. GRIT: 16. NONSENSE: 4. HEALTH: 160.
+
+@claim
+The watch came up out of his shirt on its own. It did not growl. It waited, which was worse.
+“The floor,” said the Rabbit softly. “Put it to the floor and say that it is yours.”
+Dennis knelt, both knees this time, holding the chain. He looked around at the broken plates and the soot and the flour.
+“All right,” he said. “This one's mine.”
+He laid the watch on the flagstones.
+
+@fold
+The room turned inside out like a pocket.
+The walls leaned in and kept leaning. The stove went by, then the table, then the window with Bill still in it, all of it swirling down into a gold circle no wider than a jar lid, and Dennis went after it, shouting.
+^ROOM CLAIMED: THE KITCHEN|Your first room. It smells terrible. It's yours.
+!{"dungeon":"1 room: The Kitchen"}
+ROOM CLAIMED: THE KITCHEN. Your dungeon has begun.
+
+@card1
+ROOM STATUS: THE KITCHEN.
+LIVES HERE: one sick Rabbit, and you.
+FIGHTS WITH: black pepper.
+TRAPS: none. Yet.
+I made that up for you myself. You may thank me whenever you like.
+
+## Home, sort of
+
+@inside
+It was the same kitchen. It was standing on nothing.
+Outside the window there was no lawn, only gears the size of houses turning slowly in a gold dark. From under the floor came a sound like somebody enormous breathing through his mouth.
+“Is that it?” said Dennis. “Is that the thing that's hungry?”
+“That's you,” said the Rabbit. “That's your Hole now.”
+
+@skill
+^NEW SKILL: PEPPER CLOUD|Blind a room full of people, including yourself. No free slot. It's on the bench.
+!{"bag":["The Rabbit's spare gloves","White folding fan","5 tart coins","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x4","Silver thimble","Oven mitts","Pepper Cloud (benched)"]}
+NEW SKILL: PEPPER CLOUD. Both your slots are full. A Pawn has two. It will wait.
+“So I got three things and two hands,” said Dennis.
+“Get promoted,” said the Rabbit. “Or choose.”
+
+@winding
+Then the watch wound itself. He felt each click in his breastbone. Six clicks, seven, eight.
+!{"days":8}
+COUNTDOWN: 8 DAYS.
+He had not had a number go the right direction since I met him. I am not sure he had had one go the right direction since long before that. He made me read it to him twice.
+
+@feeding
+“Now,” said the Rabbit. “Feed it.”
+Dennis looked around. He looked, for one moment too long, at the pig. The pig looked back.
+“No,” said Dennis, and put himself between them.
+He fed it the cleaver instead. Then the broken plates, by the armload. Then the great pepper mill, end first. A square trap opened in the floor and took each thing and chewed, and at the end of it said something that was nearly thank you.
+!{"hunger":15}
+HUNGER: 15. Crockery. How thoughtful.
+
+@supper
+He scrubbed out the cauldron. It took an hour. Then he made soup in it, out of an onion, a heel of bread and what was left in the pot bin, and he used one pinch of pepper, and he thought hard before the pinch.
+Bill had two bowls. The pig had three. The Rabbit sat up by the stove under a dish towel and held its bowl in both paws and did not say anything until it was empty.
+“I have not,” said the Rabbit, “sat down to supper in a very long time.”
+
+@list
+Afterward Dennis took out the order slip and found it was full. So he took a lump of charcoal from the stove and began on the wall.
+He wrote his mother's name first, large, where he could see it from anywhere in the room. He wrote Alder Street. He wrote hatchback.
+Under that he wrote the names of everybody who was eating. He took a while over it. Then he wrote one for the pig.
+“What'd you call him?” said Bill.
+“Large Pepperoni.”
+
+@knock
+It was then that something whispered under the door.
+It was thin and flat and white, and it came in sideways, the way no living thing should be able to. It stood itself up on two little black feet. It was a playing card, the two of clubs, holding a spear.
+Behind it another one was already sliding through.
+“Evening,” said the card. “We heard there was soup. We heard there was a new room. By order of Her Majesty, we'll be having both.”
+END OF CHAPTER FOUR. Next: Home Is Where the Hole Is.

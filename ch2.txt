@@ -1,0 +1,275 @@
+## Pool of tears
+@flood
+Here is a thing about salt water. It does not care that you have had a long day.
+It came under the round door in a flat, shining sheet. It found Dennis's sneakers first. Then it found his socks, which he took personally.
+“Nope,” he said, and stood up, and his knees said what they always say.
+He looked for the way they had come in. It was a long way up, and shut. He eyed the little door, which was bulging in the middle and making a noise like a full stomach.
+“Is that gonna hold?”
+No, said I.
+The hinges went off like two shots.
+@rising
+The water was at his shins by the time he had the Rabbit under the arms. It was at his thighs before he found the pizza box. It was at his waist when the last of the doorframe tore away and left a large hole in the wall.
+The mushrooms went under, one by one, still glowing, so that the floor lit up green beneath them.
+“Put me down,” said the Rabbit. “You'll manage better alone.”
+“Sure,” said Dennis, and hoisted it higher.
+“I mean it. I am finished. You are only nearly finished.”
+“Shut up and hold the pizza.”
+The Rabbit, who had not been told to shut up since the First Queen, held the pizza.
+@swim
+Then he was swimming.
+I use the word generously. Dennis swims the way a refrigerator would swim. He went under twice and came up both times spitting, towing a rabbit by the collar, with a jam-stained box balanced on the rabbit.
+The current took them through the broken wall and out. He kicked and it did nothing. He clawed and it did nothing. So he did what he does at the end of a double shift, which is to stop fighting and just keep from sinking until it's over.
+He is very good at that. It is possibly the thing he is best at.
+It is why his Grit is eleven.
+@hallway
+The room had become a hallway, and the hallway had become a sea.
+Doors lined both sides, hundreds of them, tall and short and every one locked. Chandeliers hung just above the waves, dripping wax and water at the same time. A grandfather clock bobbed past, striking thirteen.
+A tea table floated by, still laid for two. An umbrella stand. A portrait of a very large woman in red, floating face up.
+The Rabbit saw the portrait and turned its head away.
+The portrait's eyes followed them until it drifted out of sight.
+@door
+Dennis found a door floating flat, shoved the Rabbit onto it, and clung to the edge, breathing like a broken vacuum.
+“Is this,” he said, spitting, “water?”
+“Tears,” said the Rabbit, without opening its eye.
+“Whose?”
+“Somebody who has had a very great deal of time.”
+Dennis tasted his lip and made a face. He kicked. The door moved about a foot. He kicked again, and kept kicking, because there was a passenger.
+“You could climb up,” said the Rabbit, some while later.
+“Door'll sink.”
+“It might not.”
+“It might.”
+@growl
+!{"hunger":5}
+Something tugged inside his chest. The watch was ticking against his ribs, and under the ticking, clearly now, something growled.
+“Why is it making that noise?”
+“It's hungry.”
+“It's a watch.”
+“Yes,” said the Rabbit. “Isn't that awful?”
+“What does it eat?”
+The Rabbit was quiet long enough for a wave to slap them both. “Whatever you've beaten,” it said. “If you feed it. If you don't feed it, it makes its own arrangements.”
+Dennis looked down at his shirt. His shirt looked back up, ticking.
+HUNGER: 5. Keep an eye on that.
+@sharing
+They drifted. There was nothing to hit and nowhere to go, so Dennis did what he does between orders, and opened the pizza.
+It was cold, folded and damp. He tore off the driest corner and held it to the Rabbit's mouth.
+“I can't eat that.”
+“You gotta eat something.”
+“It's got a pig on it.”
+“It's got a little pig on it.”
+“I thought pepperoni was a sort of pepper,” said the Rabbit miserably. Then it ate it. It chewed and chewed with its eye shut. “That's dreadful,” it said, and opened its mouth for more.
+NAME ENTERED IN THE LEDGER: Passenger, one. Fed, once.
+@ears
+“So what do I call you?” said Dennis.
+“Rabbit.”
+“That's not a name. That's like calling me Guy.”
+“I had one,” said the Rabbit. “The Watch took it in the second year. It gets peckish for small things first. Names. Birthdays. What your mother's voice was like.”
+Dennis stopped kicking.
+He thought about that for a while. I watched him go looking for his own mother's voice, find it, saying his whole name from the bottom of a stairwell, and hold on to it very hard.
+“Well, that's garbage,” he said at last. “That's a garbage job.”
+“Yes. It's yours.”
+@chandelier
+You may be wondering where I was. I was on the nearest chandelier, dry, showing only the parts of myself that do not mind damp.
+Dennis looked up and saw two yellow eyes. He stared. The eyes stared back.
+“You seeing that?” he said.
+The Rabbit did not look. “I make it a rule.”
+“There's eyes. And teeth. It's like a big smile.”
+“Don't answer it. Don't thank it. And whatever you do, don't let it do you a favor.”
+Too late for two of those. The eyes winked out, and Dennis was left looking at a lamp, feeling strongly that the lamp knew something.
+## The Mouse
+@rise
+The water beside the door began to swell.
+It swelled and swelled, and lifted them, and a head came up out of it. It was brown, and wet, and the size of an armchair.
+Its whiskers hung like old mop strings. Its eyes were red from crying. It had plainly been doing this for years, and the sea was the evidence.
+It rested its chin on the end of the door, which tipped, so that Dennis had to haul down on his side like a man on a seesaw.
+“You are wet,” said the Mouse.
+“Yeah,” said Dennis.
+“That is a serious condition. I shall dry you.”
+@lecture
+“I shall tell you the driest thing I know.” It cleared its throat. “In the fourth year of the Second Queen, the Ministry of Saucers revised its schedule of fees. Item one. A saucer without a cup, three tarts. Item two. A cup without a saucer, treason.”
+It went on. It reached item forty. It went back to clarify item nine.
+I will say this for the method: it works. Dennis's hair was beginning to crisp. Steam rose from his shoulders. His lips cracked.
+He was trying to be polite. He nodded in the right places. He has had a great deal of practice with people who want to tell him about their gate code.
+@nod
+“Item fifty-two,” said the Mouse. “Spoons.”
+“Mm-hm,” said Dennis.
+“Spoons, left unattended.”
+“Wild.”
+The Mouse paused, visibly moved. Nobody had said “wild” about the spoons before. Nobody had stayed past item six. It wiped one eye with a paw the size of a catcher's mitt and went on with real feeling.
+You could have had a friend, Dennis. You very nearly did.
+Then he tried to make conversation.
+@sayit
+“That's real interesting,” said Dennis. “Hey, have you seen a cat? Big smile? I think it was on that lamp.”
+The Mouse stopped.
+Oh, Dennis. Of all the words.
+“A what?”
+“A cat.”
+“A WHAT?”
+“A cat! Like, a big one. He kind of talks to me.”
+The Rabbit pulled the lid of the pizza box over its own face.
+@rage
+^BOSS FIGHT: THE MOUSE|It lost everyone it had to a cat. It has had years to practice.
+!{"enemy":{"n":"The Mouse · Lv 3","hp":80,"max":80}}
+“A CAT,” said the Mouse. Its red eyes opened all the way. “He TALKS to you. You are FRIENDS with the CAT.”
+“I don't even know the cat!”
+For once, this was true, and it did him no good at all.
+“He ate my sisters,” said the Mouse, in a small voice, and for one moment it was only an old animal with wet whiskers. “All eleven. He sang while he did it.”
+It was a duet, actually. Never mind.
+“Oh,” said Dennis. “Oh, man. I'm sorry.”
+“You will be,” said the Mouse.
+@bite
+!{"hp":72}
+It lunged. Its front teeth were as long as his forearm and the color of old piano keys, and they closed on his left shoulder.
+HEALTH: 72 of 110.
+Dennis made a noise he had previously only made at the dentist. It lifted him half out of the water and shook him. His gloves held on to the door without being asked, which is the first nice thing that had happened to him all night.
+The door came up with them. The Rabbit began to slide.
+@punch
+!{"enemy":{"n":"The Mouse · Lv 3","hp":68,"max":80}}
+Dennis let go with one hand and punched it in the nose with all four points of his Muscle.
+It was not a good punch. It did count.
+“Ow,” said the Mouse, sounding more offended than hurt. It opened its mouth to say so, and Dennis dropped out of it, and grabbed the door before it could leave without him.
+“Okay,” he panted. “Okay. We're even. You bit me, I popped you. Even.”
+“We are not remotely even,” said the Mouse, and sank.
+@under
+!{"hunger":6}
+The water went flat.
+Nothing moved. A chandelier dripped. The portrait of the woman in red drifted back into view and seemed to be settling in to enjoy herself.
+Dennis hung on the door and turned his head one way, then the other. Below him something large and dark went by, much faster than a crying animal has any business moving.
+“Kick,” said the Rabbit.
+“I am kicking.”
+“Kick as though you meant it.”
+He pulled his legs up as far as his knees allowed, which was not far. Speed 2.
+@tail
+!{"hp":34}
+The tail came out of the sea like a wet fire hose and caught him across the ribs.
+HEALTH: 34 of 110.
+He flew. He skipped once on the water like a bad stone. He came up with no air in him at all, twenty feet from the door, watching the Rabbit spin slowly away on it with its ears flat.
+The Mouse surfaced between them. It did not look at the Rabbit. This was a fair fight, by its lights. It only wanted the friend of the cat.
+@jam2
+The Mouse was not finished. It came on again, not around the wreckage but through it.
+Dennis scrambled back toward the door with half a chandelier in his hair, got one glove on the edge and felt the whole world yanked from under him as the Mouse took his sneaker in its teeth.
+“Take the shoe!” he yelled. “Take it! It's a bad shoe!”
+!{"hp":13}
+It took the shoe, and a fair amount of what was in it.
+HEALTH: 13 of 110.
+@fading
+He nearly lost the door. His fingers slid, good gloves and all. The edges of the world went gray and soft, and somewhere in the gray was the thought that it would be restful to let go.
+Just open the hand. Sink a while. The water was warm. There would be no Gary in it, and no letter from the dentist, and no alarm at nine.
+Nobody would know. Nobody was waiting. He had done the math on that one many times, usually on Sundays.
+His fingers opened, one, then two.
+Then the Rabbit slid off the far side of the door.
+## Pizza toss
+@rescue
+It made no sound. It simply went, a white shape going down into green water with its watch chain trailing no longer, because he had the watch.
+The hand that had been letting go was already moving.
+Dennis caught the Rabbit by one ear. The good one.
+He hauled it back up onto the wood, which took both arms and every bit of thirteen points of health, and left him nothing at all to defend himself with. He knew that. You could see him know it.
+“Leave him alone,” said Dennis, without turning round. “He's had a day.”
+@looming
+The Mouse rose over them both. All the way up. I had not known there was so much of it. It blotted out two chandeliers, streaming, and its shadow covered the door from end to end.
+“Say you are not his friend,” said the Mouse. “Say it, and I shall only maim you.”
+It was a generous offer. I would have taken it. I would have said worse than that, and about closer friends.
+Dennis considered the cat. The cat who talked in his head, and made up achievements, and had not lifted one paw to help.
+“I don't know what he is,” he said. “I'm not saying stuff to get out of it.”
+I did not care for how that made me feel. Let us move on.
+@jaws
+It came down jaws first.
+That was the end of him. I want to be honest with you. I had already begun to think about who I might try next. There was a promising school crossing guard in Toledo.
+The jaws shut.
+There was a long, wet, muffled pause.
+@sigh
+^NEW SKILL: SIR, I JUST DELIVER IT|Once a day, survive a killing blow by being too tired to care.
+!{"hp":1,"skills":["Sir, I Just Deliver It",null]}
+NEW SKILL: SIR, I JUST DELIVER IT.
+HEALTH: 1 of 110.
+Dennis, inside a giant rodent up to the armpits, sighed.
+It was an enormous sigh. It came up from somewhere below the knees. It was the sigh of a man being asked to sign for a package that is not his, at the end of a fourteen-hour day, by someone who has already started shouting.
+“Sir,” he said, to the roof of the Mouse's mouth, “I just deliver it.”
+@letgo
+The Mouse's teeth stopped.
+“I don't make the pizza. I don't set the price. I didn't eat your sisters. I'm real sorry somebody did. I just get sent places.”
+It opened its mouth. I think it was embarrassed. It is hard to finish killing somebody who is that unimpressed.
+It spat him back onto the door and hovered there, working its jaw, looking for the rage it had a moment ago and finding only about half of it.
+Half was still plenty. The red came back into its eyes.
+@lid
+^NEW SKILL: PIZZA TOSS|A thrown disc. You have done this before, on bad nights.
+!{"skills":["Sir, I Just Deliver It","Pizza Toss"],"bag":["1 pizza, no lid","The Rabbit's spare gloves","White folding fan","3 tart coins"]}
+Dennis's hand found the pizza box. He had carried it through a car crash, a fall, a glove riot and a flood for no reason a sensible person could name.
+He ripped off the lid.
+NEW SKILL: PIZZA TOSS.
+Thirty minutes or free. Four years of porches, steps, dogs, and men in towels. There was one summer when a customer on Canal Road would not come down, and Dennis learned to put a flat thing exactly on a second-floor balcony.
+You learn what your wrist can do.
+@toss
+He waited. That was the clever part. He waited until it opened wide to tell him what it thought of him, and drew a breath, and lifted its chin.
+His arm came across his body. The cardboard left his fingers humming and threw a blue light off its edges that cardboard should not have.
+It skipped once off the crest of a wave.
+It rose.
+“Item,” said the Mouse, “fifty-thr...”
+@hit
+!{"enemy":{"n":"The Mouse · Lv 3","hp":0,"max":80}}
+He put it between the eyes.
+The Mouse went over backward with a slap that rang every chandelier in the hall. A wave stood up, looked around and came down on everybody.
+When it cleared, the Mouse was floating on its back with its paws up, crying quietly, and showed no wish to continue.
+CRITICAL HIT. Delivered on time.
+## Hungry
+@beaten
+The watch opened by itself. It came right up out of his shirt on its chain, lid wide, gears chewing, and strained toward the Mouse like a dog at the end of a leash.
+FEED THE WATCH? +300 XP. Hunger will be satisfied.
+Three hundred. That is levels, plural. That is days on the clock. All he had to do was nothing.
+“Do it,” said the Rabbit softly. “I would. I did, mostly.”
+The Mouse looked at the watch, and knew what it was, and did not try to swim away. It only closed its eyes and began, under its breath, to say the names of its sisters.
+@refuse
+Dennis caught the watch in his fist and snapped the lid shut on the fourth name.
+It bit him. He held on.
+“No.”
+“You've seven days,” said the Rabbit.
+“Then I've got seven days.”
+He nudged a floating armchair over with his foot until the Mouse could get its chin and one arm up onto it.
+“You good?”
+“No,” said the Mouse.
+“Yeah,” said Dennis. “Me neither.”
+@victory
+!{"enemy":null,"xp":140,"hunger":10}
+VICTORY. +100 XP. You do not have to kill it to beat it. The Watch disagrees.
+^LEVEL UP! LEVEL 2|3 points to place. Health restored.
+!{"lv":2,"next":300,"hp":110}
+LEVEL UP. You are now Level 2. Health restored. You have 3 points.
+The bite closed. The ribs popped back. Something happened in his foot that he chose not to watch. Light ran up him from the soles, or one sole and one sock.
+“Oh,” said Dennis. “Oh, that's nice. That's real nice. Is it always like that?”
+Every time. It is how they get you.
+@points
+Two buttons hung in the air, glowing. Dennis poked at them with a dripping finger.
+He put one into Muscle, because of the punch, and one into Grit, because of everything else. He did not put one into Speed, saying that he knew his limits.
+!{"stats":[5,2,12,1],"max":120,"hp":120}
+^THE CAT HELPED|+1 Nonsense. You did not ask for it.
+The third point moved on its own.
+MUSCLE: 5. SPEED: 2. GRIT: 12. NONSENSE: 1. HEALTH: 120.
+“Hey!” said Dennis. “Who did that?”
+You're welcome.
+“Don't let it do you a favor,” said the Rabbit, to no one, and shut its eye.
+@tin
+The Mouse, still draped on the armchair, reached down into its own cheek and brought up a small, dented tin.
+“Winner's,” it said thickly. “Those are the rules. I don't write them either.”
+ACHIEVEMENT UNLOCKED: GOOD TIPPER. You showed mercy and got paid for it. Do not get used to this.
+Dennis pried the tin open. It was larger inside. The kazoo went off again.
+@loot2
+!{"bag":["1 pizza, no lid","The Rabbit's spare gloves","White folding fan","5 tart coins","Mouse whisker","A Very Dry History"]}
+LOOT: One Mouse whisker. Four feet long and springy. Could be a whip. Could be a clothesline.
+LOOT: A Very Dry History, pocket edition. Read aloud to dry anything, including a conversation.
+LOOT: 2 tart coins, slightly chewed.
+“The book was my mother's,” said the Mouse.
+Dennis held it back out at once.
+The Mouse looked at it for a long time, and then pushed his hand away. “Somebody ought to get past item six,” it said, and turned over in the water, and would not look at him again.
+@shore
+!{"hunger":15}
+They paddled on with what was left of the box. Behind them the crying started up again, but quieter.
+The watch growled. It did not let up this time.
+HUNGER: 15. You did not feed me.
+“Later,” Dennis told his shirt.
+Far ahead, the sea ran out onto a gray beach. A crowd of soaked animals stood there, a lizard with a tool belt, two crabs, a duck with a black eye, and in front of them all a Dodo held a whistle.
+@dodo
+“Everybody runs!” the Dodo called across the water. “Round and round! Last one gets eaten!”
+“Eaten by who?” shouted Dennis.
+The Dodo pointed the whistle at his chest, where the watch was.
+Every animal on the beach turned to look at him. The duck took a step back. The lizard said a word that I will not repeat.
+Dennis looked at the Rabbit. Then he looked at his knees.
+END OF CHAPTER TWO. Next: A Caucus Race to the Death.

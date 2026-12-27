@@ -1,0 +1,11 @@
+import base64,json
+from book import load
+def f(p,fam,w): return "@font-face{font-family:%s;font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format('woff2')}"%(fam,w,base64.b64encode(open(p,'rb').read()).decode())
+A='node_modules/@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-%d-normal.woff2'
+P='node_modules/@fontsource/pixelify-sans/files/pixelify-sans-latin-%d-normal.woff2'
+css=''.join(f(A%w,'Atkinson',w)+f(P%w,'Pixelify',w) for w in (400,700))
+h=open('shell.html').read().replace('/*FONTS*/',css)
+story=''.join('const %s=%s;\n'%(n,json.dumps(load(f),ensure_ascii=False)) for n,f in (('STORY','ch1.txt'),('STORY2','ch2.txt'),('STORY3','ch3.txt'),('STORY4','ch4.txt'),('STORY5','ch5.txt'),('STORY6','ch6.txt'),('STORY7','ch7.txt'),('STORY8','ch8.txt'),('STORY9','ch9.txt'),('STORY10','ch10.txt'),('STORY11','ch11.txt'),('STORY12','ch12.txt'),('STORY13','ch13.txt'),('STORY14','ch14.txt'),('STORY15','ch15.txt'),('STORY16','ch16.txt'),('STORY17','ch17.txt'),('STORY18','ch18.txt'),('STORY19','ch19.txt'),('STORY20','ch20.txt'),('STORY21','ch21.txt'),('STORY22','ch22.txt'),('STORY23','ch23.txt'),('STORY24','ch24.txt'),('STORY25','ch25.txt'),('STORY26','ch26.txt'),('STORY27','ch27.txt'),('STORY28','ch28.txt'),('STORY29','ch29.txt'),('STORY30','ch30.txt')))
+h=h.replace('/*STORY*/',story)
+for k,v in (('ART','art.js'),('SCENES','scenes.js'),('CH2','ch2.js'),('SHOTS','shots.js'),('SHOTS3','shots3.js'),('SHOTS4','shots4.js'),('SHOTS5','shots5.js'),('SHOTS6','shots6.js'),('SHOTS7','shots7.js'),('SHOTS8','shots8.js'),('SHOTS9','shots9.js'),('SHOTS10','shots10.js'),('SHOTS11','shots11.js'),('SHOTS12','shots12.js'),('SHOTS13','shots13.js'),('SHOTS14','shots14.js'),('SHOTS15','shots15.js'),('SHOTS16','shots16.js'),('SHOTS17','shots17.js'),('SHOTS18','shots18.js'),('SHOTS19','shots19.js'),('SHOTS20','shots20.js'),('SHOTS21','shots21.js'),('SHOTS22','shots22.js'),('SHOTS23','shots23.js'),('SHOTS24','shots24.js'),('SHOTS25','shots25.js'),('SHOTS26','shots26.js'),('SHOTS27','shots27.js'),('SHOTS28','shots28.js'),('SHOTS29','shots29.js'),('SHOTS30','shots30.js'),('BOOK','book.js'),('MAIN','main.js')): h=h.replace('/*%s*/'%k,(open('rooms.js').read()+'\n' if k=='BOOK' else '')+open(v).read()+('\n'+open('anim.js').read() if k=='MAIN' else ''))
+open('index.html','w').write(h)

@@ -1,0 +1,269 @@
+## Construction
+
+@dawn11
+Act Two began with a wheelbarrow of bricks.
+I mention this because people expect a second act to open on something grand. It opened on Dennis, in diamond knee guards and a tea cosy, standing in the yard at sunup with a list written on the back of a wanted poster.
+The list said: WALLS. GATE. SOUP. SOCKS.
+
+@home11
+First he saw the Diamonds off. They limped away up the road in single file, sharing what was left of their dignity.
+All but the Two. The Two of Diamonds hung about by the arch, turning its helmet round, which it no longer had, so that it was really just turning its hands round.
+“Is there soup?” said the Two.
+“There's soup. There's also a shovel.”
+The Two considered this, and took the shovel.
+
+@hinges11
+“Right,” said Dennis. “Gate. Gimme the hinges.”
+Bill looked at him for a long while.
+“You fed 'em to the Hole, guv.”
+Dennis opened his mouth. He shut it. He looked down at his own chest, where the hinges presumably were.
+“Well, make new ones.”
+“Out of what?”
+Dennis unbuckled the biggest plate from his back and held it out.
+
+@wall11
+Bill has a method with walls. It is quick.
+He lays a row of bricks, stands back to admire it, packs the gap underneath with something from a paper twist, and says that it will settle the foundations.
+^BUILD|Curtain wall, east side. Contractor: one lizard.
+
+@boom11
+The foundations did not settle. They left.
+Bill went up in an elegant arc, waving, and came down in the soup kettle.
+“That's one,” said Dennis, who had started a second list.
+
+@boom11b
+The second attempt stood for almost a quarter of an hour. Then the rose tree leaned on it to see what it was, and Bill, who had packed this one too, out of habit, went up again.
+“No more packing.”
+“It's how it's done!”
+“It's how you're done. Mortar. Like people.”
+
+@mortar11
+So Dennis mixed it himself, in the Duchess's old bathtub, with a garden hoe.
+He was good at it. That surprised everyone but him. He did not hurry, and he did not splash, and he checked each course with a string and a comfit hung from the end.
+By noon there was a wall. It was not a handsome wall, but the stag beetle walked along the top of it with all forty children and it did not so much as sway.
+
+@rota11
+While it set, he held what he would not call a meeting.
+“Gardeners on the gate, turn about. Beetles on the walls. Rose tree stays where it's at, it ain't like I can stop it. Kid sleeps.”
+“And the pig?” said the Five.
+“The pig's in charge of the pig.”
+“What's our pay?” said the Two, who had been in an army.
+Dennis thought about it. “Soup, twice. A day off when you want one. Nobody hits you.”
+The Two asked him to repeat the last part.
+He repeated it. The Two took off the helmet it did not have, again, and held it.
+“The Ace used to hit us,” it said, “for morale.”
+“Yeah, well. I had a manager like that. He used a clipboard.” Dennis banged the string tight along the next course. “Nobody hits you. Write it on the gate, soon as we got one.”
+The Seven wrote it on a brick, to be going on with, and set the brick where the Two would pass it.
+
+## Knee surgery
+
+@kneel11
+The trouble came when he tried to get up.
+He had knelt to point the bottom course. He put one hand on the wall and said, “Okay,” and did not rise. He said it again. He stayed where he was for so long that the Dormouse came out, asleep, and sat on him.
+^STATUS: KNEES|They have been sending letters for years.
+
+@gears11
+The Rabbit watched this from an upturned crate.
+When the Dormouse had been removed, it got down, turned out its waistcoat pocket, and laid on the flagstones every gear it had coughed up since the night he hit it. There were more than a few. There were many more than I had supposed.
+“Bill,” said the Rabbit, “can you fit these to a man?”
+
+@no11
+“No,” said Dennis. “Uh-uh. Those are yours.”
+“They have been mine. They are not going back in.”
+“What if you need 'em?”
+The Rabbit took off its spectacles and polished them, taking pains over it.
+“Mr. Pike,” it said, “I have carried you nowhere. You have carried me. Let me do one thing about the legs.”
+
+@op11
+The operation took place on the kitchen table.
+Bill had a screwdriver, a spoon, and the oyster knife. The Five held the lamp. The Seven, who cannot bear that sort of thing, held it edge on. For anesthetic there was a sugar lump.
+“Will it hurt?” said Dennis.
+“Oh, shocking,” said Bill cheerfully, and began.
+
+@scream11
+It hurt shockingly.
+I will not set down what he said. The Dormouse sat up, both eyes wide, learned three new words, and lay down again.
+!{"hp":196,"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x1","Silver whistle","Knee guards","Herald's satchel"]}
+HEALTH: 196 of 270. Lost in surgery.
+
+@stand11
+Then he stood up.
+He simply stood. No hand on anything. No “okay.” He stood there with the little brass wheels ticking softly on either side of each knee, and his face did something I had not seen it do before.
+He bent. He stood. He bent and stood again. He did it eleven times, and on the twelfth he jumped, and hit his head on a saucepan, and laughed until he had to sit down.
+
+@jog11
+^NEW: CLOCKWORK KNEES|Speed +2. The first time Speed has ever moved.
+!{"stats":[19,4,27,15]}
+STATS: Muscle 19, Speed 4, Grit 27, Nonsense 15.
+He ran once round the yard. The pig ran with him, and lost.
+Then he ran round it again, for no purpose whatever. I want to be exact about this. A man of forty-four, who parks across two spaces to save himself nine steps, ran round a yard twice because it was there.
+The Rabbit watched him go by and go by. It had one paw on its empty pocket.
+“Worth it,” it said, to nobody, and shut its eyes.
+
+@spar11
+He wanted to try the knees on something that would fight back.
+The Dormouse obliged, asleep, from the top of a barrel. She swung for the left kneecap. It was not there. She swung for the right, and it had gone two squares forward and one to the side, and was giggling.
+“Five more minutes,” she said crossly.
+“You gotta be quicker than that,” said Dennis, and she caught him on the elbow.
+
+## Lunch
+
+@cart11
+At noon something came squeaking up the road with no one pushing it.
+It was a lunch trolley. It had three shelves, a white cloth, one bad wheel, and on top a row of silver covers, each about as big as a man's head. It stopped at the new gate and rang a little bell.
+On the cloth was a card. WITH LOVE, M.
+
+@smell11
+One cover lifted by itself.
+I cannot fairly describe the smell. It was whatever you were given the last time somebody was glad you were home. It was different for every person in the yard, and every person in the yard took a step toward it.
+
+@seven11
+The Seven got there first.
+It picked up a bun. Before it had the bun to where its mouth would be, the white cloth came round it like a hand, and the trolley's lowest shelf opened, and the Seven was drawn neatly in among the dirty plates.
+“Help,” said the Seven, faintly, with its mouth full.
+
+@boss11
+^BOSS FIGHT: THE LUNCH TROLLEY|Do not eat anything. It means well. That is the problem.
+!{"enemy":{"n":"Lunch Trolley · Lv 18","hp":1300,"max":1300}}
+“Nobody eat nothing!” Dennis yelled. “Hold your noses!”
+The trolley rang its bell again, politely, and fired a bread roll into the Five's stomach.
+
+@rabbit11
+“Sir,” called the Rabbit from the arch. It had not got up. “A thing sent with love is not beaten by hitting it politely.”
+“So I hit it rude.”
+“You hit it with everything at once.”
+
+@rolls11
+Then it opened up.
+Rolls came like cannonballs. A tureen swung out on a brass arm and laid down a barrage of hot barley. A rank of forks stood up off the second shelf and began to march.
+Last week he would have taken every bit of it in the chest.
+
+@dodge11
+He went left. Right. Under.
+The clockwork purred. He slid beneath the barley on both knees, on purpose, for the first time in perhaps fifteen years, and came up shouting from sheer pleasure.
+!{"enemy":{"n":"Lunch Trolley · Lv 18","hp":1080,"max":1300}}
+“Did you see that? Cat! Did you see that?”
+I saw it. It was silly, and I have thought of it often since.
+
+@gravy11
+Then the gravy boat got him.
+It came in low from behind, where no knees can help you, and poured. He went down in it, and the cloth came for him, smelling of Sunday.
+!{"hp":118}
+HEALTH: 118 of 270.
+
+@tempt11
+He lay with his face an inch from a plate of something with onions.
+His hand moved. I watched it go. He had not eaten anything but his own soup in days, and this was so plainly made for him, by somebody who had taken trouble.
+“Sweetie,” said the trolley, in a small voice from under the lid.
+
+@snore11
+“That's her,” said a voice at his ear.
+The Dormouse was lying in the gravy beside him with her eyes shut tight. She took hold of his wrist in both paws, and held it, and snored.
+He could have shaken her off with one finger. He did not try.
+“Yeah,” said Dennis after a moment. “I hear it. Thanks, kid.”
+
+## First fusion
+
+@hands11
+He got up with the lid in one hand and the pepper in the other.
+He had only two hands, and both skills wanted them. He had been swapping all fight and dropping things. Now he did not trouble to swap. He ground the pepper straight into the dish of the lid, gravy and all.
+The watch got interested.
+
+@fuse11
+^SKILL FUSION|Pizza Toss + Pepper Cloud. Somebody is cooking.
+It did not ask. There was a smell of hot brass, and both skills came up in front of his eyes, and ran at one another, and stuck.
+^NEW SKILL: EXTRA SPICY DELIVERY|It comes back. They don't.
+!{"skills":["Sir, I Just Deliver It","Extra Spicy Delivery",""]}
+SKILL FUSED. One slot free.
+
+@throw11
+He drew the lid back past his ear.
+It was smoking. A red ring ran round the rim, and the pepper poured off it like the tail of something. He took two steps forward and one to the side, on knees that did exactly what they were told, and let go.
+
+@hit11
+It went through the tureen.
+It went through the forks, and round the gatepost, and back through the other side of the tureen, leaving behind it a solid bank of pepper in the shape of its own path. The trolley tried to sneeze. It had nothing to sneeze with and did it anyway.
+!{"enemy":{"n":"Lunch Trolley · Lv 18","hp":430,"max":1300}}
+EXTRA SPICY DELIVERY. -650.
+
+@team11
+Every dish was off balance, and his people did not need telling.
+The Five jammed his rake in the bad wheel. The Two of Diamonds, who had known Dennis for one morning, got under the bottom shelf with the shovel and heaved. Bill reached for a paper twist, saw Dennis's face, and threw a brick instead.
+
+@tip11
+Over it went.
+Dennis caught the lid on its way home, turned with it, and brought it down flat on the little brass bell.
+!{"enemy":null}
+PIZZA TOSS. -430.
+The bell said ting. The trolley lay on its back with its three wheels going round.
+
+@out11
+He dragged the Seven out by both corners.
+It was greasy and happy and could not remember what it had been sorry about. That last part worried me. I looked at Dennis, and saw that it worried him too.
+“What's your number,” said Dennis.
+The Seven had to look.
+
+@level11a
+^LEVEL UP! LEVEL 17|3 points. Health restored.
+!{"lv":17,"xp":13600,"next":15300,"hp":280,"max":280}
+The second came along behind it, with the last of the wheels.
+^LEVEL UP! LEVEL 18|3 more. Two of them in the legs, says the management.
+!{"lv":18,"xp":15300,"next":17100,"hp":290,"max":290}
+
+@points11a
+He put them in, thought about it, and put them in.
+!{"stats":[21,6,27,17]}
+STATS: Muscle 21, Speed 6, Grit 27, Nonsense 17.
+
+@loot11
+LOOT: One brass trolley bell. One silver dish cover. A good stout trolley, three wheels, lightly peppered.
+The bell he gave to the Dormouse, who rang it in her sleep until he took it back. The trolley he stood right side up by the gate, for hauling bricks.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x1","Silver whistle","Knee guards","Herald's satchel","Brass bell","Dish cover"]}
+
+@seven11b
+They sat the Seven on a crate and gave it questions.
+It knew soup, and roses, and that it was fond of the man in the tea cosy. It did not know why it had been standing edge on for most of a week. It did not remember saying anything about a hot meal.
+“Sounds nice for him,” said the Five.
+“Yeah,” said Dennis slowly. “Sounds real nice. That's how she gets you.”
+He chalked a new rule on the gatepost, and made every one of them read it aloud. NOBODY EATS NOTHING FROM NOBODY ELSE.
+Then, because they were hungry, he went and made soup.
+
+## Night
+
+@midnight11
+Midnight found them still at work on the gate.
+!{"days":11,"hunger":65}
+COUNTDOWN: 11 DAYS. HUNGER: 65.
+He fed the watch the food. Every dish of it, covers and all, without looking at any of it, and breathing through the tea cosy.
+!{"hunger":45}
+HUNGER: 45.
+
+@card11
+When the last plate had gone he found the card, WITH LOVE, M., stuck to his shoe.
+He did not feed it to the Hole. He stood holding it.
+“What'd you do with the other one,” he said to the Rabbit. “The Queen one.”
+“It is in the tea caddy,” said the Rabbit, “with the lid on, and a stone on the lid.”
+Dennis put this one in with it.
+
+@hang11
+He hung the gate by lantern light, on hinges that had lately been his back.
+He had to do the top one three times. The Two held the lantern and offered opinions, which was new, for a soldier, and Dennis took one of them, which was newer. The pig sat in the gap where the gate was going and would not move until she was given the end of a carrot.
+Nobody mentioned hunger. All of us watched his shirt.
+It swung. It latched. He shut it and tried it and shut it again, and then he stood inside it with his arms folded, looking pleased and trying not to.
+The Rabbit did not come to see. It was asleep on the crate, breathing unevenly, with its waistcoat pocket turned out and empty.
+
+@cat11
+I had the top of the wall to myself, until he came and leaned on it.
+“You seen her cook?” said Dennis.
+“Yes.”
+“Is it as good as it smells?”
+“Better,” I said, because it is.
+He was quiet. He picked at the mortar with his thumbnail. “I got another question for you. About a road.”
+“I will not lie to you,” I said. “Would you like to ask it tonight?”
+He looked through the arch at the crate where the Rabbit was sleeping, and he looked a long time.
+“Not tonight,” said Dennis. “I got a gate to shut.”
+
+@flyer11
+In the morning there was a card under the new door. It was not a red one. It was cream, with a torn edge, and the writing wandered up hill.
+YOU ARE HEREBY NOT INVITED, it said, to a small tea. Come at six. It is always six. Bring a memory.
+END OF CHAPTER ELEVEN. Next: It's Always Six O'Clock.

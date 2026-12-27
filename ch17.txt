@@ -1,0 +1,303 @@
+## Lunch
+
+@field17
+The bell led them inland.
+It rang once every hundred steps, flat and hard, and there was never any use asking which way it came from. It came from lunch. Dennis walked with the Rabbit on his shoulders and the smell of the sea going stale behind him.
+Where the dunes gave out there was a field, and in the field was a school.
+
+@school17
+It was a low brick school with a flagpole and no flag. It had one wing, one door, and a great many windows with paper snowflakes in them, though the grass was green and the day was warm.
+“Do not go in,” said the Rabbit.
+“You know this place?”
+The Rabbit took a long while to polish its spectacles. “I had a delivery here,” it said.
+
+@door17
+I should like it noted that I advised against it also.
+I advised from the top of the flagpole, and I advised well. Dennis looked up at me with one eye shut.
+“You never advise nothin',” he said. “You just watch.”
+“Today I advise.”
+He considered this for longer than I liked, and then he pushed the door.
+
+@hall17
+The hall smelled of floor wax and canned corn.
+There were small coats on small hooks. There were drawings taped up, of houses, of dogs, of a woman in a hairnet with a very large smile and arms that came out of her ears. Under every woman someone had printed the same word, in letters that leaned on one another.
+MAUD.
+
+@cafeteria17
+The lunch room was full.
+Long tables, little benches, and a hundred children making the noise of three hundred. Not one of them looked up. A boy ran straight through Dennis's knees and out the other side.
+^YOU HAVE ENTERED A MEMORY|It is not yours. Please do not put your feet on it.
+
+@maud17
+Behind the steam table stood a stout woman in a white apron.
+She had red hands and a net over her hair and a pencil stub behind one ear. She was not yet forty. She had no crown of any kind. She was cutting a square of yellow cake into two smaller squares so that a thin girl could have one of them and nobody would call it seconds.
+
+@seconds17
+“There's no seconds,” said a man in a brown suit at the end of the counter. He had a clipboard. “Maud. We've been over this.”
+“Then it's not seconds,” said Maud. “It's a first that got lost.”
+Dennis made a noise. I looked, and he was nodding. He had not meant to.
+
+@line17
+He got in the line.
+I do not know why. He is a large man with a rabbit on him, and he stood behind a child of six and waited his turn, and when his turn came he held out his hands for a tray.
+She gave him one.
+
+@sees17
+Nobody else in that room could see him. She looked straight into his face.
+“Look at you,” said Maud. “Look how thin.”
+His fingers tightened on the tray until it creaked. He had heard those words out of a playing card, in a voice like a warm kitchen. It was the same voice. It was only tired.
+
+## Under the floor
+
+@rumble17
+Then the milk began to shake.
+Every little carton walked to the edge of its table. The serving spoons rang in the steam pans. Something very large turned over underneath the building, and groaned, and the groan was in the pit of the stomach and not in the ears.
+“Not at lunch,” said Maud. “Not again at lunch.”
+
+@floor17
+The floor came up between the second table and the third.
+It was a mouth. It was made of the undersides of things, of gum and trays and lost mittens, and it had a great many teeth that had been forks. It did not roar. It said, in a small polite voice, “I haven't had anything.”
+!{"enemy":{"n":"The First Appetite · Lv 32","hp":800,"max":800}}
+^BOSS FIGHT: THE FIRST APPETITE|It was hungry before there was a watch to put it in.
+
+@kids17
+The man with the clipboard was out the window before the sentence ended.
+Maud was not. She had her ladle up and her feet apart, and behind her a hundred children were climbing on the tables, holding one another by the sweaters.
+Dennis put the Rabbit down on the cash box. “Stay,” he said, and took out his own ladle.
+
+@twoladles17
+They did not discuss it.
+She took the left and he took the right. A tongue like a wet runner carpet came up between them, and two ladles met it from two sides, and it went back down much faster than it came.
+!{"enemy":{"n":"The First Appetite · Lv 32","hp":710,"max":800}}
+“You've done this,” said Maud, without looking.
+“Couple times.”
+
+@spicy17
+Extra Spicy Delivery rolled down its throat in a brown cloud.
+It swallowed the cloud. It thought about the cloud. Then it sneezed, and every fork in its head came out at once, pointing the wrong way, and most of them found him.
+!{"hp":300,"enemy":{"n":"The First Appetite · Lv 32","hp":620,"max":800}}
+HEALTH: 300 of 410. Some of those were salad forks.
+
+@tray17
+The next volley he took on the tray.
+It was a brown school tray with compartments, and it had survived thirty years of children, and nothing with teeth was going to worry it. Forks stood in the corn section and quivered.
+He decided on the spot that he was keeping it.
+
+@grab17
+Then the tongue found the thin girl.
+It took her by the ankle, off the end of the bench. She did not scream. She held up her cake, out of its reach, as if that were the thing it wanted.
+
+@tea17
+“Take five!”
+The tongue stopped. The forks stopped in the air. Maud stopped with her mouth open.
+He crossed the room on the diagonal, table to bench to table, over all those frozen heads without touching one, and he unwound the tongue from the small ankle with both hands, the way you take a leash off a table leg.
+
+@swing17
+He set her down behind the steam table and time came back angry.
+The tongue had nothing in it. The mouth noticed. It came up out of the floor to the hinges and took him from the knees to the ribs and shook him like a rug.
+!{"hp":140}
+HEALTH: 140 of 410.
+
+@sugar17
+He got a sugar lump into his cheek while still in its teeth.
+It was not dignified. Very little that saves a man is.
+!{"hp":220,"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x1","Silver whistle","Knee guards","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat"]}
+HEALTH: 220 of 410. One sugar lump left.
+
+@wrong17
+“Lady,” said Dennis, to the mouth, “you're at the wrong house.”
+It paused. It turned itself about under the linoleum with a great grinding, looking for the right one, and in doing so it showed all of them its soft back.
+!{"enemy":{"n":"The First Appetite · Lv 32","hp":360,"max":800}}
+Maud did not waste it. Neither did he.
+
+@beat17
+They beat it the way you beat a rug, turn and turn about.
+She counted out loud. She had a counting voice that had got five hundred children onto buses. One, and his ladle. Two, and hers. On forty he found that he was laughing.
+!{"enemy":{"n":"The First Appetite · Lv 32","hp":40,"max":800}}
+
+@wontdie17
+At forty hit points it would not go any lower.
+He hit it. She hit it. The number sat there. It drew its torn lips back over the hole in the floor and said, in the same small polite voice as before, “I still haven't had anything.”
+“It don't die,” said Dennis.
+“No,” said Maud. “It waits till tomorrow.”
+
+## What she did
+
+@rabbit17
+The side door opened and somebody hurried in, very late.
+He was white and sleek, with a red waistcoat that had no stains on it and ears that stood straight up. He carried a small velvet box. He looked at the clock and said, “Oh dear, oh dear.”
+On the cash box, the other Rabbit shut its eyes.
+
+@watchbox17
+The young Rabbit opened the box on the counter.
+Inside was a gold watch with a chain. Dennis put his hand over his own chest.
+“It will take anything you give it,” said the young Rabbit, very fast. “It will keep it, and it will not give it back. I am to tell you there is a price. I am to tell you I am rather pressed.”
+
+@clock17
+On the wall over the door there was a school clock.
+Above the clock there was nothing at all.
+Then there was a little less nothing, curved, with teeth in it.
+I did not know that I would be there. That is, I knew. I had arranged not to think of it.
+
+@grin17
+“Is it true?” said Maud. She did not ask the Rabbit. She lifted her eyes to the clock. “It'll keep them safe?”
+“It will keep them safe,” said the grin.
+It was my voice. It was a little higher and very much more pleased with itself.
+Dennis did not turn round to look at me. He did not need to.
+
+@feeds17
+She put the chain over her hairnet.
+She walked up to the mouth in the floor with the watch open in her red hand, and it looked at the watch, and the watch looked at it. One of them was bigger on the inside.
+It took about four seconds.
+!{"enemy":null}
+The floor closed. It was only linoleum, with a scratch.
+
+@cheer17
+The children cheered.
+They hung on her apron. The thin girl gave her the cake, what was left of it, rather squashed, and Maud ate it standing up, last of anybody, with her eyes full.
+Dennis was crying also. He would like that left out.
+
+@next17
+The bell rang. The light changed. It was another lunch.
+The watch on her chest was ticking very fast. There was no mouth in the floor. There was only the watch, and the watch had had one good meal and knew now what a meal was.
+It found a dog with teeth in the parking lot. She fed it that.
+
+@suit17
+The bell rang.
+The man in the brown suit came back with his clipboard. He said there were no seconds. He said it very loudly, close to her face, while the watch was ringing.
+The bell rang. There was no man. There was a clipboard.
+
+@weekly17
+The bell rang, and rang, and rang.
+She stood longer at the counter every time. The paper snowflakes yellowed. The benches emptied from the far end. By the time she put on the crown she was telling an empty room that it was all for the children, and she was crying, and she meant it.
+The thin girl's tray sat on the end table with nobody at it.
+
+## Sweetie
+
+@dark17
+Then the lights went down to one bulb over the steam table.
+She was still standing there. She was old now, and very broad, and the crown had sunk into the hairnet. This was no memory. She saw him, and she saw the Rabbit, and she wiped her hands on her front.
+“Sweetie,” said the Queen. “You cancelled lunch.”
+
+@claim17
+“But I'm not cross. How could I be cross? I was there when you were ten.”
+He stopped breathing.
+“Chocolate, with white icing. Your mama burned the first one and cried. You said burnt was your favorite, so she'd stop.” She smiled. “I had the first slice. I said, what a good boy.”
+
+@ache17
+He did not know if it was true.
+That was what he had sold. He stood in the place where it used to be and felt about, and there was nothing there to hold hers up against. It was a lovely story. He wanted it very badly. I watched him want it.
+
+@tray_back17
+He looked down, because he could not look at her.
+On the counter were two trays. Without attending to it, while she talked, his hands had been at work. He had broken the last roll from the line in two. He had given the Rabbit the bigger half, and put his own by, untouched, for after.
+
+@lie17
+He looked at that for a long time.
+Somebody had taught him to do it. He could not have told you who. But whoever it was had done it in front of him, every day, until it got down into his hands where no hatter could reach.
+“You ain't had the first slice,” said Dennis.
+“I beg your pardon?”
+“Wherever she was, whoever she was. She ate last.”
+
+@smile17
+The Queen's smile stayed exactly where it was.
+Everything else left it.
+“Well,” she said, “you'll be hungry soon enough.” She reached up, and took hold of the bell on the wall, and rang it with her own hand.
+!{"hunger":100}
+HUNGER: 100.
+
+## Seconds
+
+@opens17
+He did not get to choose whether it opened.
+It opened in the floor, where the scratch was. The tables slid into it and came to nothing, like steam. It chewed and got no good of them. They were only remembered.
+The Rabbit was not remembered. The Rabbit was sitting on the cash box, and the cash box was sliding.
+
+@hang17
+Dennis caught it by one paw.
+He lay on his belly on the linoleum with the watch hauling down on his neck. The Rabbit weighed nothing at all. That was the trouble. There was so little of it left to hold.
+“Let go, Mr. Pike,” said the Rabbit. “I brought her the box.”
+
+@nine17
+“There's plenty,” said the Queen. “I've saved you a plate.”
+Chained to the rack where the trays go back was a flat man in a dented breastplate. He was a nine of clubs. He had a mustache drawn on in ink, which had once run down into a sort of beard.
+On the chain at his throat hung a wooden clothes peg.
+
+@know17
+“I know you,” said Dennis.
+“You dried me,” said the Nine. “On a string. Over your stove.” He swallowed. “She asked what happened, like I said she would.”
+He did not have to say the rest. Dennis said it for him. It was hardly a sound.
+“And you told her the soup was good.”
+
+@sum17
+There was one person on the floor who was his friend, and one who was not.
+There was nothing else in the room that was real. He checked. He checked very thoroughly, the way she must have checked, with his eyes going round and round the walls, asking each thing if it could talk.
+The Rabbit's paw was coming through his fingers.
+
+@choose17
+I will not tidy this for you.
+He took his time, though he had none. He looked the Nine in the face, so that it could not be said afterwards that he did it without looking.
+“I'm sorry,” said Dennis. He pulled the pin from the rack.
+
+@gone17
+The Nine did not beg.
+“It was good,” he said, on the way past. “The soup.”
+And the floor closed.
+^THE WATCH HAS EATEN SOMEONE WHO TALKED|This cannot be undone.
+
+@crown17
+The little gold shape did not fill a place at a time.
+It went up all at once, with the warm noise, while he was still lying there with his hand out.
+!{"crown":33,"hunger":40}
+CROWN: 33. HUNGER: 40.
+One man had bought him not quite as much as sixty plates and a table.
+
+@now17
+“There,” said the Queen, gently. “Now you know. You did it for your friend. I did it for mine. All my little friends.”
+Dennis got up on his knees. It took him two tries.
+“No,” he said. “I did that. He didn't do it, and the rabbit didn't do it. Don't you put it on nobody for me.”
+
+@fade17
+She looked at him with something that might, on a younger face, have been envy.
+Then the bulb went out. The bell stopped. There was no school, and they were kneeling in a field at night, with a brown tray, and a rabbit, and on the grass, one clothes peg.
+He picked up the peg.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x1","Silver whistle","Knee guards","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg"],"days":13}
+COUNTDOWN: 13 DAYS.
+
+@level17a
+^LEVEL UP! LEVEL 31|3 points.
+!{"lv":31,"xp":46500,"next":49600,"hp":420,"max":420}
+^LEVEL UP! LEVEL 32|3 more.
+!{"lv":32,"xp":49600,"next":52800,"hp":430,"max":430}
+^LEVEL UP! LEVEL 33|I am not going to make a joke about these.
+!{"lv":33,"xp":52800,"next":56100,"hp":440,"max":440}
+^ACHIEVEMENT: SECONDS|No description available.
+
+@points17a
+!{"stats":[36,21,27,32]}
+STATS: Muscle 36, Speed 21, Grit 27, Nonsense 32.
+The points did not wait for him. They went where they liked, and for once I let every one of them arrive.
+
+@arm17
+He had no wall out there. He had a stick burnt at one end.
+He pushed up his sleeve, and on the inside of his arm, where he would see it every time he lifted a ladle, he wrote NINE. Under that he wrote SOUP WAS GOOD. He wrote it slowly, to get it right.
+There was a rule painted in his own house, that nobody eats nothing from nobody else. He had made it. He did not try to tell me it had not counted out here.
+
+@ask17
+The Rabbit lay in the grass beside him and did not thank him. I thought the better of it for that.
+“Cat,” said Dennis, without looking up.
+“Yes?”
+“That was you. On the clock.”
+I could have said that it was a different time. I could have said that I was young.
+
+@yes17
+“Yes,” I said.
+He waited for more. I had a great quantity of more. I had thirty years of it, very well arranged, and none of it would come out past the one word.
+Dennis nodded, and pulled down his sleeve, and lay back with his face to the sky.
+
+@wall17
+Far off on the edge of the field something round and white sat on a long brick wall, swinging its small legs.
+“Words,” it called across the dark, in a high, pleased voice, “mean exactly what I choose!”
+Dennis did not open his eyes.
+“Not tonight, they don't,” he said.
+END OF CHAPTER SEVENTEEN. Next: Raising Humpty.

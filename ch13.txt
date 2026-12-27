@@ -1,0 +1,289 @@
+## A party for Dennis
+
+@awake13
+The Dormouse had been awake all day and all night.
+I want you to understand how remarkable that is. She has slept through a siege. She has slept through me. Now she sat on her crate by the kitchen door with her saucer in her lap, and wherever Dennis went, her eyes went after him.
+“Ain't you tired?” said Dennis.
+“Yes,” said the Dormouse, and did not shut them.
+
+@fingers13
+He had not slept much either. He stood in front of his wall, where HARE was still the biggest word, and counted on his fingers again.
+“I know my birthday,” he told the room. “March the ninth. It's on my license.”
+“And what did you do on it, Mr. Pike?” said the Rabbit.
+“Worked.”
+“And the one before?”
+“Worked. Got a card off a tire place.” He frowned. “That one's on my fridge. What's it matter?”
+
+@rabbit13
+The Rabbit did not answer. It took off its spectacles.
+It had ridden in that satchel while the man sang with his eyes shut. It knew exactly what had gone into the hatbox. As far as I can tell, that was the last party anyone ever threw him, and he had kept it for thirty-four years, and then he had spent it on a drop of oil.
+“Excuse me, Mr. Pike,” said the Rabbit. “I have a matter to attend to in the moss garden.”
+
+@meeting13
+The tenants held their second meeting ever, and their first without Dennis.
+“He requires a birthday,” said the Rabbit, from the top of an upturned pot.
+“When's his, then?” said Bill.
+“March.”
+“Well, it ain't March.”
+There was a gloomy silence, in which the forty little beetles all looked at their feet, which took some time.
+
+@unbirth13
+“In this country,” said the Rabbit slowly, “a man has one birthday a year, and three hundred and sixty-four days upon which he has not.”
+It put its spectacles back on.
+“I propose that we do not waste another.”
+^QUEST ACCEPTED (NOT BY YOU)|The Unbirthday. Keep Dennis out of the kitchen.
+
+@out13
+Keeping Dennis out of the kitchen was entrusted to the Two of Diamonds, who had been in an army, and therefore knew how to waste a man's afternoon.
+“The wall,” said the Two. “There's a crack.”
+“Where?”
+“It's a very small one. We'd better walk all the way round and look.”
+They walked round four times. Somewhere on the third, Dennis noticed that the Dormouse had not come with them, and was more bothered than he let on.
+
+@bake13
+Meanwhile Seven was baking.
+Seven had lost a number of memories to the Queen's lunch, and it turned out that one of them was how anybody makes anything. He did it from first principles. He put in the flour, then the bowl's opinion, then the eggs, shells and all, and then he sat on it to see if that would help.
+It did not.
+
+@sink13
+The cake came out with a hole in the middle you could have lost a shoe in.
+Seven stared at it, edge on, in despair. The Two, coming in for a moment to report, took one look and picked up the spoon.
+“You fill it,” said the Two. “With more frosting. Till it don't show.”
+I did not care for that at all. Nobody had told him.
+
+@candle13
+Bill produced the candle. He had one, he said, that he had been saving in case of a small job.
+It was blue.
+He assured the company, three separate times, that it was not packed with anything.
+
+@dark13
+At nightfall Dennis was led into his own kitchen with a tea cosy pulled down over his eyes.
+“If this is an intervention,” he said, “I'm gonna be real disappointed.”
+Somebody pulled off the cosy.
+
+@surprise13
+“SURPRISE!” said everyone, not quite together, and the stag beetle's children went on saying it, one after another, for most of a minute.
+They wore paper hats folded out of wanted posters, so that his own face looked down at him from all sides. The rose tree had put as many of its heads in at the window as would fit. The pig had a bow.
+
+@stand13
+He stood there.
+He looked at the hats, and the soup, and the sunken thing on the table with its white heap in the middle. His mouth stayed a little open.
+“What's this?” said Dennis.
+“It's your unbirthday, Mr. Pike.”
+“My what?”
+“The very merriest we could manage,” said the Rabbit, “at short notice.”
+
+@ache13
+Seven lit the blue candle.
+Then something happened to the man that he could not account for. He saw the frosting piled where the middle should have been, and at the little blue flame, and it hurt him, high up under the ribs, exactly like a memory, except that there was nothing in it.
+“Who told you to do it like that?” he said roughly.
+“Like what?” said the Two.
+Dennis did not know like what.
+
+@song13
+They sang.
+They had not agreed on a song, so they sang four. The beetles finished first. Bill did a descant. The Two knew only a marching number about boots, and performed it with feeling.
+Dennis sat at the head of the table with a paper hat perched on his tin helmet, and by the third song he had stopped trying to look as if this was stupid.
+
+@gifts13
+There were presents.
+Bill gave him a doorknob, with no door. The beetles gave him a button, carried in by all forty. The pig gave him a turnip, and then thought about it, and took most of it back.
+The Rose Tree dropped one red rose in his lap, and it only bit him slightly.
+The Two of Diamonds gave him an afternoon. “You've had it,” the Two explained. “The crack in the wall.”
+The pig, who had nothing, sang something with no words in it, very loud, and got the ending wrong. Dennis called it the best present yet. Then he said the same about the turnip, so as not to hurt anybody.
+
+@sock13
+The Dormouse came last.
+She walked up slowly, being tired, and laid on his knee one small striped sock. He had carried that sock home to her. She had not let it out of her sight since.
+“It doesn't fit you,” she said.
+“No.”
+“You've still got to have it.”
+He put it in his apron pocket, next to the half a rattle, and could not say anything for a bit.
+
+@key13
+The Rabbit's present was wrapped in a leaf of A Very Dry History.
+It was a little winding key, worn bright in the middle.
+“It was mine,” said the Rabbit. “For bad mornings. When one runs down.”
+“Don't you need it?”
+“I find,” said the Rabbit, “that I have someone to carry me to the oil.”
+^GIFT: THE WINDING KEY|Once a day, start again from where you stopped.
+
+@parcel13
+There was one more box. Nobody had brought it.
+It sat on the step outside, white, tied with red ribbon, with a card. Dennis, who was smiling, read the card aloud before anyone could stop him.
+“Happy unbirthday, sweetie,” read Dennis. “Ten was such a nice age.”
+
+@queencake13
+Inside was a cake. It was perfect. It had not sunk anywhere.
+“Why ten?” said Dennis, to the room. “I ain't ten.”
+The Rabbit's ears lay down flat. The room had no idea, and the two of us who did looked at different walls. A man sells hats, you see, and he takes memories in part exchange, and what did you suppose he does with his stock?
+^HOUSE RULE|Nobody eats nothing from nobody else.
+
+@pig13s
+The pig, who was not at the meeting about that rule either, climbed on a chair.
+“No!” Dennis swept the Queen's cake off the step with the lid, ribbon and all, and it burst in the yard. “We got our own. Ours is the ugly one.”
+Seven, who had made the ugly one, had never been so proud.
+
+## Crashers
+
+@hush13
+The fourth song was the loudest.
+It was loud. It carried out of the windows, over the new wall, across the yard and a long way into the dark wood, where nothing had heard people being happy in quite some time.
+Something in the wood answered.
+
+@scream13
+It was a shriek, high and shrill, with no words anywhere in it, and it came again, nearer.
+The Rabbit seized Dennis by the apron. “That is the Jubjub bird,” it said. “It lives in a permanent passion. It never forgets a friend.”
+“Has it got any?”
+“No.”
+
+@crash13
+It came through the roof.
+It did not use the chimney or the door. It dropped through the slates with its wings folded and its beak first, a bird the height of a bus stop, orange and purple and entirely beside itself, and landed on the table.
+!{"days":9,"hunger":70,"enemy":{"n":"Jubjub Bird · Lv 24","hp":2400,"max":2400}}
+^BOSS FIGHT: THE JUBJUB BIRD|Party crasher. Does not take hints.
+Midnight struck in the middle of it. COUNTDOWN: 9 DAYS.
+
+@wreck13
+Cups went everywhere. The cake went up, turned over once and came down in Seven's arms.
+Dennis, still in the paper hat, took the edge of one wing across the chest and left the floor. He fetched up against the stove.
+!{"hp":188}
+HEALTH: 188 of 310.
+
+@bribe13
+He tried being reasonable first. He had dealt with dogs on a thousand porches.
+“Hey. Hey, pretty bird. You hungry? Want some cake?”
+It never so much as looked at the cake. It is a creature that will not be bribed, and it regarded the offer as a deep personal insult.
+“Okay,” said Dennis. “No tip. Got it.”
+
+@target13
+It swung its head about, hunting for the softest thing in the room.
+She was sitting by the door. She was so tired. She saw it see her, and she did not move, and then she turned her eyes past it, to him.
+She waited to find out what he would do.
+
+## Defense
+
+@dive13
+He did not work anything out.
+There was no time to, and I doubt he would have. He was already going, two up and one over, across the table, through the soup, the clockwork knees whirring.
+^SKILL USED: TEA BREAK|One sip.
+“Take five!”
+
+@cover13
+The bird stopped with its beak a hand's width from the Dormouse.
+He could have used the pause for anything. He could have got round behind it and had a lovely free shot. He used it to pick her up, saucer and all, and put himself where she had been.
+Then they all swallowed, and the beak came down on his back.
+!{"hp":96}
+HEALTH: 96 of 310.
+
+@didnt13
+She was folded up against his apron, with his arms round her.
+“You didn't step,” said the Dormouse.
+Dennis looked at her. For a moment he did not seem able to manage his face.
+“No,” he said. “Not this time.” He set her down behind the stove. Then he turned round, and I saw what was on him, and I moved a little farther up the wall.
+
+@orders13
+“EVERYBODY,” said Dennis, “UP.”
+He had never given an order before. He had made suggestions, with swearing. Now he pointed with the ladle, and the watch in his chest ticked once, loud, and every room in it woke.
+^NEW ABILITY: HOUSE CALL|Every room you have claimed strikes at once.
+
+@kitchen13
+The Kitchen went first. He filled both fists out of the air of it.
+Extra Spicy Delivery hit the bird full in the face, and it reared up sneezing through the hole it had made.
+!{"enemy":{"n":"Jubjub Bird · Lv 24","hp":1900,"max":2400}}
+EXTRA SPICY. -500.
+
+@rose13
+The Rose Room came next.
+The tree did not care to have its party spoiled. It shoved a great crowd of heads through the window at once and took hold of the nearest leg with every one.
+!{"enemy":{"n":"Jubjub Bird · Lv 24","hp":1500,"max":2400}}
+TEETH AND THORNS. -400.
+
+@beetle13
+Then the Moss Garden.
+Forty young beetles, in forty paper hats, took off together with the father of the family at their head. They had never all flown at once. They went in like a shovelful of gravel.
+!{"enemy":{"n":"Jubjub Bird · Lv 24","hp":1200,"max":2400}}
+FORTY OF THEM. -300.
+
+@gate13
+It broke loose and ran for the yard, and the Gatehouse was waiting.
+The Two of Diamonds and all three gardeners hauled the new gate shut on its tail. It turned, furious, straight into the Big Snap, which Bill had re-set, and repainted, and, I am sorry to report, packed.
+!{"enemy":{"n":"Jubjub Bird · Lv 24","hp":500,"max":2400}}
+^TRAP SPRUNG|The Big Snap, with extras. -700.
+
+@boom13
+The yard went white.
+Bill went up past the chimney, waving a paper hat. “That's a small job!” he called, on the way.
+When the smoke thinned the bird was still standing, singed bald down one side, and drawing breath for the worst scream yet.
+
+@finish13
+Dennis did not let it finish.
+He came out of the kitchen with the Hatpin held low, leapt off the step, and put it in under the breastbone, where the noise was coming from.
+The noise stopped.
+!{"enemy":null}
+HATPIN. -500.
+
+@ask13
+The bird lay in the yard among the pieces of the Queen's cake, breathing.
+The watch wanted it. The Hole was already opening, politely, a few feet off. Dennis did not push anything toward it. He knelt down by the great head instead.
+“Can you talk?” he said. “Say something. Anything at all, and you don't go in.”
+
+@wait13
+He waited. The whole household waited with him in its paper hats, and nobody said a word about the hour, though the Hunger stood at seventy.
+It gave one small shriek, with nothing in it. Then it stopped breathing on its own.
+“All right,” said Dennis quietly, and took hold of a foot.
+
+@feed13
+It was a very large meal.
+!{"days":13,"hunger":30}
+COUNTDOWN: 13 DAYS. HUNGER: 30.
+The little gold crown on his chest did not move. He looked to see. I watched him look.
+CROWN: 18.
+
+## After
+
+@level13a
+!{"lv":21,"xp":21000,"next":23100,"hp":320,"max":320}
+^LEVEL UP! LEVEL 21|Many happy returns.
+!{"lv":22,"xp":23100,"next":25300,"hp":330,"max":330}
+^LEVEL UP! LEVEL 22|And another.
+!{"lv":23,"xp":25300,"next":27600,"hp":340,"max":340}
+^LEVEL UP! LEVEL 23|You are older than you were this morning. Unofficially.
+
+@points13a
+!{"stats":[26,11,27,22]}
+STATS: Muscle 26, Speed 11, Grit 27, Nonsense 22.
+
+@revoke13
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x2","Silver whistle","Knee guards","Herald's satchel","Brass bell","Dish cover","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Doorknob","Jubjub tail feather"]}
+^ACHIEVEMENT REVOKED: NOT MY PROBLEM|You have been found taking a beak in the back. We cannot go on pretending.
+LOOT: One Jubjub tail feather, extremely orange.
+“You can't take that,” said Dennis. “I earned that.”
+You can. It did.
+
+@eat13
+They ate the ugly cake off the floor, because there was no longer a table.
+It was dreadful. There was shell in it. Dennis had three pieces, slowly, saving the frosting from the middle for last, and did not know why he was doing that either.
+“Good?” said Seven anxiously.
+“It's the best one I ever had,” said Dennis, and as far as he was able to check, that was true.
+
+@sleeps13
+The Dormouse climbed up and leaned against his leg.
+She looked at him once more, for quite some while. Then she shut her eyes, and her mouth came a little open, and she was gone.
+He did not move the leg for two hours.
+His foot went to sleep, and then the whole side of him. The Rabbit watched this from its pot.
+“You could shift her, Mr. Pike.”
+“She ain't slept since yesterday,” whispered Dennis. “I can lose a foot.”
+
+@wall13
+When at last he could, he took the charcoal to the wall.
+He did not rub out HARE. He wrote beside it, lower down, UNBIRTHDAY, and drew a candle, rather badly.
+“Cat,” he said, without turning round. “Ten was such a nice age. What's she mean?”
+“Ask me another,” said I.
+He stood looking at the candle. He did not ask another.
+
+@horse13
+Toward morning there was a tremendous crash of tin outside the gate.
+A white horse stood in the road. Beside it, upside down in a bush, was an old man in white armor, with his boots waving.
+“Delivery!” cried the old man. “Or possibly rescue! I've forgotten which I came about!”
+END OF CHAPTER THIRTEEN. Next: Diagonal.

@@ -1,0 +1,258 @@
+## The twins
+
+@over8
+They came over the wall instead of through the gate, and they came over it together.
+This is not easy to do when you are each as round as a washing machine and have your arms around one another's shoulders. They managed it. They landed on four boots at once, so it made one thud.
+
+@bow8
+“Tweedledum,” said one, and bowed.
+“Tweedledee,” said the other, and bowed at the same instant, and since they were attached, they cracked heads coming up.
+“Ow,” said both.
+Dennis noted which of them had been hit. It was only the one on the left. He noted which of them was rubbing his head. It was both.
+
+@warrant8
+Dum wore a red cap and Dee wore a blue one, and apart from the caps you could not have slipped a playing card between them. Dee unrolled a paper.
+“By order of Her Majesty,” said Dee.
+“Contrariwise,” said Dum, “by request.”
+“She requests the person with the Hole to come to lunch.”
+“And if the person says nohow, we take back one rose tree and three spades.”
+Behind Dennis, the rose tree rustled. The Seven stood edge on.
+
+@why8
+“Lunch,” said Dennis.
+“A nice lunch.”
+“She's putting posters up of my face, and she wants to feed me.”
+“She feeds everybody,” said Dee, and for a moment neither of them said anything on top of that. That made the first silence they had given us. Then they both looked at their boots.
+
+@rabbit8
+The Rabbit had him by the sleeve.
+“Listen to me. Do not fight them. They are not two.” It coughed, and caught a gear. “Whatever you do to one, you have done to both. Whatever strength one has, the other may borrow. No one has ever beaten them. They have only ever beaten each other.”
+“So how long's that take.”
+“Until teatime, as a rule.”
+
+@rules8
+The twins would not start without rules.
+They agreed, at length, and by contradicting each other, that there would be no biting, no pointing, and no saying anything about their mother. Dee put a saucepan on his head. Dum tied a sofa cushion to his front with a bell rope.
+“If you win,” said Dum, “we go home.”
+“Contrariwise, if we win, you come to lunch.”
+Dennis looked at the rose tree, and at the three spades, who were his people since yesterday.
+“Deal,” he said.
+
+@fight8
+^BOSS FIGHT: TWEEDLEDUM AND TWEEDLEDEE|Two bodies. One health bar. Neither has ever been alone in a room.
+!{"enemy":{"n":"Dum and Dee · Lv 13","hp":800,"max":800}}
+“Ready,” said Dum.
+“Contrariwise, steady.”
+They linked arms, and charged.
+
+@pig8
+Large Pepperoni, who had been asleep, walked out between the two sides, looked from one twin to the other, and sat down on Dum's boot.
+“Is that the one we're meant to fetch?” said Dee.
+“That's a different job,” said Dennis, and picked her up, and set her on a flowerpot well out of the way. She watched the rest of it from there with her chin on her feet.
+
+## Hit one, hurt both
+
+@charge8
+It was like being charged by a pair of bunk beds.
+Dennis got the lid up and took Dum on it. Dee came round the side, swinging on his brother's arm like a gate, and took Dennis in the kidneys with an umbrella.
+!{"hp":171}
+HEALTH: 171 of 210.
+
+@ladle8
+He brought the ladle down on the red cap. It was a good hit. I would have been proud of it.
+“Ow,” said Dee.
+Dum did not even blink. He had lent the hurt to his brother, who had lent him a little grit in return, and there they stood, sharing.
+!{"enemy":{"n":"Dum and Dee · Lv 13","hp":730,"max":800}}
+
+@swap8
+Then they started swapping.
+He swung at red, and they spun on their linked arms, and it was blue. He swung at blue and it was a sofa cushion. He went round behind them and there was no behind. There was only another front.
+“Stand still!”
+“Nohow,” said the one in the blue cap, who had been in the red one a moment ago.
+
+@pepper8
+He had a new skill and he was keen on it.
+He took the pepper mill's gift out of the third slot, so to speak, and let it go with a great sweep of the arm, and it filled the Rose Room wall to wall with fine black fog.
+^SKILL USED: PEPPER CLOUD|Blind a room. You are in the room.
+
+@sneeze8
+Everybody sneezed.
+The twins sneezed. The gardeners sneezed. The rose tree sneezed with all forty heads and lost a year's worth of petals. Dennis sneezed so hard inside a tin helmet that he rang.
+When it cleared, somebody had hit him twice and he could not say who.
+!{"hp":112}
+HEALTH: 112 of 210.
+
+@leap8
+“Leap!” yelled the Five. “Do the thing!”
+He did the thing. Two forward, one to the side. The first time it put him in the roses. The second time it put him on top of Dee from a direction Dee had not been keeping an eye on, and Dee had nobody facing that way to lend it to.
+!{"enemy":{"n":"Dum and Dee · Lv 13","hp":560,"max":800}}
+KNIGHT'S LEAP. -170. Straight lines are for other people.
+
+@lv11
+The twins had never been landed on before. It counted for something.
+^LEVEL UP! LEVEL 11|3 points. Health restored.
+!{"lv":11,"xp":5500,"next":6600,"hp":220,"max":220}
+
+@points11
+One, one, one. He did it mid-sneeze.
+!{"stats":[14,2,22,10]}
+STATS: Muscle 14, Speed 2, Grit 22, Nonsense 10.
+
+@help8
+His people wanted in.
+I had not expected that, and neither had he. The Five came out with a rake. Bill came out with something in a sack that hissed. The rose tree lowered a branch with great deliberation and tripped all four of the twins' boots at once.
+“Hey,” said Dennis. “Hey! Back up. This is mine.”
+“You said we were your people,” said the Two, edge on and trembling.
+Dennis opened his mouth to argue and found nothing in it.
+“Fine,” he said. “Don't get hurt. That's the job. Nobody gets hurt.”
+I wrote that down. It seemed the sort of sentence one might want later.
+
+@crow8
+Then the light went out of the sky.
+Something black, the size of a church, passed over the Rose Room on wings that did not flap. The twins stopped in the middle of a charge.
+“The crow,” said Dum, in a small voice, and there was no contrariwise. They ran. They ran directly under Dennis's own wheelbarrow and tried to fit both of themselves beneath it.
+
+@barrow8
+He could have finished it. They had their backsides out.
+He stood there with the ladle for a while, and then he sat down on the grass beside the wheelbarrow and waited for the dark to pass, because you do not hit a person who is hiding.
+“Is it gone?” said one.
+“Yeah. You're good.”
+
+@talk8
+They stayed under there a minute longer anyway. He passed them the last of the soup in a jar.
+They drank it turn about. They had never, they explained, eaten a meal apart, or slept apart, or been in different rooms. When Dee had the measles, Dum had the spots.
+“She said she'd keep us together,” said Dee. “If we did the fetching.”
+“Who said?”
+“Lunch,” said Dum. “Her.”
+He wiped the jar round with his finger and gave it back.
+“Contrariwise, there's none left,” said Dee sadly, and Dum patted him, and then patted the same place on himself.
+“What's your mom's name?” said Dennis. “Somebody I could send word to?”
+“No saying anything about our mother,” said both at once. It was in the rules. They had put it there, and now they sat under the wheelbarrow looking as though they wished much that somebody would break it.
+
+@nodeal8
+“You could stay here,” said Dennis. “Both of you. I got room. Rent is you don't fetch nobody.”
+I watched them want it. They turned to one another and had the whole argument without a single word.
+“Nohow,” said Dum at last, and he was sorry about it. “She knows where we sleep.”
+“Contrariwise, a deal's a deal,” said Dee. “You've got to beat us proper.”
+
+@again8
+So they got up and did it proper.
+They came harder this time, as people will when they would rather lose and cannot be seen to. Their arms stayed linked. Their boots came down together.
+!{"hp":150,"enemy":{"n":"Dum and Dee · Lv 13","hp":440,"max":800},"hunger":60}
+HEALTH: 150 of 220. HUNGER: 60.
+
+@thorn8
+This time he stopped swinging and let them grab him.
+They caught him from both sides in a hug meant to crack a ribcage. The Thorn Jacket woke up. It took hold of Dum's sleeve with one vine and Dee's collar with another, and it did not let go of either.
+“What's he done?”
+“What've you done?”
+
+@bonk8
+What he had done was duck.
+Held fast, each pulling to get away, the twins came together over the top of him like a pair of cymbals. Because one health bar cuts both ways, each of them took his own headache and his brother's besides.
+!{"enemy":{"n":"Dum and Dee · Lv 13","hp":90,"max":800}}
+FRIENDLY FIRE. -350.
+They sat down. One more would do it, and everybody there could count to one.
+
+## Compost
+
+@strike8
+The watch struck twelve.
+It had had nothing to eat but beetle shells and a few tin hats. It had watched him fight all evening without feeding it, and it does not care for spectating.
+!{"days":7,"hunger":100}
+COUNTDOWN: 7 DAYS. HUNGER: 100.
+
+@open8
+“No,” said Dennis. He knew the feeling before I did. “No, no, hang on—”
+The Hole opened. It did not open in his chest. It opened in the lawn, where his shadow was, round and wet and lined with everything you would expect to line a mouth.
+Both twins were on the lip of it. Dee rolled clear. Dum did not.
+
+@grab8
+Dennis had him by the wrist.
+He was on his stomach in the grass with the armor grinding into him, and Dum hung over the dark, kicking, and Dee had Dennis by the ankles and was pulling for all three of them.
+“I got you,” said Dennis. “I got you, I got you.”
+“You've got me,” Dum agreed. “Contrariwise,” he began, and looked down, and did not finish.
+
+@slip8
+He held on.
+I want that written. He held on for what was, by any fair measure, an age. But the watch was pulling from inside him as much as from below, and he was very tired, and he was, though he will not thank me for it, very hungry.
+His hand was full. Then it was holding a cap.
+
+@gone8
+Dum went down talking.
+He was saying something about bedtime, and about which side he slept on, and you could hear him for much longer than a hole in a lawn should be deep. Then the lips closed. The grass came back over. There was a daisy on it.
+!{"enemy":null,"days":10,"hunger":10}
+COUNTDOWN: 10 DAYS. HUNGER: 10.
+
+@feels8
+The terrible thing was how good he felt.
+His back stopped hurting. His knees shut up. Warmth went all through him, the kind you get from a hot meal after a long shift, and he lay there on his face with it happening to him and made a noise like a hurt dog.
+
+@crown8
+Then something appeared at the top of the world that had not been there before.
+It was a small gold shape, with three points, and a bar under it, and a little of the bar was filled in.
+^NEW: CROWN|8 of 100. Nobody is going to explain this one.
+!{"crown":8}
+CROWN: 8.
+
+@lv12
+It paid him for it, too. It pays for everything.
+^LEVEL UP! LEVEL 12|3 points. Health restored.
+!{"lv":12,"xp":6600,"next":7800,"hp":230,"max":230}
+He did not put the points anywhere. After a moment they went on their own.
+!{"stats":[15,2,23,11]}
+STATS: Muscle 15, Speed 2, Grit 23, Nonsense 11.
+
+@loot8
+The system was not finished. It never is.
+A little heap had turned up on the grass where the lip had closed, all neat, with a paper tag on each thing.
+LOOT: One sofa cushion, lightly used. One bell rope. Half of a rattle, left half.
+There is a story about those two and a rattle. They fought over it for years, and neither of them ever once took it away and played somewhere else.
+Dennis read the tags. He did not touch the cushion. After a while he picked up the half a rattle, because it did not seem like a thing to leave out in the damp, and he put it in his apron pocket where the tips go.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle"]}
+
+“What's the crown,” said Dennis, into the grass.
+I have told you I do not lie, and I will not. There are, however, so many other things to talk about.
+“Did you know,” I said, “that the Seven of Spades has lost a shoe?”
+He lifted his head and looked at me, and he did not look at any shoe.
+“Cat. What's the crown.”
+“Somebody ought to see about that shoe.”
+
+## A vow
+
+@hats8
+Dee was sitting where the hole had been.
+He had his own blue cap on his head and his brother's red one in his hands, and he was turning it round and round. He had not yet cried. I don't think he knew how to do it with only one of them there to start.
+
+@sorry8
+Dennis came and knelt a little way off.
+“Kid. I tried to—”
+“Nohow,” said Dee. He waited. He waited a long time, with his head on one side, for the other half to come.
+Nothing came. He had to say it himself.
+“Contrariwise,” said Dee, to nobody, and his whole face went.
+
+@vow8
+When he could stand, he put the red cap on top of the blue one.
+“You've got one health bar now,” he told Dennis. “I'm going to find out where the bottom of it is.” He picked up the umbrella. “You won't see which way I come.”
+^ACHIEVEMENT: A RIVAL|Somebody out there is training just for you. Congratulations.
+Then he walked out through the hedge, keeping well over to the left, to leave room.
+Dennis stood where he was until the hedge stopped moving. He still had the ladle. After a while he noticed it, and put it down in the grass, and did not care to look at it again until morning.
+
+@wall8b
+Dennis let him go. The gardeners did not say a word to him all evening, and the pig would not come when he called.
+He went to the kitchen wall. Under Mom, and Alder Street, and stopped, he wrote DUM in capitals, and stood looking at it until the charcoal broke.
+
+@talkrab8
+The Rabbit found him there. It lowered itself onto a flour sack with the care of something old.
+“It goes up,” said the Rabbit. It did not need to say what. “Every time the watch is fed something that could have said no.”
+“What happens when it fills?”
+The Rabbit studied the wall. It looked at MOM, and at the empty space beside it where a name should be.
+“I have only seen it full once,” it said. “She was very kind about it. She asked if I had eaten.”
+“She keeps a kitchen,” said the Rabbit. “It is always warm. People go in to be asked that question, Mr. Pike. They go in on purpose.”
+It coughed, gears and all, and would not say another word, and Dennis did not sleep that night at all.
+
+@rattle8
+It was nearly light, and he was still looking at that wall, when the noise started.
+It came from the other side of the Rose Room wall, a great clattering of china, and men laughing, and somebody small yawning loudly in the middle of it.
+“Five more minutes,” said the yawn, and then there was a sound exactly like a kneecap.
+END OF CHAPTER EIGHT. Next: The Girl Who Sleeps.

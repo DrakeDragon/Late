@@ -1,0 +1,369 @@
+## The morning of the field
+
+@flamingo25
+It was a flamingo.
+It had come down behind the kitchen with its legs in a knot, and it lay there swearing in a high voice about the man who had forgotten to let go of its feet.
+“What are you?” said Dennis.
+“Ammunition,” said the flamingo, bitterly.
+
+@lawn25
+By the time the sun was properly up, the field had hoops in it.
+They were soldiers, bent over backward with their hands on the ground, row after row, from the bottom of the hill to very nearly the gate. Somebody had measured the spaces.
+Behind them were the guns. A flamingo, bolted to a carriage by the middle, its long neck laid flat, and a Heart standing by with a croquet ball to push into the beak.
+
+@hogs25
+And then there were the hedgehogs.
+Each one was about the size of a delivery van. They sat curled in a line with a Club on top of every one, holding the reins, and they were breathing.
+The Two of Diamonds counted them twice and got a worse number the second time.
+
+@council25
+Dennis held a meeting at the gate.
+He is not a meeting man. At the Slice of Life there was a meeting every Friday, and he stood at the back of it and thought about something else.
+Now they all looked at him, and waited, and he had nobody behind him to look at.
+
+@shift25
+Something went ding.
+^NEW ABILITY: SHIFT MANAGER|Your people fight in squads. You may see how they are doing. You may tell them what to do.
+A thing dropped round his neck on a ribbon. He lifted it and looked.
+It was a lanyard.
+
+@lanyard25
+Dennis stood with the lanyard in his fingers for a very long moment.
+“No,” he said.
+It did not come off. He pulled it over his head and it was round his neck again. He cut it with the edge of the glaive. Ding.
+“I ain't wearin' it,” said Dennis, wearing it.
+
+@party25
+^PARTY|GATE: Two of Diamonds, Rose Tree. BLAST: Bill. TIDE: 60 oysters, one pig. MOSS: 42 beetles. RUNNER: Dee.
+The little bars came up in a column, one under another, all green.
+The last one said WARD. It had one name in it, and the name was hers, and there was no order on it that he was allowed to give.
+
+@ward25
+The Dormouse had tied a dishcloth round her arm.
+She had a basin, and the oven mitts, and a long list of who was out. She did not look at the lanyard.
+“Somebody has to count them,” she said, to the Two of Diamonds, loudly, so that somebody else would hear.
+
+## The first wicket
+
+@orders25
+“Okay,” said Dennis. “Rose Tree takes the gate. Two, you hold its roots. Oysters stay low. Beetles get under them hedgehogs. Bill —”
+“One bang, sir?”
+“Not yet. You'll know.”
+“How will I know?”
+“'Cause I'll be yellin'.”
+
+@volley25
+The flamingos went off all together.
+It is a particular noise, a sort of HONK with a crack in the middle of it. The balls came low and hard, and because each ball was also a hedgehog, a small one, it was not at all pleased when it arrived.
+!{"enemy":{"n":"Flamingo Battery · Lv 50","hp":5200,"max":5200}}
+^BATTLE: THE QUEEN'S CROQUET|She always wins. It is in the rules.
+
+@hit25
+One took him under the ribs.
+It lifted him, lanyard and all, and laid him down on the grass some way behind where he had been standing, and then it uncurled, looked at him, apologised, and bit him.
+!{"hp":480}
+HEALTH: 480 of 630.
+
+@hoops25
+He got up and went through the hoops.
+That is what you do with a hoop. But these hoops had hands, and the hands took his ankles, and the next ball had all the time it needed.
+!{"hp":400}
+HEALTH: 400 of 630.
+
+@tickle25
+So he stopped going through them.
+He went along the row from the side with the haft of the glaive, tickling. It is hard to remain an arch when somebody has found your ribs. They went down one after another like folding chairs.
+
+@gun25
+Then he was in among the guns.
+He did not cut the flamingos. He cut their straps. Each one stood up, shook itself, looked about for the man with the ball in his hand, and settled the matter with him personally.
+!{"enemy":{"n":"Flamingo Battery · Lv 50","hp":0,"max":5200}}
+
+@level25a
+^LEVEL UP! LEVEL 53|3 points. Flamingos remember a kindness. Briefly.
+!{"enemy":null,"lv":53,"xp":137800,"next":143100,"hp":640,"max":640}
+
+## Somebody with a moral
+
+@duchess25
+“How nice to see you again, you dear old thing!”
+Before he could turn, something sharp had come to rest upon his shoulder. It was a chin. There is only one like it.
+
+@duchess25b
+She had a referee's whistle and a mallet, and a sash that said MARSHAL.
+“I am in charge of the game,” said the Duchess, in the highest spirits, “and the moral of that is, never leave a baby with a stranger.”
+“You threw it at me.”
+“And the moral of that is, catch.”
+!{"enemy":{"n":"The Duchess · Lv 52","hp":4800,"max":4800}}
+^MINI BOSS: THE DUCHESS|She has a moral for that.
+
+@mallet25
+The mallet was as long as she was.
+She swung it from the hips, talking all the while, and every time she found a moral it hit twice as hard. He blocked the first and it rang the glaive like a gong. He did not block the second.
+!{"hp":310}
+HEALTH: 310 of 640.
+
+@pig25
+It was then that Large Pepperoni came round the gatepost.
+She had been told to stay with the oysters. She stood in the middle of the field, with her ears up, and looked at the Duchess, and grunted.
+The mallet stopped in mid-swing.
+
+@mine25
+“Is that —” said the Duchess.
+The chin trembled. She held out her arms. “Come to Mother,” she said, and she said it quite differently from anything else I have ever heard her say.
+
+@choose25
+The pig considered it.
+She looked at the sash, and the mallet, and the arms. Then she walked over and sat down on Dennis's foot.
+
+@moral25
+The Duchess lowered her arms.
+“And the moral of that,” she said, and stopped. She stood a long while with her mouth open. “I don't seem to have one.”
+“She likes soup,” said Dennis. “She sleeps under a bucket. She's real good.”
+
+@leave25
+“Does she sneeze?”
+“Only at kings.”
+The Duchess took off her sash, folded it, and laid it on the grass. She walked away toward the far edge of the field and did not look round, and the moral of that I leave to you.
+!{"enemy":null}
+
+## Big and round and coming
+
+@roll25
+The Clubs had seen enough of the sideshow.
+All down the line they shook their reins, and the hedgehogs drew in their noses, and began to roll. Slowly. Then not slowly.
+!{"enemy":{"n":"Hedgehog Armour · Lv 52","hp":9000,"max":9000}}
+^SIEGE: HEDGEHOG ARMOUR|Twelve. Spines like fence posts.
+
+@rosetree25
+The Rose Tree stood in the gate and took the first one on its roots.
+It stopped. She also stopped, forever a little to the left of where she had been. Roses came down all over the path.
+^GATE SQUAD: 40%|The Two of Diamonds has lost a corner. Another one.
+
+@beetle25
+The beetles went in underneath.
+Forty children and their parents, each of them asking a hedgehog why, why, why, why. No creature can keep up a charge against that. Three of them pulled up and put their paws over their ears.
+!{"enemy":{"n":"Hedgehog Armour · Lv 52","hp":6800,"max":9000}}
+
+@speak25
+One of them spoke.
+It had stopped a yard from Dennis, with a great wet nose and small eyes, and the Club on top was kicking it.
+“I don't want to,” said the hedgehog. “She's got my little ones in the larder.”
+
+@wrong25
+Dennis looked at the hedgehog. Then at the Club.
+“Wrong Address,” he said, and the Club went somewhere else.
+“Larder, huh?”
+“Third shelf.”
+“I'll get 'em. Turn around.”
+
+@turn25
+The hedgehog turned around.
+It is a long job with one that size. When it was done, there were eleven hedgehogs coming one way and a very large, upset mother going the other.
+!{"enemy":{"n":"Hedgehog Armour · Lv 52","hp":2600,"max":9000}}
+^HEDGEHOG RECRUITED|She would like it noted that this is temporary.
+
+@tide25
+“Tide!” yelled Dennis.
+The oysters came up out of the grass where they had been lying, all sixty, in their polished shoes, and laid themselves down flat in front of the rest.
+A rolling thing on sixty oyster shells does not steer. Ask anybody.
+
+@bang25
+The hedgehogs went sliding off in a bunch toward the middle of the field.
+Nowhere else all day were they together. Dennis looked round for a green face, found it, filled his lungs and yelled.
+
+@up25
+“BILL!”
+I have seen Bill go up a chimney. I have seen him go out of one. This was the other thing. He went in under the whole heap with his arms full, and waved, and there was a white light.
+
+@boom25
+It was the finest bang there has ever been.
+The hedgehogs uncurled in mid air. The line broke from one end to the other. Somewhere on the hill a great many people sat down.
+!{"enemy":{"n":"Hedgehog Armour · Lv 52","hp":0,"max":9000}}
+!{"enemy":null}
+
+@gone25
+Then the smoke cleared, and there was a hole in the lawn, and no Bill.
+BLAST SQUAD, said the column, and after it, where the bar should be, nothing at all. Not red. Nothing.
+!{"hunger":75,"days":8}
+COUNTDOWN: 8 DAYS. HUNGER: 75.
+
+## Lost property
+
+@night25
+He looked for Bill all night.
+He took the eye lamp and went over the field on his hands and knees, calling. The flamingos, who were loose, followed him about and were no help.
+The drums did not play. I liked that even less.
+
+@ear25
+It was Dee who found him.
+He was at the top of a poplar, a quarter of a mile off, hanging by his belt, without any tail.
+“Did you see it, sir?” said Bill, in a small voice. “Was it a good one?”
+
+@tail25
+“It was the best one,” said Dennis.
+He climbed. He is not built for it and the poplar said so. He came down with the lizard over his shoulder and held him rather longer than the descent required.
+“Don't worry about the tail, sir. It grows back. It's the eyebrows I'll miss.”
+“You ain't got eyebrows.”
+“Not now.”
+
+@level25b
+The column lit again. BLAST: 4%.
+^LEVEL UP! LEVEL 54|3 points. All present.
+!{"lv":54,"xp":143100,"next":148500,"hp":650,"max":650}
+
+## The second day
+
+@again25
+In the morning the hoops were back.
+They were the same hoops. You could tell by the bruises. They had gone home, and had their lunch, and been sent out again, and one of them nodded to him, rather apologetically, before he bent over.
+
+@officers25
+Behind them stood the ones who do the sending.
+Kings, Queens, Knaves of the lesser suits, the big Tens. Nineteen of them, under striped umbrellas, with a jug of something cold.
+!{"enemy":{"n":"The Officers' Lawn · Lv 54","hp":7000,"max":7000}}
+
+@charge25
+He did not give any orders this time.
+He went himself, straight up the middle, with the pepper mill swinging over one shoulder and the glaive going, and I have never seen him fight better, and also the angriest.
+!{"enemy":{"n":"The Officers' Lawn · Lv 54","hp":3900,"max":7000},"hp":260}
+HEALTH: 260 of 650.
+
+@column25
+He did not look at the column. I did.
+GATE, yellow. TIDE, yellow. He had given nobody a place to stand, so they stood where they could see him, and he was in the thick of it.
+MOSS went red.
+@wing25
+The smallest beetle had followed him in under the umbrellas. Somebody with a great many pips had stepped on her.
+Dennis saw it at last. He turned his back on a Queen to get there, and the Queen made use of his back.
+!{"hp":215}
+HEALTH: 215 of 650.
+@wing25b
+Her wing case was split from end to end. It would not shut.
+“Did I do good, Mister?” she said. “I didn't know where to go.”
+“You did real good,” said Dennis. He put her inside the tin, over the watch, where it was warm, and stood up, and looked at the officers.
+
+@king25
+The King of Clubs hit him with the jug.
+He hit back with the King of Spades, who was nearest. After that it was umbrellas, chairs, a folding table and, at one stage, a deck quoit.
+!{"enemy":{"n":"The Officers' Lawn · Lv 54","hp":0,"max":7000},"hp":180}
+HEALTH: 180 of 650.
+
+@level25c
+^LEVEL UP! LEVEL 55|3 points. Health restored. The field is yours.
+!{"enemy":null,"lv":55,"xp":148500,"next":154000,"hp":660,"max":660}
+
+## What to do with a field
+
+@kneel25
+It was over by noon.
+Nineteen officers sat in a ring with their own reins round them. Three hundred ordinary cards knelt about on the grass, waiting to be told something.
+The watch was hungry. So was he.
+
+@plan25
+“You let us go,” said the King of Clubs, comfortably, “and she sends us out tomorrow. She will send us every day until you run down. You have eight days, I believe.”
+“Seven, by night.”
+“Then I should think it over.”
+
+@count25
+He thought it over.
+I watched him do it, and he did it very well. The twos and threes never chose anything. They go where they are pointed. Take away the ones who point, and no one need ever be hurt again.
+It was the clearest thing he had ever thought.
+
+@asks25
+He was not going to do it by himself. There is a rule.
+He stood up on a mallet block and asked the house. Just the officers, he said. Just the ones that tell the twos.
+
+@cheer25
+The oysters said yes before he had finished.
+The beetles said yes. The hedgehog, who had a larder in mind, said certainly. Bill, on a stretcher, raised one thumb.
+The Two of Diamonds held his mop and said nothing, and then he said, “If you think it's best, sir.”
+
+@door25
+Then he turned to her.
+She was sitting on an upturned basin with a bandage in her lap. He waited, as he had waited at her door. He is not good at waiting.
+She looked at him, and looked at him, and did not say a word.
+
+@means25
+He knows what that means. He told her himself.
+Nothin' means no.
+“Okay,” said Dennis. He nodded, as if she had spoken. He took hold of the watch.
+
+## Seven days
+
+@hole25
+The Hole opened the whole width of the lawn.
+It took the hoops' croquet balls first, and the broken carriages, and the umbrellas, and the jug. It is a tidy thing. It saves the best.
+
+@officers25b
+Then it took the nineteen.
+The King of Clubs talked the whole way. He talked about his rank, and then about his wife, and at the very end, in an ordinary voice, about a kite.
+^THE HOLE FEEDS|Portions: nineteen. All of them knew better.
+!{"hunger":10,"crown":85}
+
+@cheered25
+The tenants cheered.
+They cheered him properly, hats in the air, and the three hundred kneeling cards, who had just lost everybody who used to tell them what to cheer, cheered too.
+CROWN: 85. HUNGER: 10.
+
+@ours25
+“Who do we belong to now, sir?” said a Three.
+It was a polite question. He had an answer to it, I saw it come right up to his teeth, and it was a short word, and it began with M.
+
+@home25
+“Nobody,” said Dennis, after much too long. “Go home. Get your mother's lettuce or whatever.”
+Some of them went. A great many of them only walked as far as the gate, and sat down there, and waited.
+
+@sling25
+He found the gate squad round the corner of the kitchen.
+The Two of Diamonds was binding up the Rose Tree. Without thinking, the way you say a thing you have heard every night for four years, Dennis said, “Hey. You're crushin' it, big guy.”
+
+@freeze25
+Then he stood perfectly still.
+The Two did not know anything about it. He only looked pleased. Dennis took hold of the lanyard in his fist and pulled until the back of his neck bled, and it did not come off.
+^ACHIEVEMENT: MIDDLE MANAGEMENT|Crushing it, big guy.
+
+@larder25
+The hedgehog was waiting by the gate.
+“Third shelf,” she reminded him.
+“I know. I didn't forget.”
+He chalked it up on the kitchen wall, under GARY CALLED, where he would see it: THIRD SHELF.
+
+@points25
+^POINTS|Nine of them.
+!{"stats":[68,33,37,54],"days":7}
+STATS: Muscle 68, Speed 33, Grit 37, Nonsense 54.
+
+@list25
+That night he got out the list.
+“Put down what I did,” he said.
+The Two of Diamonds wrote slowly, with his tongue out. HE CHOSE WHICH ONES. He blew on it.
+
+@warden25
+“That all?”
+The Two thought. “The Warden used to say that about us twos, sir,” he said. “That somebody sensible had to choose.”
+He put the pencil away and went to see about the mop.
+
+@cat25
+Dennis sat on the doorstep with the lanyard in his lap.
+“You didn't say nothin',” he told me. “Last time you told me to stop.”
+“Would you have?”
+He thought about it honestly. “No.”
+
+@joke25
+“Then I shall tell you a joke,” I said, and found that I had not got one.
+We sat. After a while a small dishcloth was hung out to dry on the line beside the step, by somebody who did not come any nearer than she had to.
+
+@summons25
+The footman came at midnight.
+He was the frog from the Duchess's doorstep, in his blue coat, looking at the sky. He held out a long envelope with a red seal and did not trouble to knock.
+
+@writ25
+IN THE MATTER OF ONE RABBIT, STRUCK.
+THE ACCUSED IS DENNIS PIKE. HE WILL COME ALONE AND HE WILL COME NOW.
+IF HE DOES NOT, THE COURT WILL HEAR FROM A DORMOUSE.
+
+@go25
+He read the last line twice.
+He laid the lanyard on the step. It did not come back. He looked for some time at the dishcloth, and then he pulled on his boots.
+END OF CHAPTER TWENTY-FIVE. Next: The Trial.

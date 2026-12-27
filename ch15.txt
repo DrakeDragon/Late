@@ -1,0 +1,273 @@
+## Burnt wood
+
+@enter15
+Nothing in that wood had a smell but one.
+It was not the friendly smell of a kitchen. It was the smell the morning after. Trunks stood on every side, black and split, and the ground was soft gray ash that came up over Dennis's ankles and puffed at every step.
+No bird said anything. Nobody asked him who he was.
+“I do not care for this,” said the Rabbit.
+
+@ash15
+He walked for an hour and saw nothing to claim, nothing to fight and nothing to eat.
+The last of those bothered him. The watch had been grumbling since the fireside, and here there was not so much as a teacup. Somebody had been very thorough. They had not merely burned the trees. They had burned the things that lived under them, and the things those would have lived on.
+“Somebody,” said Dennis, “really didn't want nobody havin' lunch.”
+
+@house15
+In a clearing stood a little house with no roof.
+He knew the chimney. It was twin to the one at the summer house, where a lizard had got stuck, except that this one had been broken outward from inside, as though something had once been in the parlor that was far too big for it, and had put its elbow up.
+The Rabbit turned its face into Dennis's collar and left it there.
+
+@tally15
+On the chimney, in charcoal, were strokes.
+Five and a bar, five and a bar. They began neatly at the height of a child's shoulder and went on, row under row, round the side and round the back, getting higher and lower and small.
+Dennis counted on his fingers for a while, and then he stopped.
+He looked at the charcoal in the grass, and thought of his own wall, and did not say anything.
+
+@ribbon15
+Snagged on a black twig was a length of blue ribbon, the sort that holds a child's hair back. Nothing else in that wood had a color.
+He did not touch it. He considered it for some time, the way he had looked at the little striped sock.
+“Somebody's kid was here,” said Dennis. The ears on his shoulder did not move at all.
+
+@match15
+Behind him, somebody struck a match.
+“You've got a lot of things to carry,” said a voice, “for a man who's going to lose them.”
+
+## Alice
+
+@alice15a
+She was sitting on a stump.
+She was a small woman, nearer forty than thirty, with fair hair going pale and a blue dress that had been let out and let down more times than there was cloth for. Across her knees lay a kitchen knife. She held the match until it burned to her fingers and did not seem to notice.
+^???|LEVEL ???. Your display would rather not say.
+
+@alice15b
+“You're Alice,” said Dennis. It was a guess, from the handkerchief.
+“Who told you that?”
+“Old guy. Falls off a horse. Said you were seven and a half.”
+For a moment her face did something complicated.
+“Did he,” said Alice. “Did he get up again?”
+“Every time.”
+“Good,” she said, and blew out the match.
+
+@rabbit15
+Then she saw what was on his back.
+“Hello,” said Alice softly. “Are you still late?”
+The Rabbit climbed down. It was a slow business. It stood in the ash in its stained waistcoat and took off its spectacles, and it had to try three times to speak.
+“You've grown,” said the Rabbit.
+“You said you'd take me home.”
+“I did say it,” said the Rabbit, and its ears came all the way down.
+
+@watch15
+She pulled down the collar of the blue dress.
+There, where Dennis had a warm brass tick, she had a round pale mark and something under it, dull and perfectly silent.
+“I starved it,” she said. “I burned everything it could reach until it ran down. That was twelve years ago.” She watched him work it out. “You don't die. That's the part nobody tells you. You just stay, exactly as you are, in one afternoon, for as long as there is.”
+
+@crown15
+“I had eighty-one,” said Alice.
+Dennis looked down at the little gold shape on his chest, with its twenty.
+“I was good at it. I was very polite. I said please to everything before I fed it in.” She turned the knife over. “The one who's Queen now had a hundred. Ask your rabbit what a hundred looks like. He was there.”
+The Rabbit did not wish to be asked.
+
+@story15
+“I came three times,” said Alice. “The first time I was seven, and it was all curious. The second time there was a board. The third time I was twenty, and I came because I couldn't stop thinking about it, and somebody held the door.”
+She held up the match and looked at the flame.
+“He said I was special. He said I would be the last one who ever had to do it.”
+
+@who15
+“Do what?” said Dennis.
+“Take the Queen.”
+The ash went on coming down. I counted flakes. I had reached forty-one when I saw that the Rabbit was watching me, and lost my place.
+
+@promise15
+“And what did he promise you?” said Alice.
+She was not looking at the Rabbit any more. She was looking up, into the branches, straight at the place where I was being entirely invisible.
+“The cat? Nothin'. Cat didn't promise me squat. I hit a rabbit.”
+Alice laughed. It was not a nice sound, and it went on too long.
+
+@road15
+“You hit that rabbit?” she said. “That one? The most careful creature in this country, that looks both ways in a corridor?”
+Dennis began to answer, and found that he was remembering the night. Wet road. His own headlamps. A white shape that did not run out, exactly.
+It came out backwards, with its paws up.
+“Ask him,” said Alice.
+
+@ask15
+Dennis turned round and looked at me.
+I have been looked at by queens. He stood there in his card coat with his mouth open for the question, and I found that I had nothing whatever ready.
+“Cat,” he said.
+“Yes?”
+The match smell hung between us. He had only to say the next part.
+
+@wont15
+He shut his mouth.
+“I ain't got the legs for it,” said Dennis, “tonight.”
+I should like to say that he did not notice anything. He noticed. He is not a stupid man, and he had worked out that he might not like the answer, and that he had grown used to having somebody to talk to in the dark.
+So had I. That is nothing to do with the story.
+
+@terms15
+“Pity,” said Alice, and stood up.
+She came about as high as his breastbone. “Here are my terms. You'll let yours run down too. Sit in the ash with me and wait. Then there's one less of us feeding anything.”
+“And the kid? The lizard? All them?”
+“They'll be hungry. They were hungry before you.”
+“Nah,” said Dennis.
+
+@names15
+He did not have a speech. He had a list.
+“I got a lizard who blows himself up. I got forty beetles and their dad. I got a guy who's a card and can't bake. I got a kid that just started sleepin' again.” He breathed. “They ain't a thing I'm feedin'. They're who I'm feedin' it for.”
+Alice heard him to the end.
+“Yes,” she said. “That's what she says.”
+
+@warn15
+“Then I'll come to your house,” she said, quite gently, “and I'll burn your kitchen.”
+She struck another match.
+!{"enemy":{"n":"Alice · Lv ???","hp":9999,"max":9999}}
+^BOSS FIGHT: THE GIRL BEFORE|You are not expected to win.
+
+## Fight and leave
+
+@spice15
+He opened with the best thing he had.
+Extra Spicy Delivery went out in a brown roaring cloud. She stood in the middle of it with her eyes open and waited for it to settle, and did not sneeze once.
+“I knew the cook,” said Alice.
+!{"hp":300}
+HEALTH: 300 of 360. That was the knife.
+
+@tea15
+“Take five!”
+Everything took five. The ash stopped in the air. The Rabbit stopped with its paw out.
+Alice kept walking. She walked between the hanging flakes, without any hurry, and cut the sleeve of his coat from elbow to wrist.
+“I don't drink it,” she said. “I've had all the tea.”
+
+@address15
+He tried the new one. “Lady,” said Dennis, firm, “you're at the wrong house.”
+It had turned a Red Knight clean around. Alice stopped, and considered, and nodded.
+“Yes,” she said. “Every one I've ever been in.”
+And then she came on faster, much faster, and it seemed that he had said the worst thing that could be said.
+!{"hp":180}
+HEALTH: 180 of 360.
+
+@spoon15
+So he quit being clever and swung the ladle, which has settled a great many things.
+She caught it by the bowl. She took it off him the way one takes a spoon off a baby, looked at it, and threw it away into the ash.
+“That's for soup,” said Alice. “I brought a knife.”
+!{"hp":150}
+HEALTH: 150 of 360.
+It had come down the length of a porch away. He went and got it. It cost him to go and get it, and she let him pay.
+
+@queen15
+She had walked to the last square. She had been made what one is made there.
+She went any way she liked. Straight, sideways, aslant, as far as she pleased. He threw the lid and she was elsewhere. He leapt, and she was where he landed, waiting, with a lit match held to his coat.
+!{"hp":74}
+HEALTH: 74 of 360. The coat is on fire.
+
+@rab15
+Then she stopped looking at Dennis at all.
+She turned the knife over and walked to where the Rabbit stood in the ash. She did not hurry. It did not move.
+“Let her, Mr. Pike,” said the Rabbit. “I owe it.”
+“Shut up.” He was already there, on his knees, with the lid up and most of himself behind it. “You owe it, you pay it some other way.”
+The knife came round the lid and into his arm.
+!{"hp":41}
+HEALTH: 41 of 360.
+Alice looked at the arm, and at what was behind it, for longer than a fight allows.
+“He never did that for me,” she said.
+
+@anklets15
+He rolled in the ash to put it out, on the correct shoulder.
+Coming up, he found the White Knight's four spiked anklets in his hand. He did not stop to think how silly it was. He flung them down in the ash, where they vanished entirely.
+“Watch out for sharks,” said Dennis.
+She stepped, and said something short, and hopped.
+^SHARKS PREVENTED: 0. ALICES: 1.
+!{"bag": ["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x2","Silver whistle","Knee guards","Herald's satchel","Brass bell","Dish cover","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Doorknob","Jubjub tail feather","Card Coat"]}
+
+@open15
+It bought him four seconds, and then she was over him with the knife.
+He had a ladle, a hurt arm and a rabbit to protect. He had one other thing. It was right there, a little hungry mouth that came when it was called, and she was standing on such a convenient spot.
+He did not wait for the alarm.
+He opened it.
+
+@hole15
+He opened it under her on purpose.
+Not for china, not for spears, not because the hour had come and somebody must go. He looked at a person who could talk, and was talking, and he aimed.
+The ash fell in. The stump fell in.
+Alice was not there. She had stepped off it before it had finished opening, like a woman who knows exactly how long they take.
+
+@there15
+“There it is,” said Alice.
+She sat down on a fallen trunk and looked at him, not angry at all, and tired to the bone.
+“Ten minutes. It took me nearly a year.”
+!{"enemy":null}
+Dennis slammed it shut. He was shaking. “I wouldn't have,” he said.
+Nobody said that he wouldn't have.
+
+@crownup15
+^CROWN RISING|It counts what you aim at.
+!{"crown":25}
+CROWN: 25.
+He had swallowed nothing. The hole was as empty as his stomach. The little shape filled five places all the same, and made its warm noise, and he put his hand over it as if that would make it be quiet.
+
+@spare15
+“I'm not going to kill you,” said Alice. “If I kill you, she sends another, and I have to do all this with a stranger.”
+She wiped the knife on her apron.
+“You've got till your watch runs out to think of something better than mine or hers. I couldn't.” She looked at the Rabbit. “He couldn't.”
+Then she walked off among the black trunks.
+
+@soup15
+“Hey,” said Dennis to her back.
+She did not turn, but she stopped.
+“There's soup. At the house. You come in the front, you don't burn nothin', you get soup twice a day and nobody hits you.” He swallowed. “Just so you know it's there.”
+She stood among the trunks with her back to him for the length of a whole match. Then she went on.
+
+@midnight15
+Midnight found them still sitting there.
+!{"days":11,"hunger":80}
+COUNTDOWN: 11 DAYS. HUNGER: 80.
+It was the longest he had ever stayed where somebody had left him.
+
+@level15a
+^LEVEL UP! LEVEL 26|3 points. For being alive, which is more than was planned.
+!{"lv":26,"xp":32500,"next":35100,"hp":370,"max":370}
+^LEVEL UP! LEVEL 27|3 more. She did not take anything from you that shows.
+!{"lv":27,"xp":35100,"next":37800,"hp":380,"max":380}
+^ACHIEVEMENT: STILL HERE|Survive someone who has already been you.
+
+@points15a
+!{"stats":[30,15,27,26]}
+STATS: Muscle 30, Speed 15, Grit 27, Nonsense 26.
+He did not look at them.
+
+@carry15
+The Rabbit had not moved from the spot where it stood when she went.
+“I was to show her the way out,” it said. “I had an appointment. I was detained.” It polished its spectacles on a waistcoat that only made them worse. “I have been late for it for thirty years.”
+Dennis crouched down, which the clockwork let him do, and waited for the rest.
+
+@rest15
+There was no rest.
+“Get on,” said Dennis, after a while, and turned his back.
+“You are not angry with me, Mr. Pike?”
+“I left a lotta people waitin' on a porch,” said Dennis. “Get on.”
+
+@hundred15
+Some way on, Dennis spoke over his shoulder.
+“She said you was there. What's a hundred look like?”
+The Rabbit did not answer at once. It took off its spectacles, and did not polish them, only held them.
+“It looks,” said the Rabbit, “like a very tired woman, explaining that it is for the children.” Its voice had gone thin. “And she is not lying, Mr. Pike. That is the thing I could not bear. She is not lying at all.”
+
+@walk15
+They walked until the ash thinned.
+He did not speak to me and I did not speak to him. I narrated quietly. Somewhere in the second mile he said, without looking up, “You still there?”
+“I am.”
+“Good,” said Dennis, and then he was angry about it, and walked faster.
+
+@child15
+“What was she like?” said Dennis. “Little.”
+The Rabbit was quiet for so long that I thought it had run down.
+“She argued,” it said at last. “About everything. She argued with a caterpillar. She said please.” Its claws moved on his collar. “She asked me every time whether we were nearly there.”
+Dennis walked on a way. “And were you?”
+“No,” said the Rabbit.
+
+@salt15
+The air changed all at once.
+Salt. Wet sand. And over it, something so good that the watch rang like a doorbell and his knees nearly gave: butter, lemon, fresh bread.
+Below them lay a beach, and on the beach a table laid for two, and a great shape in a napkin half rose from its chair.
+
+@walrus15
+“Dear boy!” cried the Walrus, waving a tiny fork. “My dear, dear boy. You look famished.”
+The Hunger stood at eighty.
+END OF CHAPTER FIFTEEN. Next: The Walrus and the Contractor.

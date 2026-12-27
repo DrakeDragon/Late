@@ -1,0 +1,308 @@
+## The wall
+
+@morning18
+Morning found the egg still talking.
+It had talked all night. Dennis had lain in the grass with his sleeve buttoned down over his arm and heard every word, and there were a great many, and some of them he would not have said came from any language.
+
+@wall18
+The wall ran from one side of the world to the other.
+It was red brick, two men high, and no wider on top than a loaf of bread. On it sat a person in a blue cravat, or a blue belt. It was difficult to say. He had no neck and no waist and a firm opinion about both.
+“You may approach,” said Humpty Dumpty, “in the sense in which I mean it.”
+
+@egg18
+“You're a egg,” said Dennis.
+The face changed color from the top down.
+“Egg,” said Humpty, “is a word. When I use a word, it means what I pay it to mean. I pay egg on Saturdays. It means a gentleman of property.”
+^HUMPTY DUMPTY · LEVEL 34|Gentleman of property. Do not mention breakfast.
+
+@quiet18
+“Cat,” said Dennis, out of the side of his mouth. “That the guy?”
+“Yes,” I said.
+He waited for the rest. There is usually a rest. I will ordinarily tell you a person's family, his debts and the worst thing he did at a party. I had not managed more than one word at a time since the clock.
+
+@quiet18b
+Dennis noticed.
+“Huh,” he said. He did not say anything kind. He looked at the flagpole of a dead tree where I was sitting, and he looked a long moment, and then he picked up his tray and walked to the wall.
+
+## Words
+
+@arm18
+From up there the egg could see a long way down.
+“What is that on your arm?” said Humpty.
+The sleeve had ridden up. NINE, it said, in black, a little smeared. SOUP WAS GOOD.
+“Nothin'.”
+“Then it's mine,” said Humpty comfortably, “for nothing is a thing I can do something with.”
+
+@offer18
+He leaned out, far, holding his own knees.
+“I can fix that for you,” he said, in a soft voice. “Nine is a word. I have only to pay it a little extra. Nine shall mean a number. A very nice one. After eight.”
+“So?”
+“So last night you fed your watch a number. Who was ever hurt by that?”
+
+@wants18
+Dennis stood still.
+It was not a trick, or not only. I have seen this egg's work. He could do it. By noon Dennis would remember a number going down a hole, and sleep well, and wonder why he had written soup on himself.
+His hand went to the sleeve and stayed there.
+
+@refuses18
+“Nine was a guy,” said Dennis.
+“For the present.”
+“He was a guy. Had a mustache he drew on himself. You leave him alone.” He pushed the sleeve all the way up, to the elbow, and it stayed up.
+“You'd sleep,” said Humpty, gently.
+That one went in. Dennis had not slept right in a week. He stood with his eyes on the grass, and I saw him think about one whole night of it, flat on his back, with nothing behind his eyelids but dark.
+“Yeah,” he said. “I bet I would.”
+He did not roll the sleeve down.
+
+@insult18
+“How ungracious,” said Humpty, and drew himself up. “One offers a man a clean shirt.”
+“Get down here.”
+“Down,” said Humpty, with great pleasure, “means up.”
+!{"enemy":{"n":"Humpty Dumpty · Lv 34","hp":900,"max":900}}
+^BOSS FIGHT: A WAR OF WORDS|He has never lost an argument. He has never finished one.
+
+@fallup18
+Dennis fell off the ground.
+He went past the wall, past the egg, who bowed, and past a surprised bird. About the height of a water tower Humpty remembered that he had not said what up meant, and it turned out to mean the usual thing.
+!{"hp":360}
+HEALTH: 360 of 440. Down is very hard from there.
+
+@ladle18
+He climbed the wall with the ladle in his teeth.
+He got astride the bricks, took a good grip, and swung for the cravat.
+“Ladle,” said Humpty, without the least haste, “means feather.”
+
+@feather18
+It brushed the egg gently under the chin.
+Humpty giggled. “Again!”
+Dennis looked at what he was holding. It was long, grey and fluffy, and it had been with him since the pepper kitchen.
+
+@hug18
+He threw a punch instead.
+“Hit means hug,” said Humpty.
+And so Dennis, forty-four years old, two hundred and thirty pounds, held a large egg tenderly to his chest on top of a wall and could not let go.
+“I ain't enjoyin' this,” he said into the shell.
+“Enjoy,” said Humpty, “means—”
+
+@spicy18
+Extra Spicy Delivery, at no distance whatever.
+You cannot pay a word to mean something while you are sneezing. It takes a clear head and a great deal of breath. The egg had neither for some seconds, and Dennis's arms came back to him.
+!{"enemy":{"n":"Humpty Dumpty · Lv 34","hp":820,"max":900}}
+EXTRA SPICY. Shell cracks: one, small.
+
+@think18
+He sat on the bricks, breathing, with a feather in his fist.
+He is not a quick man with words. He reads with his finger. But he has spent four years finding houses, on streets where the numbers were gone and the signs were turned, and he knows one thing about the names of places.
+“You can call it whatever you want,” said Dennis slowly. “The house don't move.”
+
+@address18
+He did not say it to the egg.
+He held up the feather and looked at it, firm.
+“Feather,” he said. “You're at the wrong house.”
+The word went. You could see it go, seven small letters hurrying off along the top of the wall, looking for the right number. What was left in his hand was heavy and round at the end.
+
+@ladleback18
+“That's cheating!” cried Humpty.
+“That's deliverin'.”
+The ladle rang off the side of his head.
+!{"enemy":{"n":"Humpty Dumpty · Lv 34","hp":700,"max":900}}
+SKILL UPGRADED: WRONG ADDRESS 2. It now works on words.
+
+## All her horses
+
+@hooves18
+Something was coming along the foot of the wall.
+It clopped. Humpty heard it first, and the change in him was wonderful. All the color came back and he sat up straight as a pudding.
+“There!” he said. “She promised. If ever I should fall, she said. All her horses!”
+
+@horses18
+There were five of them, and they were clubs, and they rode hobby horses.
+A hobby horse is a stick with a head. They galloped these with tremendous seriousness, making the noise with their own mouths, and lowered their spears.
+!{"enemy":{"n":"Club Horsemen","hp":400,"max":400}}
+^SECOND FRONT: ALL HER HORSES|And some of her men.
+
+@count18
+Dennis counted them, and then he counted them again.
+Ten, seven, five, three, two. No nine. He knew there would be no nine. He looked for one.
+That is what got him the first spear.
+!{"hp":300}
+HEALTH: 300 of 440. Look where you're standing.
+
+@tray18
+He came down off the wall with the tray in front of him.
+Two spears went into the corn section. He turned the tray, and both men came off their sticks, still making the noise.
+!{"enemy":{"n":"Club Horsemen","hp":290,"max":400}}
+
+@words18
+From above, Humpty helped.
+“Tray,” he sang out, “means window!” The next spear went straight through it and along Dennis's ribs.
+!{"hp":250}
+HEALTH: 250 of 440.
+“You said wrong house to it,” said the Rabbit, from the grass. “Say it again, Mr. Pike.” But there was no time between spears to say anything to anybody.
+
+## Trimmer
+
+@corner18
+They had him against the bricks.
+Five spears, a wall behind, and an egg over his head choosing words. He had one hit left in him of any size.
+Under the card coat he still wore the green jacket the Rose Tree gave him. It had been scratching him for days.
+
+@leap18
+He went up crooked.
+It was the Bishop's way, off one corner, and at the top of it, for want of any better idea, he hugged his knees and turned over. The card coat flew open. Every thorn on the jacket stood out as long as a finger.
+
+@trimmer18
+He came down spinning.
+He went along the line of them like a man doing somebody's hedge in a hurry. Spears came off at the grip. Hobby horses lost their heads, which were only socks. A great quantity of stuffing went up and stayed up.
+!{"enemy":{"n":"Club Horsemen","hp":0,"max":400}}
+
+@fusion18
+He landed on his feet, to everyone's surprise.
+^FUSION: HUMAN HEDGE TRIMMER|Thorn Jacket plus Leap. Takes no slot. It lives in the coat now.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Half a rattle","Tea cosy","Sugar lumps x1","Silver whistle","Knee guards","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg"]}
+The jacket did not come off again. There was no longer any telling where it ended and the coat began.
+
+@soldiers18
+!{"enemy":null}
+Five men sat in the grass among the socks.
+The watch came up out of his shirt at once. It came up eagerly. It knew the way now.
+The ten of clubs saw it, and saw the writing on the arm, and began to cry without any noise.
+
+@nofeed18
+Dennis put his hand over the lid.
+He held it there much longer than he used to. It was harder than it used to be. Both of us knew it, and neither mentioned it.
+“Go on home,” he said. “Get.”
+
+@soup18
+They got. The ten looked back.
+“What'll we tell her?”
+“Tell her it was awful,” said Dennis quickly. “Tell her the soup was bad. Tell her I ain't got no soup. Don't you say one nice thing about me to that woman.”
+He made the man say it back to him twice.
+“The soup is bad,” said the ten of clubs.
+“Worst you ever had.”
+“But I haven't had it, sir.”
+“Then you're not even lyin'. Go.”
+I have rarely seen anything so careful done so badly. The man had smelled it from across the field, and he looked back over his shoulder at the pot three times before the hedge took him.
+“That one'll crack,” said Dennis, watching him go.
+
+## The fall
+
+@angry18
+!{"enemy":{"n":"Humpty Dumpty · Lv 34","hp":700,"max":900}}
+Humpty had watched his army walk away.
+“Coward,” he said. “Traitor. Those are words, and I have paid them both to mean you.”
+He began to stamp along the top of the wall on his little legs, shouting, and the bricks he shouted at turned into other things.
+
+@chase18
+The fight went along the wall.
+It went a mile. Brick meant butter, and Dennis skated. Wall meant wave, and it rolled under them both. He went after the egg on his clockwork knees and said wrong house to everything that moved.
+!{"enemy":{"n":"Humpty Dumpty · Lv 34","hp":480,"max":900}}
+
+@cracks18
+The cracks were running now.
+Dennis had not made half of them. I could see that and so, presently, could he. He would swing and miss altogether, and a new crack would open anyway, from the bottom up.
+Something was knocking.
+
+@rabbit18
+“Mr. Pike,” called the Rabbit. It had not kept up. Its voice came thin along the wall. “That is not his yolk.”
+Humpty stopped stamping.
+“Yolk,” he said, fast, “means nothing of the kind. Yolk means contentment. I am full of contentment.”
+The contentment knocked again.
+
+@knows18
+He sat down where he was.
+For the first time that morning he did not seem to have a word ready.
+“She set me up here,” said Humpty Dumpty, in an ordinary voice. “To keep it warm. She said a gentleman of property. I knew what I was. Why do you suppose I talk so much?”
+“So it can't hear nothin' else,” said Dennis.
+The egg looked at him with real surprise.
+“So it cannot hear itself,” said Humpty. “If I stop, it starts to practice.”
+Something under the cravat tried out a noise. It was a small wet noise, going up at the end, and the egg began at once, loudly, to recite the days of the week.
+
+@cosy18
+Dennis looked at the cracks, and at the long drop.
+Then he took off his helmet, and took out of it the knitted cosy with the bobble, and pulled it down over the top of the egg as far as it would go.
+“Hold still,” he said. “You're comin' apart.”
+
+@peg18
+The biggest crack ran under the cravat.
+He could not tape it and he had no glue. He had one clothes peg. He fished it out, looked at it a long second, and clipped the two edges of the shell together.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Half a rattle","Sugar lumps x1","Silver whistle","Knee guards","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg"]}
+
+@hold18
+It held for about a breath.
+“You were trying to knock me off,” said Humpty, gazing down at the peg.
+“Yeah, well. That was before you was scared.”
+
+@claw18
+A claw came through the shell beside the peg.
+It was as long as the ladle and it was wet, and it did not feel about for anything. It knew where Dennis was. It came across his chest and threw him off the wall.
+!{"hp":130,"enemy":{"n":"The Thing in the Egg","hp":9999,"max":9999}}
+HEALTH: 130 of 440.
+
+@catch18
+The egg went over after him.
+Dennis hit the ground, saw it coming, and did a foolish thing. He got up under it with his arms out.
+He caught Humpty Dumpty. I want that known, since the song does not say so.
+
+@sugar18
+His knees went and his ribs went.
+He put the last sugar lump in his cheek, lying underneath a gentleman of property.
+!{"hp":210,"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Half a rattle","Silver whistle","Knee guards","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Jubjub tail feather","Card Coat","School lunch tray","Clothes peg"]}
+HEALTH: 210 of 440.
+
+## What hatched
+
+@hatch18
+It did not matter that he had caught him.
+The shell opened from the inside, in one long seam, the way a thing opens when it is simply done. The cosy slid off. The peg flew into the grass.
+Humpty's face, on the larger half, looked surprised and then quite peaceful, and did not say another word.
+
+@jabber18
+What climbed out was mostly neck.
+It had wings like wet umbrellas and more claws than it could use at once, and two eyes that lit the grass orange. It was not yet as big as it was going to be. It was as big as a van.
+!{"enemy":{"n":"The Jabberwock · newly hatched","hp":9999,"max":9999}}
+
+@stare18
+It put its face down to his.
+He did not have a hand free and he did not have a breath to spare. It smelled him. It smelled the watch, and leaned on the watch, as one hungry thing leans on another.
+Then it opened its mouth, and tried out its first word.
+
+@sweetie18
+“Sweetie,” said the Jabberwock.
+It said it in a brand-new voice with no teeth behind it yet, carefully, the way it had heard it through the shell all those weeks.
+Then it went up into the air, badly, and flapped away toward the darkest wood there was.
+
+@after18
+For a while nobody did anything.
+!{"enemy":null}
+Dennis lay in the grass with half an eggshell beside him. He reached out and set it upright, so the face was to the sky. He found the peg. He found the cosy, and left it where it was.
+
+@voice18
+“Cat.”
+“Yes.”
+“You gonna do the thing or not?”
+“What thing?”
+“The voice.” He did not look at me. “Where you tell it like it's funny. I can't do this next part with just yes and no.”
+
+@announce18
+I cleared my throat, which I am not obliged to have.
+I informed him that he had been beaten by an omelet. I said he had lost a tea cosy in action. I described his hugging technique at some length, and offered to teach it.
+“There he is,” said Dennis, and put his arm over his eyes.
+
+@level18a
+^LEVEL UP! LEVEL 34|3 points. For winning an argument with a breakfast.
+!{"lv":34,"xp":56100,"next":59500,"hp":450,"max":450}
+^LEVEL UP! LEVEL 35|3 more. Half for the hedge, half for the catch.
+!{"lv":35,"xp":59500,"next":63000,"hp":460,"max":460}
+^ACHIEVEMENT: ALL HIS HORSES|You caught him. Nobody else even brought a horse that worked.
+
+@points18a
+!{"stats":[38,23,27,34]}
+STATS: Muscle 38, Speed 23, Grit 27, Nonsense 34.
+“Don't say nothin' about the Nonsense,” said Dennis. I said a great deal.
+
+@midnight18
+The sun went down on schedule, for once.
+!{"days":12,"hunger":65}
+COUNTDOWN: 12 DAYS. HUNGER: 65.
+He had fed it nothing all day. It let him know. He sat with his back to the wall and his hand on the lid, and looked at the orange glow moving about, far off, in the trees.
+END OF CHAPTER EIGHTEEN. Next: Jabberwock.

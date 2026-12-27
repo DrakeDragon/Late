@@ -1,0 +1,285 @@
+## Through the round door
+
+@peek6
+The smoke letters hung there long enough to be rude.
+W. H. O.
+“Delivery,” said Dennis to the door, having no other answer on him, and he opened it.
+I would like it noted that he did not look through first. He had his ladle up and his pot lid on his arm and a pig under his foot, and he opened a strange door in the middle of the night the way he had opened ten thousand others, expecting somebody in pajamas.
+
+@garden6
+There were no pajamas.
+There was a garden, if you are generous. Everything in it came in the wrong size. The grass stood taller than he did and then, a step later, came up to his ankle. Daisies as wide as kiddie pools turned to look at him. A snail went past at a pace I can only call aggressive.
+The sky was the green of old bathwater. It was not quite night in there, and it was not going to get any nearer.
+“Huh,” said Dennis.
+“That's your whole report?”
+“It smells like a dorm.”
+
+@cap6
+In the middle of it all stood a mushroom as tall as a porch.
+On the mushroom sat a caterpillar, blue, the length of a hatchback, with its front half upright and many small hands folded and unfolded in its lap. It was smoking a hookah with a hose that went round the mushroom twice. It had the face of a man who has been asked to cover somebody else's shift.
+It did not look at Dennis for a long time.
+I have seen it do this to kings. One of them left a kingdom behind, waiting.
+
+@who6
+“Who,” said the Caterpillar at last, “are you?”
+The words came out in smoke, and the smoke went up Dennis's nose.
+“I'm the neighbor. You knocked. With the,” Dennis waved at the air. “Letters.”
+“I did not ask where you live. Who are you?”
+^ENCOUNTER: THE CATERPILLAR|Level 40. Not hostile. Not helpful. Do not mistake these for each other.
+
+@names6
+“Dennis.”
+“That is what you are called. A dog is called something.”
+“Fine. Dennis Pike. Forty-four.”
+“That is a number of years. A rock has more.” The Caterpillar drew on the hose and the hookah bubbled like a stomach. “Who are you?”
+
+@job6
+“I deliver pizza.”
+“That is what you did.”
+Dennis opened his mouth and shut it again. It was a fair hit. He had been in this place long enough that nobody was going to get a pizza on time, and I suspect Slice of Life had already given somebody else the car magnet.
+“I'm a guy with a Hole in his chest.”
+“That is what happened to you.”
+“I'm the guy who beat your Walrus. And your cook. And ten of them cards.”
+“That,” said the Caterpillar, “is what happened to them.”
+
+@nothing6
+Dennis stood in the wet grass with a lid on his arm.
+I kept expecting him to say something rude, since rude is where he keeps the spare answers. He did not. He thought about it honestly, which was a mistake, and I watched him go looking for himself in the places a man would look. His mother's street, with the doors that had no color now. A school he could only remember the smell of. A woman laughing in a kitchen who might have been somebody important or might have been a commercial.
+The Caterpillar waited.
+“I don't know,” said Dennis.
+“No,” said the Caterpillar, not unkindly. “You are leaking.”
+!{"xp":2200}
+EXPERIENCE: +100. Nobody enjoyed it.
+
+## One side and the other
+
+@offer6b
+“The watch eats rooms and pays for them out of you,” said the Caterpillar. “You have noticed this.”
+“I've been writing stuff on the wall.”
+“On the wall. Good. Walls are famous for never being taken.” It unfolded two of its hands and patted the mushroom under it. “I will sell you nothing and tell you one thing. One side will make you grow. The other side will make you shrink.”
+“One side of what?”
+The Caterpillar looked at the mushroom. The mushroom was round.
+“Of course,” it said, “of the circle,” and went back to its hose.
+
+@pick6
+Dennis walked all the way around the mushroom looking for the sides.
+Then he did the sensible thing, which was to break off a piece from where he stood and another from where he ended up, and put them in separate pockets, and forget at once which pocket was which.
+^LOOT: TWO PIECES OF MUSHROOM|One Grower. One Shrinker. No labels. Enjoy.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Pepper Cloud (benched)","Mushroom (left pocket)","Mushroom (right pocket)"]}
+
+@bite6
+“You're not going to eat that,” I said. I said it from a daisy. I wanted to be on record.
+“It's a mushroom. I seen a lot of mushrooms.”
+“You've seen them sliced, from a can, on top of things.”
+He bit the left one.
+
+@grow6
+It did not tickle. I want that understood, because people assume it tickles.
+His neck went first. It went up like a periscope, and the rest of him came after it in a hurry to stay attached. His sleeves ran up to his elbows. His shoes complained. The daisies went from kiddie pools to coasters, and the Caterpillar became something you might find on a tomato plant and feel bad about.
+
+@tall6
+He stopped growing at about the height of a water tower.
+His head was in the green sky, and the sky turned out to be low and damp. A bird flew into his ear, decided it was not for her, and flew out again screaming about serpents.
+“I can see the whole thing from up here!”
+“See what?”
+“All of it. There's a chessboard. There's a big red house with flags.” He was quiet. “There's a whole lot of little tables set for lunch.”
+I did not comment on the tables. Put that down as a rare event.
+
+@other6
+He ate the right one.
+He did this without looking, from a great height, with fingers the size of canoes, and it is a credit to the thimble in his pocket that he did not eat that instead.
+
+@shrink6
+Down was worse than up. Down he went all at once, like a dropped tray.
+His chin hit his shoes. His shoes hit the moss. The moss closed over his head and turned out to be a forest, a wet green one with trunks you could not get your arms around, and somewhere above it, very far away, a pig was looking for him.
+
+@thumb6
+He was the size of your thumb.
+Everything on him had come down with him, which was a mercy, and so there he stood among the moss with a lid the size of a shirt button and a ladle you could have lost in a keyhole.
+“Cat,” he squeaked.
+“Yes?”
+“Don't you laugh.”
+I did not laugh. I purred for a solid minute in a manner that could be mistaken for it.
+
+## The Stag
+
+@rustle6
+Something was coming through the moss.
+It came the way heavy things come, without bothering to go around. The trunks leaned out of its road. Dennis, who has had dogs let loose on him by customers, stopped squeaking and put his back to a pebble.
+
+@stag6
+The first thing through was a pair of horns.
+They were black and branched and each one was longer than all of Dennis. Behind them came a head like a car door, and six jointed legs, and a back as glossy as a new hearse.
+^FIGHT: THE STAG|Beetle. Husband. Father of forty. Extremely territorial about this particular moss.
+!{"enemy":{"n":"The Stag · Lv 9","hp":300,"max":300}}
+“You're standing,” said the Stag, “on the lawn.”
+
+@charge6
+“I'm just passing through!”
+“Everybody's just passing through. Then there's a path. Then there's foot traffic.” The horns came down. “Then there's a snail.”
+It charged.
+
+@ram6
+Dennis got the lid up. That is the whole of what he got up.
+The horns hit it and he left the ground, lid and all, and traveled about a hand's width, which at his size is across a parking lot. He came down in a drop of dew and went all the way inside it and hung there looking surprised until it popped.
+!{"hp":132}
+HEALTH: 132 of 180.
+
+@ladle6
+He came out of the dew swinging.
+The ladle rang off the beetle's head and did nothing at all. He hit it again, lower. Again nothing. It was like beating a kettle.
+“That all you got, sprout?”
+!{"enemy":{"n":"The Stag · Lv 9","hp":285,"max":300}}
+LADLE. -15. Do not be proud of this.
+
+@pinch6
+The horns closed.
+They closed around his middle, one on each side, and lifted him up so that his sneakers ran on nothing. The Stag squeezed. Something in Dennis's ribs gave an opinion.
+!{"hp":84}
+HEALTH: 84 of 180.
+“Cat! Do something!”
+“I'm narrating.”
+“Do it helpful!”
+
+@thimble6
+There is a silver thimble in this story. He was given it as a prize, for running in a circle.
+At his old size it was a keepsake. At this size it was a bucket of solid silver. He dragged it out of his pocket with the horns still crushing him, and jammed it open end down over the tip of the left horn, and then the Stag could not close any further, because there was a thimble in the way.
+“What is that. What did you put on me.”
+He dropped out between the horns like a coin out of a phone.
+
+@knife6
+He still had the Walrus's knife.
+He did not go for the shell. He has learned something about shells. He went under, between the second leg and the third, where the glossy part stopped and there was only soft brown joint, and he went in with the point and hung on.
+!{"enemy":{"n":"The Stag · Lv 9","hp":190,"max":300}}
+BOX CUTTER. -95.
+The Stag said a word that beetles save.
+
+@buck6
+It bucked. It spun. It ran up one trunk of moss and down the next with a man hanging off its armpit, and the man was yelling the entire way, and what he was yelling was “Sir! Sir! I just deliver it!”
+Which, as you know, is already a skill of his. He had never tried it that loud.
+The Stag stopped. It could not help stopping. All six knees locked while it considered whether it had been rude to a working person.
+^SKILL UPGRADE: SIR, I JUST DELIVER IT|Now it stuns, too. Works on anyone who has ever felt bad about a tip.
+!{"enemy":{"n":"The Stag · Lv 9 · stunned","hp":190,"max":300}}
+
+@flip6
+You do not get long with that one. He used all of it.
+He got his shoulder under the edge of the shell and the ladle under his shoulder and a pebble under the ladle, and he pushed with both legs until his face went purple. The Stag came up, and up, and hung on its edge, and went over on its back with all six legs going.
+!{"enemy":{"n":"The Stag · Lv 9","hp":90,"max":300}}
+FLIPPED. -100.
+
+@wife6
+“Gerald?”
+The voice came from the moss. So did another beetle, without horns, with a dish towel. And behind her came the children, and there were, as advertised, forty.
+“Gerald, is that man hurting you?”
+“Little bit, Doreen.”
+
+@swarm6
+They came over him like a spilled box of buttons.
+They were small beetles, but he was a small man, and each one came up to his chin. They got his ankles. They got the lid. One got the ladle and ran off with it and another got his cap and put it on.
+!{"hp":31,"enemy":{"n":"The Stag's Family · 40","hp":400,"max":400}}
+HEALTH: 31 of 180.
+From under the pile came one hand. It was feeling around for a pocket.
+
+## Very big
+
+@gulp6
+There was one more bite of the left mushroom.
+He had lint on it and a child beetle attached to the other end of it. He did not negotiate. He put the whole thing in his mouth, child's share and all, and chewed.
+
+@loom6
+I watched the pile of beetles rise.
+It rose because there was a man under it, and the man was coming up like bread. Beetles slid off his shoulders. Gerald, still on his back, looked up, and up, and his legs slowed down.
+“Oh,” said Gerald. “Doreen. Take the kids inside.”
+
+@stomp6
+Dennis did not see the kids. That is the truth of it. He was up where the bird was, dizzy, with something still crawling in his sock, and he stamped to get it out.
+CRUNCH.
+^CRITICAL HIT|-400. That was the whole family. All at once. With one sneaker.
+!{"enemy":{"n":"The Stag's Family · 40","hp":0,"max":400}}
+
+@lift6
+He lifted the foot.
+I have seen him look at the Two of Clubs, and at a flattened army, and at a cook on the floor of her own kitchen. I had not seen this particular face. He stood on one leg in the green sky and would not put the other one down anywhere.
+“No,” he said. “No no no. Were those the little ones?”
+
+@buttons6
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Pepper Cloud (benched)"]}
+He ate the other mushroom to get close, and overshot, and nibbled the first to come back, and after some bouncing he arrived at about three inches, on his knees, beside the print of his own shoe. There was nothing left of either mushroom now but crumbs.
+The children were in it. They were pressed flat into the soft ground like forty brass buttons.
+One of them opened an eye.
+“Again,” it said.
+Beetles, it turns out, are built for this. The moss is soft and the shells are not.
+
+@doreen6
+Dennis dug them out with the thimble, one by one, and counted out loud, and got thirty nine, and nearly had a heart attack with what heart he has left, and then found the last one wearing his cap.
+Doreen watched him do all of it with her arms folded.
+“You could have left them,” she said.
+“In a footprint?”
+“Things that win, around here, generally do.”
+
+@yield6
+“The lawn's yours,” said Gerald, who had been set right way up. “I know how it goes. You win it, you feed it to the Hole, we move into a teacup.”
+The watch had heard the word feed. It was ticking fast against Dennis's ribs.
+“I don't want your lawn. I got a room that needs something growing in it.” Dennis wiped his face with his sleeve. “You keep living here. You just live here in my place. Rent is you keep the cards off the lawn.”
+Gerald looked at Doreen. Doreen looked at the sneaker.
+“Is there parking,” said Gerald.
+!{"enemy":null,"xp":2600}
+VICTORY. +400 XP.
+
+## The second room
+
+@claim6
+The watch took the garden without taking a bite of it.
+A gold line ran out of Dennis's chest, around the grass, around the daisies, around the mushroom and the forty children, and met itself at the round door. The line clicked shut like the lid of a lunchbox.
+^ROOM CLAIMED: THE MOSS GARDEN|Second room. Tenants included. They have opinions.
+!{"dungeon":"2 rooms: Kitchen, Moss Garden · 1 trap","days":9,"xp":2800}
+
+@card2
+ROOM STATUS: THE MOSS GARDEN.
+LIVES HERE: Gerald, Doreen and forty beetle children.
+FIGHTS WITH: all forty children at once.
+RENT: the card.
+COUNTDOWN: 9 DAYS.
+
+@level8
+The number over his head turned over.
+^LEVEL UP! LEVEL 8|3 points. Health restored.
+!{"lv":8,"next":3600,"hp":190,"max":190}
+
+@points8
+He did not even argue about them this time. He put one in Muscle, on account of the ladle. One in Grit, on account of Gerald.
+The third he held onto until I coughed.
+“Fine,” he said, and put it in Nonsense, and looked away, so he did not have to see how pleased I was.
+!{"stats":[11,2,19,7]}
+STATS: Muscle 11, Speed 2, Grit 19, Nonsense 7.
+
+@molts6
+There was still the matter of supper.
+Doreen solved it. Beetle children outgrow their shells weekly, and she had a heap of old ones by the back step that she had been meaning to do something about. Empty, brown, crisp, and not one of them had a word to say.
+He fed them to the watch like potato chips.
+!{"hunger":20}
+HUNGER: 20. You may have found a loophole. She never looked for one.
+
+@ask6
+The Caterpillar had not moved. It had watched the whole war from its porch without missing a puff.
+“Who,” it said, “are you?”
+
+@answer6
+Dennis stood there with a child beetle on his shoulder and soup still drying in his shoes.
+“I still don't know,” he said. “I got holes in it. I'm working from a wall.” He thought. “I know I don't step on people if I can help it. And if I do, I go back and dig.”
+The Caterpillar smoked on that for a long while.
+“It is not an answer,” it said. “It is the first thing you have said that could grow into one.”
+
+@warn6
+It gathered up its hose, the whole long length of it, and began to wrap itself for bed.
+“Ask your cat,” it said from inside the first layer, “what he was doing on the road the night you came.”
+Dennis turned around. I was studying a daisy with enormous interest.
+“What's he mean.”
+“He's a bug on a fungus. He means all sorts of things.”
+
+@roses6
+He might have pushed. I believe he was getting ready to.
+Then the far hedge of the garden shook, and a smell came through it, thick and oily and not like flowers. It was house paint. Somewhere beyond the leaves several voices were saying hurry, hurry, she's coming, and a brush was slapping at something that did not care to be painted.
+Red ran under the hedge in a thin line and stopped at the toe of his sneaker.
+Dennis looked at it. He picked up his ladle, which a child returned to him, only slightly chewed.
+END OF CHAPTER SIX. Next: Painting the Roses.

@@ -1,0 +1,264 @@
+## Teapot prison
+
+@hedge9
+Dennis put his eye to a gap in the hedge.
+On the other side was a tea table laid in the road, and round it sat four soldiers of the suit of Clubs, being as pleased with themselves as men can be who have been sent to do a small job and have done it.
+In the middle of the table was a teapot the size of a coal scuttle. The lid was tied down with string.
+
+@rattle9
+The biggest of them, who had a Ten on his chest, picked the pot up in both hands and shook it like a moneybox.
+“Wakey,” said the Ten.
+Clank, went something inside.
+“Wakey wakey! Who's a sleepy girl?”
+“Five more minutes,” said the teapot.
+The men fell about. One of them laughed so much that he folded.
+
+@kid9
+Dennis did not laugh.
+I have watched him be hit, bitten, peppered and sat on, and he has complained about every bit of it. When he is truly angry he does not say anything. He tightens his apron strings.
+“That's a kid in there,” he said.
+“That is a Dormouse,” said the Rabbit, at his elbow, “under arrest for sleeping during the Queen's own speech.”
+“That's a kid in there.”
+
+@speech9
+The Rabbit explained, from behind his sleeve.
+The Queen had been giving a speech about gratitude. It was in its fourth hour. Every subject in the garden was standing up and looking grateful, and one of them was lying in a flowerbed with her mouth open.
+“Guards were sent to wake her,” said the Rabbit. It paused. “Several times.”
+“And?”
+“They are very short of guards who have knees.”
+Dennis was not listening. He had gone back to the gap, where the Ten was poking a fork down the spout.
+
+@plan9
+The Five wanted to charge. The Seven wanted to go round. Bill wanted to use what was in the sack, and was asked not to.
+“New rule,” said Dennis. “Grab the pot, don't drop the pot. Nothing else matters.”
+“And the guards?” said the Two.
+Dennis considered the guards.
+“They can matter a little.”
+
+@knock9
+Then he walked round the end of the hedge and knocked politely on a gatepost, because he had delivered to a lot of doors and it was habit.
+“Pizza,” said Dennis.
+All four of them looked up.
+“Did you order a pizza?” said the Three of Clubs.
+“I didn't order no pizza.”
+While they were having this out, he hit the Three with the lid.
+
+@brawl9
+^FIGHT: THE CLUB TEA DETAIL|Four soldiers, one table, one teapot. Do not drop the teapot.
+!{"enemy":{"n":"Tea Detail · Clubs","hp":300,"max":300}}
+The table went over. Cups went up. The Ten roared and came at him with the sugar tongs, which in his hands were as long as hedge clippers and twice as rude.
+Dennis took the tongs on the lid and answered with the ladle. CLANG. CLONK. The Four got a saucer in the ear from the Seven, who had never before in his life thrown anything.
+
+@tongs9
+The Ten got the tongs round Dennis's middle and squeezed.
+It hurt. It hurt through the tin, which bent. He kicked and could not reach the ground, and the Ten held him up for his friends to see.
+!{"hp":188}
+HEALTH: 188 of 230. TONGS.
+
+@toss9
+So he threw the lid.
+^SKILL USED: PIZZA TOSS|It comes back. Usually.
+It missed the Ten by a yard. The Ten laughed. The lid went on, rang off the gatepost, came round behind him, and took the helmet off the back of his head with the noise of a dropped tray.
+!{"enemy":{"n":"Tea Detail · Clubs","hp":190,"max":300}}
+PIZZA TOSS. -110. It was not even aimed.
+
+@juggle9
+The Ten let go of Dennis, stepped on a cream jug, and on the way down threw his arms up. The arms took the table. The table took the teapot.
+Up it went, turning over and over, with a small snore coming out of the spout.
+Everybody stopped fighting to watch.
+
+@catch9
+^SKILL USED: KNIGHT'S LEAP|Two forward, one to the side. The side is where the teapot is.
+He went two forward. He went one to the side. He arrived flat on his stomach with both oven mitts out, and the pot came down into them as soft as you like.
+!{"enemy":null,"hp":171}
+HEALTH: 171 of 230. The teapot is unhurt.
+“Got you,” said Dennis into the grass, and then lay still for a moment, having said that once before.
+
+@string9
+He cut the string with the oyster knife.
+“Hey,” he said, lifting the lid. “Hey, sweetheart. You're okay. You're out.”
+Inside, curled up with her tail over her nose, in a nightcap and a nightgown and one sock, was the Dormouse. She was about as big as a loaf of bread until she unfolded, and then she was about as big as a second-grader.
+She did not open her eyes. She patted the air, found his face, and pushed it away.
+
+## Sleep fighting
+
+@drums9
+That was when the relief detail came up the road.
+Six more Clubs, fresh, with spears, and a sergeant with a whistle. They saw four of their own lying in the jam. They saw a man in a tin hat holding the evidence.
+“Put down the prisoner,” said the sergeant.
+“Put down your spears.”
+“Ours are sharper than your prisoner,” said the sergeant, who had not been told about her.
+
+@boss9
+^BOSS FIGHT: THE RELIEF DETAIL|Six spears, one whistle, and one of you has your hands full.
+!{"enemy":{"n":"Sergeant of Clubs · Lv 15","hp":700,"max":700}}
+He could not swing with a child in his arms. He could not put her down among spears. He backed round the tea things, turning his shoulder to every point that came, and collected a great many of them in the shoulder.
+
+@spears9
+!{"hp":96}
+HEALTH: 96 of 230.
+The Thorn Jacket snatched one spear and the gardeners got another, and it was not nearly enough. A point went through the tin over his ribs and stayed long enough to be noticed.
+“Put her down!” cried the Rabbit. “You will be killed!”
+“Somewhere soft,” said Dennis, through his teeth. “Show me somewhere soft and I'll put her down.”
+
+@whistle9
+Then the sergeant blew his whistle.
+It was a good whistle. It was right in her ear.
+The Dormouse stopped snoring. Her eyes stayed shut. Her nose wrinkled, and she said, quite clearly and in no hurry at all, “Who did that.”
+
+@wake9
+She left his arms the way a cat leaves a bath.
+I have seen a great many things fight. I have never before seen anything do it lying down in mid-air with its mouth open. She had a teaspoon. Where she had been keeping it I will not guess.
+
+@knee9
+CRACK went the first kneecap.
+CRACK went the second, which belonged to the same man, so that he had nothing to stand on either way.
+“Five,” said the Dormouse, rolling over him, “more,” CRACK, “minutes,” CRACK.
+^ALLY ACTION: SLEEP FIGHTING|She will not remember any of this. They will.
+!{"enemy":{"n":"Sergeant of Clubs · Lv 15","hp":310,"max":700}}
+FIVE MORE MINUTES. -390.
+
+@duo9
+“Behind you!” Dennis yelled, and she did not care, being asleep.
+So he got behind her himself. He took the spears on the lid while she went about underneath at knee height. When one was too tall for her, Dennis brought him down to size with the ladle. When one hid under the table, she was already there, curled up, waiting.
+They had not been introduced. They were good together.
+Every time a spear came near her, the man in front of it discovered that Dennis was there first. Every time one came near Dennis, something small and furious bit its owner on the ankle without waking.
+
+@pepper9
+The sergeant got clear of the knees by climbing on a chair.
+^SKILL USED: PEPPER CLOUD|You remembered to hold your breath this time.
+Dennis held his breath, pulled his apron over her nose, and let fly. The sergeant sneezed himself off the chair. He sneezed all the way down.
+!{"enemy":{"n":"Sergeant of Clubs · Lv 15","hp":80,"max":700}}
+
+@last9
+The sergeant sat in the butter and held up both hands.
+The Dormouse advanced upon him, eyes shut, spoon raised.
+Dennis caught the back of her nightgown.
+“He's done,” he said. “Hey. He's done. We don't hit 'em when they're done.”
+She swung at Dennis instead, a lazy one, and it rang his helmet for a full minute. Then she yawned, turned around three times, and went to sleep on his foot.
+!{"enemy":null}
+
+@soup9
+He did not leave them in the road.
+He set the sergeant against the gatepost and splinted what could be splinted with spear shafts, and passed round the last of the sugar in their own cups. The sergeant watched him do it with deep suspicion.
+“What're you after?” said the sergeant.
+“Nothing. You're hurt.”
+“She'd have left us. No, I tell a lie. She'd not have left us.” He swallowed, and looked at the place in Dennis's chest where the watch ticked. “She never leaves anybody lying.”
+Then he would not say any more, and limped off with the other nine, two to a spear.
+
+@level9
+^LEVEL UP! LEVEL 13|3 points. Health restored.
+!{"lv":13,"xp":7800,"next":9100,"hp":240,"max":240}
+It came in two helpings, one for each lot of soldiers, and the second was close behind.
+^LEVEL UP! LEVEL 14|3 more. Somebody has been busy.
+!{"lv":14,"xp":9100,"next":10500,"hp":250,"max":250}
+
+@points9a
+He put them where it hurt.
+!{"stats":[17,2,25,13]}
+STATS: Muscle 17, Speed 2, Grit 25, Nonsense 13.
+Speed remains a matter between him and his knees.
+
+@loot9
+Then the loot, laid out among the crockery with its little paper tags.
+LOOT: One tea cosy, quilted, makes a fine helmet liner. Three sugar lumps. One silver whistle, slightly sneezed on.
+He tried the cosy under the helmet. It had a knitted bobble that stuck out of the top. The Five told him it looked very fierce, and the Five is a poor liar.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Walrus napkin","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x3","Silver whistle"]}
+
+## The first bed
+
+@carry9
+He carried her home.
+She weighed next to nothing and then, somewhere past the second gate, a good deal. He shifted her to the other shoulder. She drooled in the hinge of his armor.
+“She's not staying,” said Dennis.
+Nobody had said a word.
+“I'm just saying,” said Dennis, to a road full of people saying nothing. “I can't have a kid. I got a studio apartment. I got a fern, and I ain't gonna talk about the fern.”
+“It is a long walk,” said the Rabbit, “to explain so much to nobody.”
+He walked the rest of it with his mouth shut and his hand under her head, so that it would not knock on the tin.
+
+@kitchen9
+He laid her on a flour sack by the stove in the Pepper Kitchen.
+“Just till she wakes up,” said Dennis. “I got enough going on. I got a watch in my chest and a queen wants me for lunch. She's not my problem.”
+“She's asleep,” said the Seven. “She can't hear you.”
+“I'm telling you.”
+
+@midnight9
+Midnight struck.
+The watch had not forgotten the ten soldiers limping home past the window, every one of them able to say please. It made its suggestion. It made it loudly.
+!{"days":9,"hunger":70}
+COUNTDOWN: 9 DAYS. HUNGER: 70.
+
+@feed9
+He stood at the window with his hand flat on his chest.
+I looked at the little crown in the corner of the world. So did he. The sergeant was not far off. He was slow, having no knees to speak of.
+“Nope,” said Dennis.
+He fetched the teapot, and the tongs, and three broken spears, and fed them to the Hole one after another like a man putting laundry in a machine.
+!{"hunger":30}
+HUNGER: 30. CROWN: 8. Unchanged.
+
+@grumble9
+The watch was not pleased. China is not much of a supper. It gurgled at him for an hour, and he told it to shut up, and it nearly did.
+He sat against the door with both hands over his shirt and talked to it, the way you talk to a dog that wants what is on the counter. He told it about every bad meal he had ever eaten out of a glove box. He told it about gas station sushi. Somewhere in the second half of the sushi it gave up, and lay ticking, and sulked.
+
+@rabbit9
+The Rabbit came and sat beside him on the floor.
+“Ten men,” it said. “You might have had ten days.”
+“I might've had ten guys in my stomach.”
+“Do you regret it?”
+Dennis thought about the Ten of Clubs and his fork. He thought about him honestly, because it was late.
+“That one, a little,” he said. “Don't tell nobody.”
+The Rabbit looked at him over its spectacles, and went on looking, and at last nodded, as though he had got a sum right that it had not expected him to finish.
+The Rabbit did not argue. It polished a gear on its waistcoat, one that had come up in the night with a cough, and held it to the light of the stove, and put it away in its pocket with several others.
+“How many of those you got?” said Dennis.
+“Go to bed, Mr. Pike,” said the Rabbit.
+
+@cold9
+The stove burned low. The Dormouse shivered in her sleep.
+Dennis looked at this for a while. He tried it from the other side of the room. He announced that he was going to bed.
+Then he got up again.
+
+@build9
+^BUILD|One bed. No blueprint. He has strong feelings about the corners.
+He took four crates and the side of a broken cupboard. He took the flour sacks and stuffed them with the softest thing to be had, which was rose petals, of which there was no shortage since the sneezing.
+The oyster knife is not a saw. He used it as one. Bill offered to help with the nails by means of an explosion.
+
+@gifts9
+The others pretended not to be helping.
+The Seven happened to have a spare blanket, a square of red velvet of doubtful origin. The beetle children rolled in a thimble of water in case anybody woke thirsty. The rose tree pushed one branch in at the window and hung a single white bloom over the head of the bed, with its mouth tied politely shut.
+“She's not staying,” Dennis told them all.
+“No,” said the Seven. “Where do you want the blanket?”
+He showed it where.
+
+@tuck9
+When it was made he put her in it.
+He folded the top of the sheet down over the blanket. He tucked the sides, firm, but left the foot loose so she could kick. His hands did the whole thing without consulting him.
+He stopped with the last corner in his fingers.
+“Who showed me that,” he said. “Somebody showed me that.”
+
+@forget9
+I waited with him.
+He stood there. He faced MOM on the wall, and his mouth tried a few things. There had been a song that went with the corners. He got as far as the second note.
+I could have told him something kind. I would have had to make it up, and I do not.
+
+@kick9
+She kicked the foot loose, right where he had left it loose, sighed all the way down to her tail, and went under deeper than before. That much his hands had got right.
+
+@sock9
+“Mister,” said the Dormouse, without opening her eyes.
+“Yeah.”
+“You're loud.”
+“Yeah. Sorry.”
+“Where's my other sock?”
+“I'll find it,” said Dennis.
+
+@resident9
+^NEW RESIDENT: THE DORMOUSE|Sleeps 23 hours a day. Guards the other one.
+^ACHIEVEMENT: NOT MY PROBLEM|You made it a bed.
+He saw that one, and read it through, and said a word I will not repeat in a room with a child in it.
+Then he picked up the charcoal. Under DUM he did not write anything. A little way off, low down, where someone short might see it, he wrote SOCK.
+
+@poster9
+Toward morning something slapped against the window and stuck.
+It was a sheet of paper, still wet with paste. It showed a man of about forty-four with a tired face and a tin hat with a bobble on it.
+They had got the bobble. Somebody had been watching him since teatime.
+END OF CHAPTER NINE. Next: Wanted.

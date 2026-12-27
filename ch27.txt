@@ -1,0 +1,401 @@
+## Please stand by
+
+@dark27
+^NARRATOR NOT FOUND|Please stand by.
+. . .
+
+@static27
+^STILL NOT FOUND|Is there anybody in the building who saw anything?
+Uh. Hang on. Is there a button? There ain't a button.
+
+@on27
+Is this on?
+Okay. It's on, I guess. I can see it writing.
+This is Dennis.
+
+@me27
+I'm supposed to say what happens. Somebody's got to. So what happens is I walked home.
+The end of that part.
+
+@redo27
+No. That ain't how he does it. He does the sky.
+Okay. The sky was up. It was sort of orange and then it quit being orange.
+I don't know. It's a sky.
+
+@step27
+I got home. The Two was at the gate and the oysters was on the step.
+The Dormouse climbed out of my hood and went to hang up her armband. She didn't say nothing to me and I didn't ask.
+
+@where27
+The Two looked over my head, and then around, and then at the roof.
+“Where's his lordship, sir?”
+“I told him to quit.”
+“Quit what, sir?”
+“Me.”
+
+@kitchen27
+I put the waistcoat back on the Rabbit. He was asleep. I did the buttons wrong and had to start over.
+I didn't tell him who done it. I'm gonna say that right out, since I'm the one telling. I stood there and I didn't.
+Then I made soup, on account of it was something to do with my hands. Onion. The heel of the bread. I made too much because I was still making it for the Cat too, and he don't even eat.
+
+## Missing things
+
+@thin27
+Around supper time the gatepost wasn't there.
+Not knocked over. Just not. The gate was hanging off of nothing, being real polite about it.
+
+@thinb27
+Then we was short a chair. Then a oyster couldn't find its cousin.
+Then I went to say something about the moss room and I couldn't come up with what was in it.
+
+@two27
+“It's the quiet, sir,” said the Two. “When nobody's saying a thing, it doesn't keep very well.”
+“Since when?”
+“Since always, sir. His lordship never stops talking. Did you think that was for pleasure?”
+
+@think27
+I did think that.
+I thought it for about two hundred and some pages.
+
+@try27
+So I tried it. I stood in the yard and I said, “There's a gatepost.”
+Nothing.
+I said, “There's a gatepost that the left hinge is loose on and somebody carved a J in.”
+
+@post27
+There it was.
+It has to be what you actually seen. You can't just say the word. You got to have looked at it.
+^NEW ROLE: NARRATOR|No pay. No breaks. No experience required, evidently.
+
+@list27
+The Dormouse come out with her list and watched me do the other hinge.
+“That's counting,” she said.
+“It's telling.”
+“It's counting with more in it,” said the Dormouse, and went and sat down on the step to check me.
+
+## Names
+
+@names27
+Round about dark the Two started going thin around the corners.
+You could see the gate latch through the middle of him, between his two diamonds. He was being brave about it, which made it worse.
+
+@ask27b
+“Two of Diamonds,” I said. “Stands at the gate.”
+It didn't take. There's four of them in any building with cards in it.
+“What's your name?” I said. “Yours.”
+
+@percy27
+He was quiet so long I thought I'd lost him.
+“It's never been asked for, sir.” He looked behind him, in case. “It's Percy.”
+
+@percyb27
+“Percy,” I said. “Stands at the gate. Salutes wrong on purpose if he's mad at you.”
+He come back so solid he creased.
+^LOOT: ONE NAME|Can't be equipped. Can't be dropped either.
+
+@wrongname27
+I been here since before the leaves turned whatever color that is, and I never asked him.
+That's in. I'm the one telling and I'm leaving it in.
+
+@home27
+Then I thought about my place. The soup pot and the fern.
+Is anybody over there saying me? Gary ain't. Gary says big guy.
+Ma would. Ma on Alder Street would say me, I bet, every night, and get the hinges right.
+
+@home27b
+I set there with that longer than I had time for.
+Then I said her kitchen. The yellow one with the radio. I don't know if that does anything from here. I said all of it anyway.
+The drawer that sticks. The magnet shaped like Florida. The one chair with a phone book under the leg, and there ain't been a phone book in ten years, so that's how long it's been wobbling.
+I stopped there. I didn't have no more that I'd looked at good enough, and that's on me.
+
+## Toves
+
+@dee27
+Dee wanted to help. She stood by the pump and told it about itself.
+“It is a nice pump,” said Dee, “and we like it very much.”
+Half the handle come off. She had never once worked it.
+
+@bill27
+Bill tried too. Bill described the big poplar, from the top, in the finest detail anybody ever heard, and got it back with a extra branch.
+“Good one,” I said. He went pink all down the new tail.
+
+@night27
+It got dark and I kept going. Chairs. Oysters, one at a time, which is sixty.
+You can't rush a oyster. I tried saying two at once and they both come back sort of average. So you got to do the chip on one, and the other one's crooked hinge, and the one that hums.
+Somewhere in the forties something behind me started making a noise like a drill.
+
+@toves27
+They was about dog size. Kind of a badger, only slick, with a long nose that went round and round like a corkscrew.
+They was boring holes in all the places I hadn't got to yet.
+^SLITHY TOVES|They gyre. They gimble. They do not wipe their feet.
+!{"enemy":{"n":"Slithy Toves x9 · Lv 58","hp":8100,"max":8100}}
+
+@glaive27
+I got the glaive. I'm supposed to tell this part good.
+I hit the one on the left. Then I hit the one that was left of that one.
+
+@tovehit27
+One of them got me in the calf with the corkscrew and went round about three times.
+It hurt. There. That's the description.
+!{"hp":520}
+HEALTH: 520 of 680.
+
+@sneeze27
+I threw the Extra Spicy and four of them sneezed so hard their noses come unwound.
+EXTRA SPICY. -3,200.
+!{"enemy":{"n":"Slithy Toves x9 · Lv 58","hp":4900,"max":8100}}
+
+@nose27
+Turns out a tove can't bore and get hit at the same time. It's one or the other.
+The biggest one tried both. He got his nose stuck in the ground and went round instead, about forty times, and throwed up.
+
+@dormcount27
+“Six left,” said the Dormouse, from the step.
+“You could help.”
+“I am helping. You said five.”
+
+@spoons27
+While I'm on that. A tove dropped a corkscrew nose, clean off, still going.
+I stuck it in my pocket. It drilled a hole in the pocket and left, so I ain't counting it.
+
+@forgot27
+While I was doing that the rain barrel went, because I quit talking about it.
+So now I got to fight and talk. “Rain barrel,” I says, swinging. “Green. Got a frog in it. Frog don't pay.”
+
+@swing27
+That's the whole secret, turns out. You say the thing and you hit the other thing.
+“Back step.” Whack. “Third board squeaks.” Whack. “Oyster named whatever, you with the chip.” Whack.
+!{"enemy":{"n":"Slithy Toves x9 · Lv 58","hp":0,"max":8100}}
+
+@level27a
+^LEVEL UP! LEVEL 58|3 points. Nicely put.
+!{"enemy":null,"lv":58,"xp":165300,"next":171100,"hp":690,"max":690}
+It said nicely put. It was not nicely put. But it's the first one anybody's said to me since the road.
+
+## Mome raths
+
+@raths27
+Then come the raths. I don't know what a rath is. I seen them and I still don't.
+Green. Pig shaped, if a pig had been sat on. They was lost, and they was real mad about it.
+
+@grabe27
+They all stopped at the fence and outgrabe.
+I ain't going to describe outgrabing. It's between a whistle and a burp and it takes the paint off.
+!{"enemy":{"n":"Mome Raths · Lv 59","hp":9600,"max":9600}}
+
+@ears27
+It took a chunk off me through both ears.
+HEALTH: 380 of 690. And I lost my place. I couldn't think of one thing in the whole yard.
+!{"hp":380}
+
+@coat27
+So I did the coat. I looked down and did the coat.
+“Ten of spades, got soup on it. Seven of clubs, tore. Pocket where the hedgehogs was.” My knees come back.
+
+@room27
+“Room Service,” I says, and the kitchen come up through the middle of the herd with the oven open.
+ROOM SERVICE. -5,000.
+!{"enemy":{"n":"Mome Raths · Lv 59","hp":4600,"max":9600}}
+
+@address27
+The rest I sent home. I didn't know where home was for a rath, so I give them Gary's apartment.
+WRONG ADDRESS. -4,600.
+!{"enemy":{"n":"Mome Raths · Lv 59","hp":0,"max":9600}}
+
+@level27b
+^LEVEL UP! LEVEL 59|3 points. Gary has some visitors.
+!{"enemy":null,"lv":59,"xp":171100,"next":177000,"hp":700,"max":700}
+
+@loot27
+The raths left a tooth, a button, and a real ugly green sock.
+I put the sock with the other sock. They don't match. Nothing does.
+
+@two27b
+Percy brought me a cup of water and held it for me, because of my hands.
+“You're telling it very badly, sir,” he said. “We're all still here.”
+
+## Frumious
+
+@quiet27
+Long about three in the morning my voice give out.
+I'd done the kitchen twice. I was down to whispering at a spoon. I shut my eyes for what I'm gonna call one second.
+
+@hunger27
+I hadn't ate since the officers and it caught up all at once.
+My watch said three days. The step said nothing, because I wasn't saying it.
+!{"days":3,"hunger":70}
+
+@gone27
+When I opened my eyes there was a list on the step.
+Just the list.
+
+@bander27
+Something was going off through the Tulgey Wood, long and low and awful fast, with its jaws shut careful on a little hat.
+^BANDERSNATCH|You might as well try to stop one. People have mentioned this.
+
+@run27
+I run.
+There ain't no bar on it. I looked. No number, no level, nothing to take down. It's just ahead of you, and then more ahead of you.
+
+@runb27
+I threw the Extra Spicy and it was already past where I threw it.
+I said Wrong Address and there wasn't nothing to say it at. Branches got me across the face. I fell, got up, fell.
+
+@losing27
+And it was getting hard to see her, because I was too blowed to talk.
+The dress went first. Then the armband. The hat was still there, getting smaller.
+
+@stop27
+So I quit running.
+I know. I stood there with my hands on my knees in the dark, and I let it go off from me.
+
+@stay27
+I can't catch it. I been a fast driver and look how that come out.
+But I can stay put. I can stay put longer than about anything you ever seen. I waited four years for a raise.
+
+@tell27
+I planted my boots and I told it.
+“She's got a dishcloth for a armband. She counts. She writes it down crooked and reads it back right.”
+Way off, something slowed down.
+
+@tellb27
+“She don't say yes when she means no. She keeps a teaspoon. She walked two miles in the dark that nobody asked her to.”
+It turned around. It didn't want to. It was being pulled by the whole front of it.
+
+@come27
+It come at me then. Big as a delivery truck, all teeth and elbows.
+I seen it coming and I didn't move. I had her in it, and I wasn't done talking.
+
+@jaws27
+The jaws shut on me.
+And I didn't have no sigh. I looked for it. The one where I'm too tired to care what happens.
+I cared the whole way down.
+
+@fusion27
+^SKILL FUSION|Sir, I Just Deliver It + Extra Spicy Delivery. Somebody has stopped just delivering.
+^NEW SKILL: I'M NOT LEAVING|While you stand for somebody, nothing moves either one of you. Nothing.
+!{"skills":["I'm Not Leaving","Tea Break","Wrong Address","Room Service",""]}
+
+@notleaving27
+“I ain't leaving,” I said, from in there.
+The teeth stopped about a shirt button in. It pushed. I didn't go. It shook its whole head and I didn't go, and neither did nothing I was holding onto.
+
+@sneezeout27
+Then the pepper got in its nose from the inside, which is the other half of it, I guess.
+It sneezed us both about thirty foot, and lit out without looking back.
+
+@level27c
+^LEVEL UP! LEVEL 60|3 points. You did not catch it. You did not have to.
+!{"lv":60,"xp":177000,"next":183000,"hp":710,"max":710}
+
+@safe27
+She was in the leaves, mostly slobber.
+She sat up and got her hat on straight.
+“You talked about me,” said the Dormouse.
+“Had to.”
+
+@ok27
+She thought about that.
+“You got the teaspoon right,” she said, and that was all, and she let me carry her as far as the fence.
+
+@fence27
+At the fence I set her down on the top rail.
+I was feeling pretty good about the whole name business by then. “You got one?” I says. “A name?”
+“Yes,” said the Dormouse.
+
+@fenceb27
+“Can I have it?”
+She looked at me a real long time, with slobber on her ear.
+“No,” she said.
+
+@fencec27
+“Okay,” I said.
+I didn't ask again. I told it just how it was: She's got a name, and it's hers.
+She held real solid after that. More than she had all week.
+
+## The grin
+
+@dawn27
+It was getting light and I had the whole place to say again. My voice was a squeak.
+I set down on the step and started at the gatepost, and couldn't get past the hinge.
+
+@grin27
+There was a grin over the gate.
+No cat. Just the grin, way up, not saying nothing. It had been there a while. You could tell because the gate hadn't gone anywhere.
+
+@waited27
+“You been holding it?” I says.
+The grin waited. It was waiting to see was that a question I wanted answered.
+“Go ahead,” I said.
+
+@sorry27
+“I am not sorry you are here,” said the grin. “I would like to tell you that I am. You would prove it.”
+I just looked at it.
+
+@sorryb27
+“I am sorry that I pushed him. I am sorry that I let you think, all this while, that your hand did the whole of it.”
+It stopped. I kept waiting for the clever part.
+
+@nothing27
+“Is that it?”
+“That is all of it that's true,” said the Cat.
+
+@rules27
+I thought a long time. The Dormouse checked her list.
+“You can tell it,” I said. “But you don't tell it like you already know what I'm gonna do. And when you want somethin' off of me, you ask.”
+
+@agree27
+“And if you say no?”
+“Then it's no.”
+The grin looked at the Dormouse. The Dormouse looked at the grin.
+“Yes,” it said.
+
+@rabbit27
+“And you don't owe me the most of it,” I said.
+The grin stayed where it was a long time. Then it went over to the gatehouse, very low, the way you go when you'd rather not get there.
+
+## With permission
+
+@may27
+May I?
+I am asking. It is a new experience, and I don't care for it.
+“Yeah,” said Dennis. “Go.”
+
+@mayb27
+He did not look up. He went on picking tove off his glaive with a clothes peg.
+“And tell it right,” said Dennis. “All of it. Not just the parts where you come out nice.”
+There are not many of those. I went.
+
+@gatehouse27
+The Rabbit opened one eye.
+“Is that you?” he said.
+“Yes,” I said, and then I told him what I had done, in order, with nothing added. It did not take long. That was the worst part.
+
+@notyet27
+He listened to the end. He was holding his watch.
+“Not yet,” said the Rabbit, and turned his face to the wall.
+I have been refused many things. I had never before been glad of the word yet.
+
+@wall27
+Outside, the tenants were coming out to look at all their furniture. Somebody had told the Two about the Bandersnatch, and the Two was telling the oysters, badly.
+CROWN: 88.
+!{"crown":88}
+
+@points27
+Dennis spent nine points on the step.
+Three on Muscle, three on Grit, three on Nonsense.
+!{"stats":[73,33,42,59]}
+STATS: Muscle 73, Speed 33, Grit 42, Nonsense 59.
+
+@ask27
+He picked up the charcoal and wrote ASK FIRST on the wall, under the others.
+Then he looked up, to the exact spot.
+“What was you gonna say? On the road.”
+
+@finish27
+I had had a day and a night to improve it. I did not improve it.
+“I only wanted you to stop the car,” I said.
+
+@end27
+Dennis nodded. He did not say it was all right. He lay down on the step with his boots on, and said, “Wake me if anything's short,” and I began, very carefully, with the gatepost.
+END OF CHAPTER TWENTY-SEVEN. Next: Running Late.

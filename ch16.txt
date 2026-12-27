@@ -1,0 +1,295 @@
+## Dinner for two
+
+@seat16
+The chair was already pulled out.
+It was a good chair, deep in the sand, with a cushion on it and a view of the sea. Dennis looked at the cushion a good while. He had not sat on anything soft since before the fire in the wood.
+“Sit, sit,” said the Walrus. “You're walking like a man who's been stabbed.”
+“Sleeve,” said Dennis. “She got the sleeve.”
+
+@remember16
+The Walrus lowered his tiny fork.
+“You don't remember me.”
+“I remember you. You tried to eat a duck.”
+“You poured a bucket on me.” The Walrus's mustache trembled. “And then you poured a second one. Four thousand runners, sir, and nobody else ever thought that I might want the second bucket.”
+He dabbed his eye with a fresh napkin. Dennis still had the old one in his pocket.
+
+@bread16
+There was bread. There was butter in a dish with a little lid. There was lemon, and vinegar, and pepper, which Dennis moved politely to the far end.
+He tore the loaf and ate half of it without breathing.
+It was good bread. It went down where bread goes and did its honest work, and the watch on his chest did not care in the slightest. It rang once, thin and peevish.
+^HUNGER: 80|The watch does not eat carbohydrates.
+
+@rabbit16
+The Rabbit did not take the other chair.
+It sat on the sand with its back to a table leg, and coughed, and something small and toothed came out into its paw. It looked at the thing and put it in its waistcoat pocket with the others.
+“Eat somethin',” said Dennis.
+“I am resting, Mr. Pike.”
+It had never before admitted to needing to.
+
+@shells16
+“And where,” said the Walrus, gazing anywhere but at the second place setting, “are your little friends?”
+“Home.”
+“Pity. We like a full table.”
+There were two places laid. There were also, stacked beside the Walrus's elbow, sixty small clean plates.
+
+## The Contractor
+
+@hammer16
+Something behind the dunes was hammering.
+It hammered six times, stopped, said a word, and pulled out a nail. It did this twice more. Then a square paper hat came bobbing over the sand, and under it a long, leathery man with a pencil behind each ear and a saw taller than he was.
+
+@carpenter16
+“Afternoon,” said the Carpenter. He did not look at Dennis. He examined the chair Dennis was sitting in, got down on one knee, and sucked air through his teeth.
+“Who sold you that?”
+“It's his chair.”
+“Oh, that's gonna have to come out,” said the Carpenter. “That whole leg. I'm surprised you're alive.”
+^THE CARPENTER · LEVEL 29|Licensed, bonded, and lying about both.
+
+@estimate16
+He licked a pencil and wrote on the back of a shingle.
+“Chair. Table. While we're in there, the sand's not to code. You're looking at three weeks. Half up front.”
+“I didn't ask for nothin'.”
+“Nobody does,” said the Carpenter cheerfully. “Then it's done, and they owe me.”
+Dennis knew this man. Not this man exactly. He had delivered to fifty half-finished kitchens, and there had always been one of him just leaving.
+
+@lizard16
+“I got a guy,” said Dennis. “Does walls.”
+“Lizard fella? Blows up?” The Carpenter shook his head with real sorrow. “I bid against him on a chimney.”
+“Did you finish the chimney?”
+“I started it very thoroughly.”
+
+@tideout16
+The sea was going out.
+It did not ebb so much as pack up and leave. It drew back a mile across the flats, and left behind it weed, and ribs of old boats, and long dark beds of shell, all shining.
+The Carpenter checked a tin watch. “There she goes,” he said. “Right on schedule.” Nothing else of his ever had been.
+
+@bell16
+He took a brass bell off his belt and rang it over the flats.
+“O Oysters,” called the Walrus, in a voice like warm milk, “come and walk with us.”
+He was good at it. That was the dreadful part. He sounded like a man who would remember your birthday. He was crying already, and he had not yet done anything to cry about.
+
+## Little shoes
+
+@oysters16
+They came up out of the mud in rows.
+Every one had washed its face. Every one had shoes on, black ones, well polished, which is a remarkable thing in a creature without feet. The smallest had to run to keep up, and said “Excuse me” to each pool it splashed.
+Sixty of them. Dennis did not have to count. He had seen the plates.
+
+@warn16
+He got up out of the good chair.
+“Hey,” he said. “Hey! Go back. He's gonna eat you.”
+The front row stopped. An elderly oyster with a great hinge on her regarded him.
+“He has promised us a talk,” she said, “about cabbages.”
+“There ain't no cabbages. Look at the plates!”
+
+@knife16
+She looked, instead, at his hand.
+He had pulled it out without thinking, having nothing else sharp to his name. One oyster knife. Short, sharp and honest.
+Sixty little shells snapped shut at once.
+“MURDERER,” said the elderly oyster, from inside.
+^REPUTATION WITH OYSTERS: HATED|You walked into that one holding it.
+
+@borrow16
+“Oh, you've kept it,” said the Walrus, delighted. He held out his flipper. “Might I? Just for the afternoon?”
+“You said you wasn't gonna need it.”
+“I said for some time. It has been some time.”
+Dennis put the knife in his coat. “No.”
+The Walrus did not take back his flipper for quite a while.
+
+@invoice16
+“Don't be like that,” said the Carpenter. “He's got no choice. Show him, partner.”
+The Walrus would not look. The Carpenter pulled a roll of paper out of the paper hat and let it unwind down the sand. At the top it said SIXTY HEADS DAILY, TO HER MAJESTY'S KITCHEN. At the bottom was the print of a flipper, in black ink, large.
+
+@contract16
+“I signed it,” said the Walrus, “the night after the bucket.” The tears ran into his mustache. “She sent a card. She called me sweetie. She said the children were hungry.”
+The Rabbit shut its eyes.
+“And are there children?” said Dennis.
+“I never asked,” said the Walrus. “I was afraid of being told.”
+
+## Low tide war
+
+@saw16
+“So that's sixty,” said the Carpenter, “and you're in the way of my sixty.”
+He flexed the saw. It sang a long, wobbling note. Its teeth were each as long as a finger, and there was still sawdust in them from something, and I did not care to ask what.
+!{"enemy":{"n":"The Carpenter · Lv 29","hp":600,"max":600}}
+^BOSS FIGHT: LOW TIDE|The sea has left. So should you.
+
+@swing16
+The first cut came flat, at the height of a man's middle.
+Dennis got the dish cover in front of it. The saw went through silver as if it had an appointment on the other side, and stopped a thumb's width from his belt.
+!{"hp":300}
+HEALTH: 300 of 380. You are now two dish covers.
+
+@spicy16
+Extra Spicy Delivery went out over the flats.
+The Carpenter turned his paper hat sideways, breathed through it, and waited. “Worked with worse,” he said. “You ever open a tin of floor glue in a closet?”
+He had a point. He also had a second swing.
+!{"hp":250,"enemy":{"n":"The Carpenter · Lv 29","hp":520,"max":600}}
+HEALTH: 250 of 380. The Carpenter has sneezed exactly once.
+
+@tusk16
+Then the ground shook.
+“I'm so sorry,” wept the Walrus, coming on. “I'm so terribly, terribly sorry. It's in writing.”
+A tusk hooked Dennis under the arm, lifted him clean off the flats and set him down some distance away, on his head.
+!{"hp":160}
+HEALTH: 160 of 380. He did apologize.
+
+@stuck16
+He came up with mud to the knees.
+It was the worst ground in the world for a big man. Every step had to be bought. The Carpenter walked across it on two planks, picking up the back one and laying it down in front, in no hurry, the saw over his shoulder.
+
+@plank16
+Dennis watched the planks.
+He waited until the back one was in the man's hands and the man was standing on the front one.
+“Sir,” said Dennis, firm, “you're at the wrong house.”
+The Carpenter turned smartly round, laid down his plank in the other direction, and walked a good way out to sea before it wore off.
+!{"enemy":{"n":"The Carpenter · Lv 29","hp":430,"max":600}}
+WRONG ADDRESS. He has gone to give somebody else an estimate.
+
+@tideback16
+The trouble was that out at sea was where the sea was.
+It was coming back. It came in a long white line across the whole horizon, not fast, but without the least intention of stopping, and between it and the dunes stood sixty oysters shut tight and unable to hear a word.
+
+@tea16
+“Take five!”
+Everything took five. The white line stood up like a fence and hung there, fizzing.
+It was not five minutes. It was not even one. But Dennis knelt in the mud among the little shells, and took out the oyster knife, and laid it down where the old one could see it if she opened a crack.
+She opened a crack.
+
+@listen16
+“I ain't here for that,” he said. “I got a house. There's a rule. Nobody eats nothin' from nobody else. You can check.”
+“Who would we check with?”
+“The Seven of Spades. Fella can't bake.”
+The old oyster considered it. It is very hard to disbelieve a man who offers as a reference someone who can't bake.
+
+## The fine print
+
+@napkin16
+The trouble was the paper. So long as it stood, the Walrus stood with the man who held it.
+Dennis felt in his pocket and came up with the napkin.
+It wipes off anything, the Walrus had told him, more or less. Think hard about what you'd like to get off. Dennis had been thinking about it ever since. He had never found anything of his own that he was sure he wanted gone.
+This was not his own.
+
+@grab16
+The contract was in the Carpenter's hat, and the hat was on the Carpenter, and the Carpenter was coming back up the flats cross.
+Dennis leaped. He went up crooked, the way a Bishop goes, off one corner and in from the side where no man with a saw is ever looking, and he came down with the paper hat in his fist.
+!{"enemy":{"n":"The Carpenter · Lv 29","hp":340,"max":600}}
+DIAGONAL LEAP. The hat did not see it coming either.
+
+@sawback16
+The saw came round and took him across the back.
+The card coat stopped some of it. Cards are stiffer than people think. It did not stop enough.
+!{"hp":70}
+HEALTH: 70 of 380.
+He went down on his face with the roll of paper under him, and held on to it like a man holds a warm bag on a cold night.
+
+@wipe16
+He put the napkin to the flipper print.
+He rubbed. The ink did not want to go. It had been wanting to stay a long time.
+“Think what you want off,” said the Walrus, in a small voice.
+“Ain't for me to think,” said Dennis, and held up the other corner. “Get over here and hold it.”
+
+@free16
+The Walrus took the corner.
+He thought. His whole face worked. And the black print came up off the paper all at once, into the cloth, and the napkin turned black as a stove and stiff, and would never wipe anything again.
+!{"bag":["The Rabbit's spare gloves","White folding fan","Mouse whisker","A Very Dry History","Participation Trophy","Oyster knife (weapon)","Comfits x2","Silver thimble","Oven mitts","Pot lid shield","Thorn Jacket","Half a rattle","Tea cosy","Sugar lumps x2","Silver whistle","Knee guards","Herald's satchel","Brass bell","Hatpin (Sharp)","Kettle wheel","Winding Key","One striped sock","Doorknob","Jubjub tail feather","Card Coat"]}
+CONTRACT VOID. Lost: one napkin, one dish cover.
+
+@turn16
+The Walrus sat for a moment looking at the clean foot of the page.
+Then he heaved himself round, slowly, until both tusks pointed at his partner.
+“Now, hang on,” said the Carpenter. “We had an understanding.”
+“I don't think I did understand it,” said the Walrus. “I think that was rather the point.”
+
+@army16
+The shells began to open.
+One, then ten, then all sixty. They had heard the whole thing. They came across the mud in their polished shoes, not hurrying, and behind them came their cousins, and behind the cousins came a number of mussels who had no quarrel with anyone and had merely heard there was to be one.
+
+@charge16
+They got him at the ankles.
+An oyster cannot punch. An oyster can shut. Sixty of them shut on sixty separate parts of a carpenter, and he dropped the saw and danced.
+!{"enemy":{"n":"The Carpenter · Lv 29","hp":120,"max":600}}
+“Get 'em off!” shrieked the Carpenter. “That's extra! That's not in the quote!”
+
+@finish16
+Dennis did not have much left. He had a ladle.
+He gave the man one, with everything from the knees up, and the Carpenter sat down in a rock pool and did not get out of it.
+!{"enemy":{"n":"The Carpenter · Lv 29","hp":0,"max":600}}
+VICTORY. Not slain. Very wet.
+^ACHIEVEMENT: GET IT IN WRITING|Defeat a contractor. Scholars believed this impossible.
+
+## What it can have
+
+@alarm16
+!{"enemy":null}
+Then the watch rang in earnest.
+^HUNGER: 98|It has waited all afternoon.
+It came up out of his shirt with its little mouth working, and it pulled, and it was not pulling toward the table. It pulled toward the rock pool.
+The Carpenter saw which way the chain pointed. He stopped complaining.
+
+@asks16
+Dennis took hold of the chain with both hands.
+“He talks,” said Dennis.
+“He is not a nice person,” said the Walrus helpfully.
+“Didn't ask if he was nice.”
+I had been waiting to see whether the fire in the wood had changed him. I will not say that I had worried. Cats do not.
+
+@loaf16
+He opened the Hole up the beach, well away from anybody with a mouth.
+“Table,” he said. “You talk?”
+The table did not. In it went. He asked the good chair, which he was sorry about, and the sixty plates, and the saw, and both planks. He asked the rest of the loaf twice, this being that sort of country.
+^HUNGER: 20|Wood, china and one very large saw. No one.
+!{"hunger":20}
+
+@claim16
+At the top of the beach stood the Carpenter's shed, with three walls and no door.
+There had been an estimate for the door. Dennis leaned a hatch cover across the gap, pushed his doorknob through a knothole, and turned it.
+The click went right down the shore.
+^ROOM CLAIMED: THE SHALLOWS|Sixty new tenants. None of them on the menu.
+!{"days":14,"dungeon":"5 rooms: Kitchen, Moss Garden, Rose Room, Gatehouse, Shallows · 1 trap"}
+COUNTDOWN: 14 DAYS.
+
+@card5
+ROOM STATUS: THE SHALLOWS.
+LIVES HERE: sixty oysters.
+FIGHTS WITH: the tide, and sixty bites.
+MENU: not them.
+
+@level16a
+^LEVEL UP! LEVEL 28|3 points. For reading the fine print.
+!{"lv":28,"xp":37800,"next":40600,"hp":390,"max":390}
+^LEVEL UP! LEVEL 29|3 more. For the hat.
+!{"lv":29,"xp":40600,"next":43500,"hp":400,"max":400}
+^LEVEL UP! LEVEL 30|3 more. Thirty. You were not expected to see it twice.
+!{"lv":30,"xp":43500,"next":46500,"hp":410,"max":410}
+
+@points16a
+!{"stats":[33,18,27,29]}
+STATS: Muscle 33, Speed 18, Grit 27, Nonsense 29.
+He put three into Speed without being asked. He had been thinking about a woman who moved any way she liked.
+
+## The other order
+
+@pool16
+The Carpenter was still in the pool, picking oysters off his ear.
+“You owe me for a shed,” he said.
+“You got three walls on it.”
+“Three very fine walls.” He fished in his apron, brought out a wet shingle and waved it. “Never mind you. I got paying work. Big client. Wants it up before the end of the month.”
+
+@order16
+Dennis took the shingle.
+ONE DOOR, it said. Apartment, inside. Hollow core. Brown. Chain lock. Brass peephole, cloudy. To stick in August.
+He read it with his finger. Then he read it again, and his finger stopped at August, and stayed there.
+
+@door16
+He had lifted that door by the knob every summer for nine years.
+He knew the noise it made. He knew the scratch by the chain, where he had come home once with both arms full.
+“Who wants this,” said Dennis.
+The Carpenter pointed to the foot of the shingle, where somebody had drawn a neat red heart.
+
+@lunchbell16
+Far inland, a bell began to ring.
+It was not the brass bell, and it was not the watch. It was a flat, hard, electric bell, the kind that is screwed to a wall above a clock. Every oyster shut. The Walrus stood up.
+“That's lunch,” he whispered. “She's noticed you've cancelled it.”
+The Hunger stood at twenty. Dennis was still looking at the word August.
+END OF CHAPTER SIXTEEN. Next: Seconds.
